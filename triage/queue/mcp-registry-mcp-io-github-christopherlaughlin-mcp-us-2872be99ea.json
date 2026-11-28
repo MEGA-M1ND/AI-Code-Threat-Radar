@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christopherlaughlin-mcp-us-2872be99ea",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ChristopherLaughlin/mcp-uspto-trademark",
+  "title": "MCP server io.github.ChristopherLaughlin/mcp-uspto-trademark: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ChristopherLaughlin/mcp-uspto-trademark",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deleted",
+    "description": "USPTO trademark status by serial or registration number. Pay per call in USDC (x402) or Pro key.",
+    "repository": "https://github.com/ChristopherLaughlin/factory-mcp-docs",
+    "website": "https://mcp-uspto-trademark.scorematic.workers.dev/docs",
+    "packages": [],
+    "remote_hosts": [
+      "mcp-uspto-trademark.scorematic.workers.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T06:16:21.020198Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ChristopherLaughlin/factory-mcp-docs",
+    "https://mcp-uspto-trademark.scorematic.workers.dev/docs",
+    "https://mcp-uspto-trademark.scorematic.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}

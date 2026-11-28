@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-hawaleska-packaging-symbol-fd9b026756",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.hawaleska/packaging-symbols",
+  "title": "MCP server io.github.hawaleska/packaging-symbols: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.hawaleska/packaging-symbols",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "EU packaging codes. QYSLEY OAuth and active access. Agensi $5 one-time planned, not yet on sale.",
+    "repository": "https://github.com/hawaleska/packaging-symbols-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "packaging.qysley.se"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T21:29:32.167766Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/hawaleska/packaging-symbols-mcp",
+    "https://packaging.qysley.se/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:55Z"
+}

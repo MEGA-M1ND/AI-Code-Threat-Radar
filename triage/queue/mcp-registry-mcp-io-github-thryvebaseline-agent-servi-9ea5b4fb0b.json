@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-thryvebaseline-agent-servi-9ea5b4fb0b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ThryveBaseline/agent-services-003",
+  "title": "MCP server io.github.ThryveBaseline/agent-services-003: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ThryveBaseline/agent-services-003",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Resolve a federal award and buy bounded USAspending contract lifecycle and end-date evidence.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "experiment-003-production.up.railway.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-12T01:58:55.283037Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://experiment-003-production.up.railway.app/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}

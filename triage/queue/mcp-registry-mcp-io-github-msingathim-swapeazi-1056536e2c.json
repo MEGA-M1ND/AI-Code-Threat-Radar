@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-msingathim-swapeazi-1056536e2c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.MsingathiM/swapeazi",
+  "title": "MCP server io.github.MsingathiM/swapeazi: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.MsingathiM/swapeazi",
+    "rule": "status-change",
+    "version": "2.5.1",
+    "status": "deprecated",
+    "description": "Moved to io.swapeazi/swapeazi. Docs: https://swapeazi.io/docs/mcp",
+    "repository": "",
+    "website": "https://swapeazi.io/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "swapeazi.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T07:35:05.884162Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://swapeazi.io/docs/mcp",
+    "https://swapeazi.io/api/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}

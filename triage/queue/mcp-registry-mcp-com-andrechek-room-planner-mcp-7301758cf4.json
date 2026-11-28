@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-andrechek-room-planner-mcp-7301758cf4",
+  "source": "mcp-registry",
+  "key": "mcp:com.andrechek.room-planner/mcp",
+  "title": "MCP server com.andrechek.room-planner/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.andrechek.room-planner/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Lay out a room to scale, check furniture, doors and clearances, and get a link to edit the plan.",
+    "repository": "https://github.com/EricAndrechek/Room-Planner",
+    "website": "https://room-planner.andrechek.com/agents/",
+    "packages": [],
+    "remote_hosts": [
+      "room-planner.andrechek.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T21:48:51.094746Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/EricAndrechek/Room-Planner",
+    "https://room-planner.andrechek.com/agents/",
+    "https://room-planner.andrechek.com/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:53Z"
+}

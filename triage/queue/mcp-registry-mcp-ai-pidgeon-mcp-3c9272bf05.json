@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-ai-pidgeon-mcp-3c9272bf05",
+  "source": "mcp-registry",
+  "key": "mcp:ai.pidgeon/mcp",
+  "title": "MCP server ai.pidgeon/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.pidgeon/mcp",
+    "rule": "status-change",
+    "version": "1.17.0",
+    "status": "deprecated",
+    "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
+    "repository": "https://github.com/pidgeon-ai/pidgeon-js",
+    "website": "https://pidgeon.ai",
+    "packages": [
+      "npm:@pidgeon-ai/mcp"
+    ],
+    "remote_hosts": [
+      "pidgeon.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T09:32:43.500946Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/pidgeon-ai/pidgeon-js",
+    "https://pidgeon.ai",
+    "https://pidgeon.ai/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:53Z"
+}

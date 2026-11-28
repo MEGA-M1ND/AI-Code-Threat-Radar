@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-nanoparse-dev-nanoparse-mc-7c3aa83a90",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nanoparse-dev/nanoparse-mcp",
+  "title": "MCP server io.github.nanoparse-dev/nanoparse-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nanoparse-dev/nanoparse-mcp",
+    "rule": "status-change",
+    "version": "2.0.2",
+    "status": "deleted",
+    "description": "Clean Markdown from any URL with Litmus trust signals. $0.002 per page via x402, no account.",
+    "repository": "https://github.com/nanoparse-dev/nanoparse-mcp",
+    "website": "https://nanoparse.app",
+    "packages": [],
+    "remote_hosts": [
+      "nanoparse.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-14T18:23:56.938273Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/nanoparse-dev/nanoparse-mcp",
+    "https://nanoparse.app",
+    "https://nanoparse.app/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:55Z"
+}

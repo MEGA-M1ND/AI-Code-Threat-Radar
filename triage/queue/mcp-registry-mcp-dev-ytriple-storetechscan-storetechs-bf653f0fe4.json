@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-ytriple-storetechscan-storetechs-bf653f0fe4",
+  "source": "mcp-registry",
+  "key": "mcp:dev.ytriple.storetechscan/storetechscan",
+  "title": "MCP server dev.ytriple.storetechscan/storetechscan: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.ytriple.storetechscan/storetechscan",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Bulk ecommerce tech stack, Shopify prices, AI ICP fit, contacts. 25/day free; agents buy credits.",
+    "repository": "",
+    "website": "https://storetechscan.ytriple.dev/integrations/mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "storetechscan.ytriple.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T17:01:01.510252Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://storetechscan.ytriple.dev/integrations/mcp-server",
+    "https://storetechscan.ytriple.dev/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}

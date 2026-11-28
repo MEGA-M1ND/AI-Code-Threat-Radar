@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-thryvebaseline-agent-servi-9c0c09f7c7",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ThryveBaseline/agent-services-008",
+  "title": "MCP server io.github.ThryveBaseline/agent-services-008: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ThryveBaseline/agent-services-008",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Match consumer products to official CPSC recalls and purchase source-linked evidence.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "experiment-008-production.up.railway.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-02T05:40:08.45545Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://experiment-008-production.up.railway.app/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}

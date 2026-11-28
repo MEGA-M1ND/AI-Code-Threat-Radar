@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-thetempleofdoom-titan-mcp-titan-3c4fe5baa3",
+  "source": "mcp-registry",
+  "key": "mcp:com.thetempleofdoom.titan-mcp/titan",
+  "title": "MCP server com.thetempleofdoom.titan-mcp/titan: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.thetempleofdoom.titan-mcp/titan",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "GPU compute API: LLM inference (ornith-1.5) on RTX 4080, pay-per-credit in Bitcoin.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "titan-mcp.thetempleofdoom.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-23T16:13:45.424017Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://titan-mcp.thetempleofdoom.com/mcp"
+  ],
+  "discovered_at": "2026-11-28T15:39:54Z"
+}
