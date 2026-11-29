@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-mikeypetrillo-agent402-3372821297",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.MikeyPetrillo/agent402",
+  "title": "MCP server io.github.MikeyPetrillo/agent402: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.MikeyPetrillo/agent402",
+    "rule": "status-change",
+    "version": "0.17.1",
+    "status": "deprecated",
+    "description": "Payment and trust layer for agentic commerce (Agentic Finance): pay and verify over x402 and MPP",
+    "repository": "https://github.com/MikeyPetrillo/Agent402",
+    "website": "https://agent402.tools",
+    "packages": [
+      "npm:agent402-mcp"
+    ],
+    "remote_hosts": [
+      "agent402.tools"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T16:59:32.164241Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/MikeyPetrillo/Agent402",
+    "https://agent402.tools",
+    "https://agent402.tools/mcp"
+  ],
+  "discovered_at": "2026-11-29T15:41:03Z"
+}

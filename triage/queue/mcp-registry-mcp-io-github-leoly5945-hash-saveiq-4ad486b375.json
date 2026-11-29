@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-leoly5945-hash-saveiq-4ad486b375",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.leoly5945-hash/saveiq",
+  "title": "MCP server io.github.leoly5945-hash/saveiq: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.leoly5945-hash/saveiq",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Amazon.ca price history and a buy-or-wait verdict for Canadian shoppers. Read-only, no sign-in.",
+    "repository": "",
+    "website": "https://www.saveiq.ca/tools",
+    "packages": [],
+    "remote_hosts": [
+      "www.saveiq.ca"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-05T02:53:49.621744Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.saveiq.ca/tools",
+    "https://www.saveiq.ca/mcp"
+  ],
+  "discovered_at": "2026-11-29T15:41:04Z"
+}

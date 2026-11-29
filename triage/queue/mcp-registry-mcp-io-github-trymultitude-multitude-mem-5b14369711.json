@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-trymultitude-multitude-mem-5b14369711",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.trymultitude/multitude-memory",
+  "title": "MCP server io.github.trymultitude/multitude-memory: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.trymultitude/multitude-memory",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "One memory for every AI you use. Claude, ChatGPT, Cursor and coding agents remember the same things.",
+    "repository": "https://github.com/trymultitude/multitude-memory",
+    "website": "https://trymultitude.com",
+    "packages": [],
+    "remote_hosts": [
+      "app.trymultitude.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T21:03:21.403855Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/trymultitude/multitude-memory",
+    "https://trymultitude.com",
+    "https://app.trymultitude.com/mcp"
+  ],
+  "discovered_at": "2026-11-29T15:41:04Z"
+}

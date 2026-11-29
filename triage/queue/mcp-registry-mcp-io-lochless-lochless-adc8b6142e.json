@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-lochless-lochless-adc8b6142e",
+  "source": "mcp-registry",
+  "key": "mcp:io.lochless/lochless",
+  "title": "MCP server io.lochless/lochless: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.lochless/lochless",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deprecated",
+    "description": "Every match, not the top 10. Searches your documents and returns each relevant one, with quotes.",
+    "repository": "",
+    "website": "https://lochless.io",
+    "packages": [],
+    "remote_hosts": [
+      "api.lochless.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-10T08:38:35.288687Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://lochless.io",
+    "https://api.lochless.io/mcp"
+  ],
+  "discovered_at": "2026-11-29T15:41:04Z"
+}

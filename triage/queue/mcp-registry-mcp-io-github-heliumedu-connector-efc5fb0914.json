@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-heliumedu-connector-efc5fb0914",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.HeliumEdu/connector",
+  "title": "MCP server io.github.HeliumEdu/connector: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.HeliumEdu/connector",
+    "rule": "status-change",
+    "version": "2.0.2",
+    "status": "deleted",
+    "description": "Import a term from syllabi into Helium, a free student planner, and ask about what's due and grades.",
+    "repository": "https://github.com/HeliumEdu/connector",
+    "website": "https://www.heliumedu.com/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.heliumedu.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T17:22:40.958415Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/HeliumEdu/connector",
+    "https://www.heliumedu.com/",
+    "https://mcp.heliumedu.com/mcp"
+  ],
+  "discovered_at": "2026-11-29T15:41:03Z"
+}

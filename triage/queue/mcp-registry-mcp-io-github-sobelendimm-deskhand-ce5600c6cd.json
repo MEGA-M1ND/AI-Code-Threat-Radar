@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-sobelendimm-deskhand-ce5600c6cd",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sobelendimm/deskhand",
+  "title": "MCP server io.github.sobelendimm/deskhand: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sobelendimm/deskhand",
+    "rule": "status-change",
+    "version": "0.10.0",
+    "status": "deleted",
+    "description": "Safe KDE Plasma (Wayland) desktop control for AI agents: OCR-checked input, approval panel.",
+    "repository": "https://github.com/sobelendimm/deskhand",
+    "website": "https://github.com/sobelendimm/deskhand",
+    "packages": [
+      "mcpb:https://github.com/sobelendimm/deskhand/releases/download/v0.10.0/deskhand-mcp.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T20:51:18.638296Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sobelendimm/deskhand",
+    "https://github.com/sobelendimm/deskhand"
+  ],
+  "discovered_at": "2026-11-29T15:41:04Z"
+}
