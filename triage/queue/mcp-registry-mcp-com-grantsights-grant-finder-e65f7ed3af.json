@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-grantsights-grant-finder-e65f7ed3af",
+  "source": "mcp-registry",
+  "key": "mcp:com.grantsights/grant-finder",
+  "title": "MCP server com.grantsights/grant-finder: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.grantsights/grant-finder",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Your Grantsights grant finder: ranked foundation matches, saved grants, tracker and tasks. Sign-in.",
+    "repository": "",
+    "website": "https://grantsights.com/connectors/finder",
+    "packages": [],
+    "remote_hosts": [
+      "grantsights.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T06:59:04.874358Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://grantsights.com/connectors/finder",
+    "https://grantsights.com/mcp/finder"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

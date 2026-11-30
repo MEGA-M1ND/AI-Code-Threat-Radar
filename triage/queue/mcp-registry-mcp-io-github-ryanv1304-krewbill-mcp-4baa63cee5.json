@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-ryanv1304-krewbill-mcp-4baa63cee5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.RyanV1304/krewbill-mcp",
+  "title": "MCP server io.github.RyanV1304/krewbill-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.RyanV1304/krewbill-mcp",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Per-client shared AI memory: approved notes that Claude, ChatGPT and Cursor read over MCP.",
+    "repository": "https://github.com/RyanV1304/krewbill-mcp",
+    "website": "https://krewbill.com",
+    "packages": [],
+    "remote_hosts": [
+      "www.krewbill.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-30T16:53:35.944672Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/RyanV1304/krewbill-mcp",
+    "https://krewbill.com",
+    "https://www.krewbill.com/api/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:54Z"
+}

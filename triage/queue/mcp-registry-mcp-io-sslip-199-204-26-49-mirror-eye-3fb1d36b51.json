@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-sslip-199-204-26-49-mirror-eye-3fb1d36b51",
+  "source": "mcp-registry",
+  "key": "mcp:io.sslip.199-204-26-49/mirror-eye",
+  "title": "MCP server io.sslip.199-204-26-49/mirror-eye: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.sslip.199-204-26-49/mirror-eye",
+    "rule": "status-change",
+    "version": "1.0.5",
+    "status": "deleted",
+    "description": "x402 market report, token data, on-chain reads, PDF and RSS. Pay per call, no account.",
+    "repository": "",
+    "website": "https://looks-generation-cultures-sleeping.trycloudflare.com",
+    "packages": [],
+    "remote_hosts": [
+      "looks-generation-cultures-sleeping.trycloudflare.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T15:55:02.323771Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://looks-generation-cultures-sleeping.trycloudflare.com",
+    "https://looks-generation-cultures-sleeping.trycloudflare.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:58Z"
+}

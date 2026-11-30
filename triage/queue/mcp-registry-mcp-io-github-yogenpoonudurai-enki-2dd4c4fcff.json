@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-yogenpoonudurai-enki-2dd4c4fcff",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.yogenpoonudurai/enki",
+  "title": "MCP server io.github.yogenpoonudurai/enki: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.yogenpoonudurai/enki",
+    "rule": "status-change",
+    "version": "0.5.3",
+    "status": "deprecated",
+    "description": "Scan AI configuration and exposure locally; fix safely.",
+    "repository": "https://github.com/yogenpoonudurai/enki",
+    "website": "",
+    "packages": [
+      "oci:ghcr.io/yogenpoonudurai/enki-mcp:0.5.3"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T11:27:38.858396Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/yogenpoonudurai/enki"
+  ],
+  "discovered_at": "2026-11-30T19:27:58Z"
+}

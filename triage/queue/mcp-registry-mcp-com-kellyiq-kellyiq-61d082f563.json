@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-kellyiq-kellyiq-61d082f563",
+  "source": "mcp-registry",
+  "key": "mcp:com.kellyiq/kellyiq",
+  "title": "MCP server com.kellyiq/kellyiq: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.kellyiq/kellyiq",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Size an entire sports betting slate as one portfolio, using fractional Kelly and exposure limits.",
+    "repository": "https://github.com/kellyiq/kellyiq-examples",
+    "website": "https://www.kellyiq.com/developers/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.kellyiq.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-30T02:11:57.672302Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kellyiq/kellyiq-examples",
+    "https://www.kellyiq.com/developers/mcp",
+    "https://api.kellyiq.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

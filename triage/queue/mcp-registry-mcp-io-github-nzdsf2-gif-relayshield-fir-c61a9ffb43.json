@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-nzdsf2-gif-relayshield-fir-c61a9ffb43",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nzdsf2-gif/relayshield-firewall",
+  "title": "MCP server io.github.nzdsf2-gif/relayshield-firewall: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nzdsf2-gif/relayshield-firewall",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deleted",
+    "description": "RelayShield MCP Proxy Firewall. Screens every MCP tool call. 50 free calls, then $49/month.",
+    "repository": "https://github.com/nzdsf2-gif/relayshield-mcp",
+    "website": "https://relayshield.net",
+    "packages": [],
+    "remote_hosts": [
+      "tnt-demo.proxy.relayshield.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T02:28:27.515023Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/nzdsf2-gif/relayshield-mcp",
+    "https://relayshield.net",
+    "https://tnt-demo.proxy.relayshield.net/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:57Z"
+}

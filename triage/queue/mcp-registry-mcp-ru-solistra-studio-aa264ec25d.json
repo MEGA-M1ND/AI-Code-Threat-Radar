@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ru-solistra-studio-aa264ec25d",
+  "source": "mcp-registry",
+  "key": "mcp:ru.solistra/studio",
+  "title": "MCP server ru.solistra/studio: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ru.solistra/studio",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "AI studio: images, video, voice, music, design, slides, docs, sheets and PDF tools with OAuth 2.1.",
+    "repository": "",
+    "website": "https://solistra.ru/en/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.solistra.ru"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T14:59:06.237744Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://solistra.ru/en/mcp",
+    "https://mcp.solistra.ru/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:58Z"
+}

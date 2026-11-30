@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-zestli-operator-13891df9ca",
+  "source": "mcp-registry",
+  "key": "mcp:ai.zestli/operator",
+  "title": "MCP server ai.zestli/operator: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.zestli/operator",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Let your assistant run your Zestli listings: offerings, dates, prices, bookings and payouts.",
+    "repository": "",
+    "website": "https://zestli.ai/operators",
+    "packages": [],
+    "remote_hosts": [
+      "operator.zestli.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T22:05:11.012658Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://zestli.ai/operators",
+    "https://operator.zestli.ai/operator/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:50Z"
+}

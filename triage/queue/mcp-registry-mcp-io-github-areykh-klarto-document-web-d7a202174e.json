@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-areykh-klarto-document-web-d7a202174e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.areykh/klarto-document-web-tools",
+  "title": "MCP server io.github.areykh/klarto-document-web-tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.areykh/klarto-document-web-tools",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Apify Actors: PDF and image OCR to Markdown, website screenshots and PDFs, SEO audit with fix hints",
+    "repository": "",
+    "website": "https://apify.com/klarto",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T23:07:38.791696Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/klarto",
+    "https://mcp.apify.com?tools=klarto/pdf-ocr-markdown,klarto/website-screenshot-pdf,klarto/website-seo-audit"
+  ],
+  "discovered_at": "2026-11-30T19:27:55Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-com-zurchin-mcp-3494e8db7b",
+  "source": "mcp-registry",
+  "key": "mcp:com.zurchin/mcp",
+  "title": "MCP server com.zurchin/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.zurchin/mcp",
+    "rule": "status-change",
+    "version": "1.19.2",
+    "status": "deleted",
+    "description": "Email for founders, teams and agents. Inboxes for your AI agents beside your team's, on any domain.",
+    "repository": "https://github.com/zurchin/pidgeon-js",
+    "website": "https://zurchin.com",
+    "packages": [
+      "npm:@zurchin/mcp"
+    ],
+    "remote_hosts": [
+      "zurchin.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T16:01:44.994007Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/zurchin/pidgeon-js",
+    "https://zurchin.com",
+    "https://zurchin.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:53Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-areykh-klarto-data-tools-866f86f756",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.areykh/klarto-data-tools",
+  "title": "MCP server io.github.areykh/klarto-data-tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.areykh/klarto-data-tools",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Apify Actors: bulk file downloads + ZIP link, bulk HTTP/API calls, RSS reading, dataset merge/dedup",
+    "repository": "",
+    "website": "https://apify.com/klarto",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T23:07:38.273693Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/klarto",
+    "https://mcp.apify.com?tools=klarto/bulk-file-downloader,klarto/http-request-runner,klarto/rss-feed-reader,klarto/dataset-merge-dedup"
+  ],
+  "discovered_at": "2026-11-30T19:27:55Z"
+}

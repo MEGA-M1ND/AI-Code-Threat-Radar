@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-areykh-klarto-media-tools-8cafac174c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.areykh/klarto-media-tools",
+  "title": "MCP server io.github.areykh/klarto-media-tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.areykh/klarto-media-tools",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Apify Actors: FFmpeg video/audio convert and cut, speech to text (25 languages), image tools",
+    "repository": "",
+    "website": "https://apify.com/klarto",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T23:07:39.325426Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/klarto",
+    "https://mcp.apify.com?tools=klarto/video-audio-converter,klarto/audio-video-transcription,klarto/image-converter,klarto/image-upscaler-cpu"
+  ],
+  "discovered_at": "2026-11-30T19:27:55Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-newswithoutpictures-news-4a260dd5f6",
+  "source": "mcp-registry",
+  "key": "mcp:com.newswithoutpictures/news",
+  "title": "MCP server com.newswithoutpictures/news: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.newswithoutpictures/news",
+    "rule": "status-change",
+    "version": "1.5.0",
+    "status": "deprecated",
+    "description": "Verified AI and tech news, every source linked, twice daily. No key. get_scoops lists our originals.",
+    "repository": "",
+    "website": "https://newswithoutpictures.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "newswithoutpictures.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T06:37:47.390172Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://newswithoutpictures.com/agents",
+    "https://newswithoutpictures.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

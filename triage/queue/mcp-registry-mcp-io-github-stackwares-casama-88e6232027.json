@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-stackwares-casama-88e6232027",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.stackwares/casama",
+  "title": "MCP server io.github.stackwares/casama: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.stackwares/casama",
+    "rule": "status-change",
+    "version": "0.2.1",
+    "status": "deprecated",
+    "description": "Search Casama's docs and API reference, no sign-in. Optional: drive your Casama AI bots.",
+    "repository": "https://github.com/stackwares/casama",
+    "website": "https://docs.casama.ai/guide/mcp",
+    "packages": [
+      "npm:@casama/mcp"
+    ],
+    "remote_hosts": [
+      "api.casama.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T03:59:25.011596Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/stackwares/casama",
+    "https://docs.casama.ai/guide/mcp",
+    "https://api.casama.ai/mcp/docs"
+  ],
+  "discovered_at": "2026-11-30T19:27:57Z"
+}

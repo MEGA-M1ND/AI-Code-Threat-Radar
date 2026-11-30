@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-slizer138-lighthouse-pages-2fa4cf486b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.slizer138/lighthouse-pagespeed-audit",
+  "title": "MCP server io.github.slizer138/lighthouse-pagespeed-audit: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.slizer138/lighthouse-pagespeed-audit",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Bulk Lighthouse audits of URL lists or sitemaps, mobile & desktop, no Google API key. $0.02/audit.",
+    "repository": "https://github.com/slizer138/datatoolsforall-tools",
+    "website": "https://apify.com/datatoolsforall/bulk-lighthouse-pagespeed-audit",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T08:59:16.791525Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/slizer138/datatoolsforall-tools",
+    "https://apify.com/datatoolsforall/bulk-lighthouse-pagespeed-audit",
+    "https://mcp.apify.com/?tools=datatoolsforall/bulk-lighthouse-pagespeed-audit"
+  ],
+  "discovered_at": "2026-11-30T19:27:57Z"
+}

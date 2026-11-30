@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-astockevent-astockevent-95c7055f6f",
+  "source": "mcp-registry",
+  "key": "mcp:com.astockevent/astockevent",
+  "title": "MCP server com.astockevent/astockevent: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.astockevent/astockevent",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "A-share filings: reductions, penalties, regulatory letters and stock halts. Source-linked facts.",
+    "repository": "https://github.com/NengjiangLunpi/astockevent-mcp",
+    "website": "https://astockevent.com",
+    "packages": [],
+    "remote_hosts": [
+      "astockevent.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T11:52:27.561512Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/NengjiangLunpi/astockevent-mcp",
+    "https://astockevent.com",
+    "https://astockevent.com/mcp/"
+  ],
+  "discovered_at": "2026-11-30T19:27:51Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-bilal10b-google-ads-transp-e382851ec8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Bilal10B/google-ads-transparency",
+  "title": "MCP server io.github.Bilal10B/google-ads-transparency: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Bilal10B/google-ads-transparency",
+    "rule": "status-change",
+    "version": "2.1.0",
+    "status": "deprecated",
+    "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes. $1/1K.",
+    "repository": "https://github.com/Bilal10B/google-ads-transparency-mcp",
+    "website": "https://apify.com/xsi/google-ads-transparency",
+    "packages": [],
+    "remote_hosts": [
+      "xsi--google-ads-transparency.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T15:00:37.753394Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Bilal10B/google-ads-transparency-mcp",
+    "https://apify.com/xsi/google-ads-transparency",
+    "https://xsi--google-ads-transparency.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:54Z"
+}

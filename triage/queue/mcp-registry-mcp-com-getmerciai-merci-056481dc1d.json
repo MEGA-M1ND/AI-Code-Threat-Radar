@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-getmerciai-merci-056481dc1d",
+  "source": "mcp-registry",
+  "key": "mcp:com.getmerciai/merci",
+  "title": "MCP server com.getmerciai/merci: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.getmerciai/merci",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "App Store and Google Play reviews and reply drafts. Publishing stays in Merci AI.",
+    "repository": "",
+    "website": "https://getmerciai.com/en/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "getmerciai.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-23T10:45:16.124639Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://getmerciai.com/en/mcp",
+    "https://getmerciai.com/api/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

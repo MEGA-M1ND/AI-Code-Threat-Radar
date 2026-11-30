@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-hyperdash-data-1685dc6625",
+  "source": "mcp-registry",
+  "key": "mcp:com.hyperdash/data",
+  "title": "MCP server com.hyperdash/data: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.hyperdash/data",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Hyperliquid MCP server with live and historical market, wallet and liquidation data for AI agents.",
+    "repository": "",
+    "website": "https://docs.hyperdash.com/data-api/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "data.hyperdash.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T20:44:11.509507Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://docs.hyperdash.com/data-api/mcp",
+    "https://data.hyperdash.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

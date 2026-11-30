@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-presecuritytruth-record-4584de8c8f",
+  "source": "mcp-registry",
+  "key": "mcp:com.presecuritytruth/record",
+  "title": "MCP server com.presecuritytruth/record: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.presecuritytruth/record",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Public record on PRE Security, John Peterson, Paul Jespersen, Stewart Reichardt and ProxyComm",
+    "repository": "",
+    "website": "https://presecuritytruth.com",
+    "packages": [],
+    "remote_hosts": [
+      "presecuritytruth.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T04:39:32.450182Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://presecuritytruth.com",
+    "https://presecuritytruth.com/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:52Z"
+}

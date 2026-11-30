@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-io-github-ridiodevelopment-socialcra-1a166af025",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.RidioDevelopment/socialcrawl",
+  "title": "MCP server io.github.RidioDevelopment/socialcrawl: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.RidioDevelopment/socialcrawl",
+    "rule": "status-change",
+    "version": "2.3.0",
+    "status": "deprecated",
+    "description": "One API for social, commerce, travel, jobs, finance and web data, with exact credit pricing.",
+    "repository": "https://github.com/RidioDevelopment/socialcrawl-mcp",
+    "website": "",
+    "packages": [
+      "npm:socialcrawl-mcp"
+    ],
+    "remote_hosts": [
+      "mcp.socialcrawl.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T23:56:36.300532Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/RidioDevelopment/socialcrawl-mcp",
+    "https://mcp.socialcrawl.dev/mcp"
+  ],
+  "discovered_at": "2026-11-30T19:27:54Z"
+}
