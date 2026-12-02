@@ -1,0 +1,37 @@
+{
+  "id": "mcp-registry-mcp-io-github-feraterra-feraterra-mcp-c0248736d8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.FeraTerra/feraterra-mcp",
+  "title": "MCP server io.github.FeraTerra/feraterra-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.FeraTerra/feraterra-mcp",
+    "rule": "status-change",
+    "version": "4.9.6",
+    "status": "deleted",
+    "description": "Sovereign CLOB perpetuals, spot, basis spreads, zero-key order preview, and solvency audit MCP.",
+    "repository": "https://github.com/FeraTerra/feraterra-mcp",
+    "website": "https://feraterra.app",
+    "packages": [
+      "npm:feraterra-mcp",
+      "npm:@feraterra/mcp"
+    ],
+    "remote_hosts": [
+      "mcp.feraterra.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T00:59:33.801068Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/FeraTerra/feraterra-mcp",
+    "https://feraterra.app",
+    "https://mcp.feraterra.app/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:05Z"
+}

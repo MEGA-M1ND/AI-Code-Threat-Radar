@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chunkydonut21-caelario-4c585e9df1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chunkydonut21/caelario",
+  "title": "MCP server io.github.chunkydonut21/caelario: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chunkydonut21/caelario",
+    "rule": "status-change",
+    "version": "0.3.2",
+    "status": "deprecated",
+    "description": "Social media research & insights on Instagram, TikTok, YouTube, X and Facebook.",
+    "repository": "https://github.com/chunkydonut21/caelario-mcp",
+    "website": "https://caelario.com/mcp-server",
+    "packages": [
+      "npm:caelario-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T16:29:45.286028Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/chunkydonut21/caelario-mcp",
+    "https://caelario.com/mcp-server"
+  ],
+  "discovered_at": "2026-12-02T02:58:05Z"
+}

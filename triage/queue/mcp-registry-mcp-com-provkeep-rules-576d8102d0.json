@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-provkeep-rules-576d8102d0",
+  "source": "mcp-registry",
+  "key": "mcp:com.provkeep/rules",
+  "title": "MCP server com.provkeep/rules: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.provkeep/rules",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deleted",
+    "description": "US state and federal peptide and compounding rules, quoted with source and date. Read nightly.",
+    "repository": "",
+    "website": "https://provkeep.com/developers/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "provkeep.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T15:02:02.345931Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://provkeep.com/developers/mcp",
+    "https://provkeep.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}

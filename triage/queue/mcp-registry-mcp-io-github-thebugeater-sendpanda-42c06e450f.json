@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-io-github-thebugeater-sendpanda-42c06e450f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.TheBugEater/sendpanda",
+  "title": "MCP server io.github.TheBugEater/sendpanda: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.TheBugEater/sendpanda",
+    "rule": "status-change",
+    "version": "0.5.2",
+    "status": "deleted",
+    "description": "Send email, manage domains, templates, webhooks and broadcasts from your AI agent.",
+    "repository": "",
+    "website": "https://sendpanda.email",
+    "packages": [
+      "npm:@sendpanda/mcp"
+    ],
+    "remote_hosts": [
+      "api.sendpanda.email"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T23:53:50.339063Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://sendpanda.email",
+    "https://api.sendpanda.email/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:05Z"
+}

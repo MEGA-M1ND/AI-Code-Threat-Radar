@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-the-825-counselorai-01daaf9ecd",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.The-825/counselorai",
+  "title": "MCP server io.github.The-825/counselorai: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.The-825/counselorai",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "College-access writing and financial-aid analysis tools for counselors, students, and families.",
+    "repository": "",
+    "website": "https://counselorai.app",
+    "packages": [],
+    "remote_hosts": [
+      "api.counselorai.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-02T00:10:06.253374Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://counselorai.app",
+    "https://api.counselorai.app/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:05Z"
+}

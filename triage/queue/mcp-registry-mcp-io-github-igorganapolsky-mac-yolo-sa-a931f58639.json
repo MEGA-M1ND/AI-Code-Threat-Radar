@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-igorganapolsky-mac-yolo-sa-a931f58639",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.IgorGanapolsky/mac-yolo-safeguards",
+  "title": "MCP server io.github.IgorGanapolsky/mac-yolo-safeguards: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.IgorGanapolsky/mac-yolo-safeguards",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "macOS process-tree reaper, simulator runaway guard, and $10/mo token cap for AI coding agents.",
+    "repository": "https://github.com/IgorGanapolsky/mac-yolo-safeguards",
+    "website": "https://macyolosafeguards.io",
+    "packages": [],
+    "remote_hosts": [
+      "macyolosafeguards.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T13:44:58.533297Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/IgorGanapolsky/mac-yolo-safeguards",
+    "https://macyolosafeguards.io",
+    "https://macyolosafeguards.io/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:05Z"
+}

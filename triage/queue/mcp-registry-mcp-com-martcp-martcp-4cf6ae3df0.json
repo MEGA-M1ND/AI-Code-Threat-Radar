@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-martcp-martcp-4cf6ae3df0",
+  "source": "mcp-registry",
+  "key": "mcp:com.martcp/martcp",
+  "title": "MCP server com.martcp/martcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.martcp/martcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search Australian online stores and create checkout links the user pays for on the store's site.",
+    "repository": "",
+    "website": "https://www.martcp.com",
+    "packages": [],
+    "remote_hosts": [
+      "www.martcp.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T01:33:41.194293Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.martcp.com",
+    "https://www.martcp.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}

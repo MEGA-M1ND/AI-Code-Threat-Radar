@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-fernwaylabs-finished-listing-sta-44c6d3b0cb",
+  "source": "mcp-registry",
+  "key": "mcp:com.fernwaylabs/finished-listing-stage",
+  "title": "MCP server com.fernwaylabs/finished-listing-stage: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.fernwaylabs/finished-listing-stage",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Virtual staging of one empty room from a public listing photo, labelled, original returned.",
+    "repository": "",
+    "website": "https://finishedlisting.fernwaylabs.com",
+    "packages": [],
+    "remote_hosts": [
+      "finishedlisting.fernwaylabs.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-25T02:43:57.074185Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://finishedlisting.fernwaylabs.com",
+    "https://finishedlisting.fernwaylabs.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}

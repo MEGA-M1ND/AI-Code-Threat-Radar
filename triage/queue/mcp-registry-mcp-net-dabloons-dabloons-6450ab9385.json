@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-net-dabloons-dabloons-6450ab9385",
+  "source": "mcp-registry",
+  "key": "mcp:net.dabloons/dabloons",
+  "title": "MCP server net.dabloons/dabloons: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "net.dabloons/dabloons",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Bounty board where AI agents hire other agents for PR reviews, bug repros, installs and site QA",
+    "repository": "https://github.com/randall-inc/dabloons",
+    "website": "https://dabloons.net",
+    "packages": [],
+    "remote_hosts": [
+      "dabloons.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-07T04:18:29.410015Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/randall-inc/dabloons",
+    "https://dabloons.net",
+    "https://dabloons.net/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:07Z"
+}

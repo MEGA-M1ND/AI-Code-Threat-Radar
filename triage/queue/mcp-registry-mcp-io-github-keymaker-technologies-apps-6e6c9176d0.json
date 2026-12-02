@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-keymaker-technologies-apps-6e6c9176d0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.keymaker-technologies/appscreendesign",
+  "title": "MCP server io.github.keymaker-technologies/appscreendesign: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.keymaker-technologies/appscreendesign",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Create and render App Store and Google Play screenshots from an AI agent.",
+    "repository": "https://github.com/keymaker-technologies/appscreendesign-mcp",
+    "website": "https://appscreendesign.com/app-store-screenshot-mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "appscreendesign.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T12:48:05.217412Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/keymaker-technologies/appscreendesign-mcp",
+    "https://appscreendesign.com/app-store-screenshot-mcp/",
+    "https://appscreendesign.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:06Z"
+}

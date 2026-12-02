@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-jp-yomitasu-securityiot-theshop-jp-da9f5e8485",
+  "source": "mcp-registry",
+  "key": "mcp:jp.yomitasu/securityiot-theshop-jp",
+  "title": "MCP server jp.yomitasu/securityiot-theshop-jp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "jp.yomitasu/securityiot-theshop-jp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "防犯カメラ 監視カメラ ネットワークカメラ どこでもカメラ 住宅・店舗・事務所・駐車場・倉庫・建設現場・農地など…（securityiot.theshop.jp の内容を検索して答える。ヨミタス経由）",
+    "repository": "",
+    "website": "https://www.yomitasu.jp/sites/securityiot-theshop-jp/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.yomitasu.jp"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-20T06:30:12.940444Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.yomitasu.jp/sites/securityiot-theshop-jp/",
+    "https://mcp.yomitasu.jp/s/securityiot-theshop-jp/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:07Z"
+}

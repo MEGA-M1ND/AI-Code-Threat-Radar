@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-edsml-jz2321-quotemem-3521eaef50",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.edsml-jz2321/quotemem",
+  "title": "MCP server io.github.edsml-jz2321/quotemem: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.edsml-jz2321/quotemem",
+    "rule": "status-change",
+    "version": "0.3.4",
+    "status": "deprecated",
+    "description": "Auditable long-term memory for agents: source quotes, versioned updates and confirmed forgetting.",
+    "repository": "https://github.com/edsml-jz2321/QuoteMem",
+    "website": "https://github.com/edsml-jz2321/QuoteMem#readme",
+    "packages": [
+      "npm:quotemem"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T08:03:12.538284Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/edsml-jz2321/QuoteMem",
+    "https://github.com/edsml-jz2321/QuoteMem#readme"
+  ],
+  "discovered_at": "2026-12-02T02:58:06Z"
+}

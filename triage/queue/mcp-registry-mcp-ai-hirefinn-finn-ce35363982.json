@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-hirefinn-finn-ce35363982",
+  "source": "mcp-registry",
+  "key": "mcp:ai.hirefinn/finn",
+  "title": "MCP server ai.hirefinn/finn: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.hirefinn/finn",
+    "rule": "status-change",
+    "version": "2.16.1",
+    "status": "deprecated",
+    "description": "Run your workspace from your AI assistant: agents, calls, CRM, inbox and settings. OAuth sign-in.",
+    "repository": "",
+    "website": "https://www.allgasnobrakes.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.allgasnobrakes.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T02:47:11.339949Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.allgasnobrakes.ai",
+    "https://mcp.allgasnobrakes.ai/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:03Z"
+}

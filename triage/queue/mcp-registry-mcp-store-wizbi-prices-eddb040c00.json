@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-store-wizbi-prices-eddb040c00",
+  "source": "mcp-registry",
+  "key": "mcp:store.wizbi/prices",
+  "title": "MCP server store.wizbi/prices: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "store.wizbi/prices",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "Israeli supermarket prices, cheapest stores, baskets and your list. Sign in or free API key.",
+    "repository": "",
+    "website": "https://wizbi.store/developers",
+    "packages": [],
+    "remote_hosts": [
+      "wizbi.store"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-14T17:11:54.573833Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://wizbi.store/developers",
+    "https://wizbi.store/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:07Z"
+}

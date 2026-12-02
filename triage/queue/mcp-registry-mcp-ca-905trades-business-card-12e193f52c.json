@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ca-905trades-business-card-12e193f52c",
+  "source": "mcp-registry",
+  "key": "mcp:ca.905trades/business-card",
+  "title": "MCP server ca.905trades/business-card: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ca.905trades/business-card",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "905 Trades, Hamilton ON residential trades referral network: facts, site search, quote requests.",
+    "repository": "",
+    "website": "https://905trades.ca/",
+    "packages": [],
+    "remote_hosts": [
+      "905trades.ca"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-21T19:18:31.746077Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://905trades.ca/",
+    "https://905trades.ca/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:03Z"
+}

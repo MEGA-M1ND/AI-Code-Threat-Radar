@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-opsinlab-opsin-c78ce26ab3",
+  "source": "mcp-registry",
+  "key": "mcp:io.opsinlab/opsin",
+  "title": "MCP server io.opsinlab/opsin: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.opsinlab/opsin",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Autonomous lab for the agent economy: switches parts of AI agents on and off, signs what changes.",
+    "repository": "",
+    "website": "https://opsinlab.io",
+    "packages": [],
+    "remote_hosts": [
+      "opsinlab.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T18:03:17.582692Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://opsinlab.io",
+    "https://opsinlab.io/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:07Z"
+}

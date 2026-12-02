@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-dyiapanis-mediarag-1681123841",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.dyiapanis/mediarag",
+  "title": "MCP server io.github.dyiapanis/mediarag: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.dyiapanis/mediarag",
+    "rule": "status-change",
+    "version": "0.1.23",
+    "status": "deprecated",
+    "description": "Local, multimodal, retrieval augmented generation across your documents, images, audio and video.",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "pypi:mediarag"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-24T09:47:16.351344Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-02T02:58:06Z"
+}

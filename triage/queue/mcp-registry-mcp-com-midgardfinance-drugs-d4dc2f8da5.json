@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-midgardfinance-drugs-d4dc2f8da5",
+  "source": "mcp-registry",
+  "key": "mcp:com.midgardfinance/drugs",
+  "title": "MCP server com.midgardfinance/drugs: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.midgardfinance/drugs",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deprecated",
+    "description": "Obesity and incretin drug trials: weight loss by dose with its estimand, adverse events, catalysts",
+    "repository": "",
+    "website": "https://www.midgardfinance.com/obesity/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.midgardfinance.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-30T09:21:33.279477Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.midgardfinance.com/obesity/",
+    "https://mcp.midgardfinance.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}

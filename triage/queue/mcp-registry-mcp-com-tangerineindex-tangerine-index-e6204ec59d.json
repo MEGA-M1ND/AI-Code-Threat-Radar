@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-tangerineindex-tangerine-index-e6204ec59d",
+  "source": "mcp-registry",
+  "key": "mcp:com.tangerineindex/tangerine-index",
+  "title": "MCP server com.tangerineindex/tangerine-index: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.tangerineindex/tangerine-index",
+    "rule": "status-change",
+    "version": "0.4.1",
+    "status": "deleted",
+    "description": "Find products launched since ChatGPT by what they do, see what's trending, and what people said.",
+    "repository": "",
+    "website": "https://tangerineindex.com/en/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "tangerineindex.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-12T14:44:16.928952Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tangerineindex.com/en/mcp",
+    "https://tangerineindex.com/mcp"
+  ],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}

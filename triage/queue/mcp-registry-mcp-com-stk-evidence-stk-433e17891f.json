@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-com-stk-evidence-stk-433e17891f",
+  "source": "mcp-registry",
+  "key": "mcp:com.stk-evidence/stk",
+  "title": "MCP server com.stk-evidence/stk: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.stk-evidence/stk",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deleted",
+    "description": "STK's public rules for AI actions: which side an action is on, and a signed permission.",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "npm:stk-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T03:43:01.549132Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-02T02:58:04Z"
+}
