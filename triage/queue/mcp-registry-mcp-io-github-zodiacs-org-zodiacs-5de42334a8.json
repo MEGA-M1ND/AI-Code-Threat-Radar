@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-zodiacs-org-zodiacs-5de42334a8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.zodiacs-org/zodiacs",
+  "title": "MCP server io.github.zodiacs-org/zodiacs: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.zodiacs-org/zodiacs",
+    "rule": "status-change",
+    "version": "0.6.6",
+    "status": "deprecated",
+    "description": "Explore your birth chart, compatibility, horoscopes and the sky on days that matter.",
+    "repository": "",
+    "website": "https://zodiacs.org/developers/ai/",
+    "packages": [],
+    "remote_hosts": [
+      "zodiacs.org"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-08T09:07:53.348328Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://zodiacs.org/developers/ai/",
+    "https://zodiacs.org/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

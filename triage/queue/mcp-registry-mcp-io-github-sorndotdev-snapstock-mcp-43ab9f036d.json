@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-sorndotdev-snapstock-mcp-43ab9f036d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sorndotdev/snapstock-mcp",
+  "title": "MCP server io.github.sorndotdev/snapstock-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sorndotdev/snapstock-mcp",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Dividend safety scores, red flags, and dividend history for 1,912 US-listed dividend payers.",
+    "repository": "https://github.com/sorndotdev/snapstock-mcp",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/sorndotdev/snapstock-mcp/releases/download/v0.1.0/snapstock-mcp.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T18:42:26.370319Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sorndotdev/snapstock-mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

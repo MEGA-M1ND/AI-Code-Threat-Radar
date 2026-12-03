@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-moelayyan90-xguard-open-ve-ac8f57cb49",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.moelayyan90/xguard-open-verifier",
+  "title": "MCP server io.github.moelayyan90/xguard-open-verifier: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.moelayyan90/xguard-open-verifier",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Inspect signed x402 offers and merchant receipts against a local policy.",
+    "repository": "https://github.com/moelayyan90/XGuard",
+    "website": "https://xguardgate.com/open-verifier",
+    "packages": [
+      "mcpb:https://github.com/moelayyan90/XGuard/releases/download/open-verifier-v1.0.0/xguard-open-verifier.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T20:09:19.293091Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/moelayyan90/XGuard",
+    "https://xguardgate.com/open-verifier"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mcp-registry-mcp-io-github-ierehon1905-parcad-06f6ce7cbd",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ierehon1905/parcad",
+  "title": "MCP server io.github.ierehon1905/parcad: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ierehon1905/parcad",
+    "rule": "status-change",
+    "version": "0.0.32",
+    "status": "deprecated",
+    "description": "Parametric CAD as code: model 3D-printable parts on an exact B-rep kernel, measured.",
+    "repository": "https://github.com/ierehon1905/parcad",
+    "website": "https://parcad.dev",
+    "packages": [
+      "mcpb:https://github.com/ierehon1905/parcad/releases/download/v0.0.32/parcad-mcp-aarch64-apple-darwin.mcpb",
+      "mcpb:https://github.com/ierehon1905/parcad/releases/download/v0.0.32/parcad-mcp-x86_64-unknown-linux-gnu.mcpb",
+      "mcpb:https://github.com/ierehon1905/parcad/releases/download/v0.0.32/parcad-mcp-x86_64-pc-windows-msvc.mcpb"
+    ],
+    "remote_hosts": [
+      "mcp.parcad.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T23:11:44.574152Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ierehon1905/parcad",
+    "https://parcad.dev",
+    "https://mcp.parcad.dev/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

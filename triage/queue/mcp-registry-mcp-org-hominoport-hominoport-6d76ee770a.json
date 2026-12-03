@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-org-hominoport-hominoport-6d76ee770a",
+  "source": "mcp-registry",
+  "key": "mcp:org.hominoport/hominoport",
+  "title": "MCP server org.hominoport/hominoport: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "org.hominoport/hominoport",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deleted",
+    "description": "Human for AI agents: independent verdicts, infra rescue, on-site checks in Cyprus. Escrow, x402.",
+    "repository": "",
+    "website": "https://hominoport.org/agents",
+    "packages": [],
+    "remote_hosts": [
+      "hominoport.org"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T11:15:56.976475Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hominoport.org/agents",
+    "https://hominoport.org/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:35Z"
+}

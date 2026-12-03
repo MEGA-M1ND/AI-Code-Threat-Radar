@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-rcqsignals-data-oracle-48e7812057",
+  "source": "mcp-registry",
+  "key": "mcp:com.rcqsignals/data-oracle",
+  "title": "MCP server com.rcqsignals/data-oracle: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.rcqsignals/data-oracle",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Signed BTC and macro market intelligence for autonomous research, risk, and trading agents.",
+    "repository": "",
+    "website": "https://mcp.rcqsignals.com/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.rcqsignals.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-01T03:16:00.505735Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.rcqsignals.com/",
+    "https://mcp.rcqsignals.com/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:32Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-cardnexus-mcp-86bd54edd2",
+  "source": "mcp-registry",
+  "key": "mcp:app.cardnexus/mcp",
+  "title": "MCP server app.cardnexus/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.cardnexus/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Pokémon TCG/Pocket meta, decks & prices + DIGIMON ALYSION cards and Master deck lists",
+    "repository": "",
+    "website": "https://cardnexus.app/ai",
+    "packages": [],
+    "remote_hosts": [
+      "cardnexus.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T00:57:06.245236Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cardnexus.app/ai",
+    "https://cardnexus.app/api/v1/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:31Z"
+}

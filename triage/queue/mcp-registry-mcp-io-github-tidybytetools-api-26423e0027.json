@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-api-26423e0027",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/api",
+  "title": "MCP server io.github.tidybytetools/api: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/api",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Remote MCP for JSON repair, hashing, formatting, IDs, dates, units, and other small tools.",
+    "repository": "",
+    "website": "https://tidybytetools.tidybytetools.workers.dev",
+    "packages": [],
+    "remote_hosts": [
+      "tidybytetools.tidybytetools.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T02:11:51.213214Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tidybytetools.tidybytetools.workers.dev",
+    "https://tidybytetools.tidybytetools.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

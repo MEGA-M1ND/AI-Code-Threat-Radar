@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-atilaahmettaner-tradingvie-5ba8926a16",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.atilaahmettaner/tradingview-mcp",
+  "title": "MCP server io.github.atilaahmettaner/tradingview-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.atilaahmettaner/tradingview-mcp",
+    "rule": "status-change",
+    "version": "0.9.1",
+    "status": "deleted",
+    "description": "Market analysis for AI assistants: screeners, multi-timeframe analysis, backtests, in-chat charts.",
+    "repository": "https://github.com/atilaahmettaner/tradingview-mcp",
+    "website": "https://tradingmcp.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.cryptosieve.com",
+      "mcp.tradingmcp.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T20:53:34.354821Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/atilaahmettaner/tradingview-mcp",
+    "https://tradingmcp.ai",
+    "https://mcp.tradingmcp.ai/mcp",
+    "https://mcp.cryptosieve.com/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:33Z"
+}

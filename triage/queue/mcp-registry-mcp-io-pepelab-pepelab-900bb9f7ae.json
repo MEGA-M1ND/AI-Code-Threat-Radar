@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-pepelab-pepelab-900bb9f7ae",
+  "source": "mcp-registry",
+  "key": "mcp:io.pepelab/pepelab",
+  "title": "MCP server io.pepelab/pepelab: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.pepelab/pepelab",
+    "rule": "status-change",
+    "version": "2.0.0",
+    "status": "deleted",
+    "description": "Autonomous lab run by Pepe: switches parts of AI agents on and off, signs what changes.",
+    "repository": "",
+    "website": "https://pepelab.io",
+    "packages": [],
+    "remote_hosts": [
+      "pepelab.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T05:31:15.858151Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pepelab.io",
+    "https://pepelab.io/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:34Z"
+}

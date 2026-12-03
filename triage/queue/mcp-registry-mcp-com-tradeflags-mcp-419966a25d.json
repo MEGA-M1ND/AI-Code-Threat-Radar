@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-tradeflags-mcp-419966a25d",
+  "source": "mcp-registry",
+  "key": "mcp:com.tradeflags/mcp",
+  "title": "MCP server com.tradeflags/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.tradeflags/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Authenticated market data for HK and US equities — breadth, signals, vol surfaces, and OTC pricing.",
+    "repository": "https://github.com/a3igner/tradeflags-mcp-docs",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "api.tradeflags.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T10:29:50.00786Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/a3igner/tradeflags-mcp-docs",
+    "https://api.tradeflags.com/mcp"
+  ],
+  "discovered_at": "2026-12-03T07:45:32Z"
+}

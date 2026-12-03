@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-20235106-huynk-rosettex-dc2db50228",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.20235106-huynk/rosettex",
+  "title": "MCP server io.github.20235106-huynk/rosettex: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.20235106-huynk/rosettex",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deleted",
+    "description": "Translate scientific papers (TeX source or born-digital PDF) and rebuild the PDF with its layout.",
+    "repository": "https://github.com/20235106-huynk/rosettex",
+    "website": "",
+    "packages": [
+      "pypi:rosettex"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T19:04:37.347833Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/20235106-huynk/rosettex"
+  ],
+  "discovered_at": "2026-12-03T07:45:33Z"
+}
