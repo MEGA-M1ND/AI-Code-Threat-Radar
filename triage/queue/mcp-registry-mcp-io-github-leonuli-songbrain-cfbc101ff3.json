@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-leonuli-songbrain-cfbc101ff3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.LeonUli/songbrain",
+  "title": "MCP server io.github.LeonUli/songbrain: status change",
+  "why": "the registry moved this server from deprecated to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.LeonUli/songbrain",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Song in, video plan out: beat grid, best moments, timed lyrics, story and a beat-synced shot plan.",
+    "repository": "https://github.com/LeonUli/songbrain",
+    "website": "https://www.songbrain.ai/docs/api",
+    "packages": [],
+    "remote_hosts": [
+      "api.songbrain.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-06T17:51:30.796257Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LeonUli/songbrain",
+    "https://www.songbrain.ai/docs/api",
+    "https://api.songbrain.ai/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:58Z"
+}

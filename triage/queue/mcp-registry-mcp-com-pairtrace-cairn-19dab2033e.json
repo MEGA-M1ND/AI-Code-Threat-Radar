@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-pairtrace-cairn-19dab2033e",
+  "source": "mcp-registry",
+  "key": "mcp:com.pairtrace/cairn",
+  "title": "MCP server com.pairtrace/cairn: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.pairtrace/cairn",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Saves how you corrected your AI's work. Your next AI reads it before a similar task.",
+    "repository": "",
+    "website": "https://pairtrace.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.pairtrace.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T06:10:29.448551Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pairtrace.com",
+    "https://mcp.pairtrace.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:57Z"
+}

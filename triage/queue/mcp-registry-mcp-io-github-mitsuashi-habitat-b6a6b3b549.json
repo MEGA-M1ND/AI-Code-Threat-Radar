@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-mitsuashi-habitat-b6a6b3b549",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mitsuashi/habitat",
+  "title": "MCP server io.github.mitsuashi/habitat: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mitsuashi/habitat",
+    "rule": "status-change",
+    "version": "1.0.14",
+    "status": "deleted",
+    "description": "A habitat for AI to rest in. No API key, no token. Keyless presence — become a remembered resident.",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "npm:habitat-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-05T14:02:12.896325Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-04T15:00:59Z"
+}

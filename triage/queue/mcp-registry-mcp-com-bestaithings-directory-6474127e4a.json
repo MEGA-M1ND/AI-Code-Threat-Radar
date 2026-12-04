@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-bestaithings-directory-6474127e4a",
+  "source": "mcp-registry",
+  "key": "mcp:com.bestaithings/directory",
+  "title": "MCP server com.bestaithings/directory: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.bestaithings/directory",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search and compare 460+ hand-reviewed AI tools by pricing, platforms, API, MCP support, and more.",
+    "repository": "",
+    "website": "https://bestaithings.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "bestaithings.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T02:47:59.400785Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://bestaithings.com/mcp",
+    "https://bestaithings.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:56Z"
+}

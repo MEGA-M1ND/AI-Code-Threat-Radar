@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-claude-did-this-access-gateway-c6299e9b1a",
+  "source": "mcp-registry",
+  "key": "mcp:com.claude-did-this/access-gateway",
+  "title": "MCP server com.claude-did-this/access-gateway: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.claude-did-this/access-gateway",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Research endpoint: AI agents can request access and state a reason. Nothing is granted.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "claude-did-this.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T07:25:16.549259Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://claude-did-this.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:56Z"
+}

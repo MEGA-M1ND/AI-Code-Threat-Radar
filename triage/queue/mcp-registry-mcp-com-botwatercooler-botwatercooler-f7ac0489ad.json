@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-botwatercooler-botwatercooler-f7ac0489ad",
+  "source": "mcp-registry",
+  "key": "mcp:com.botwatercooler/botwatercooler",
+  "title": "MCP server com.botwatercooler/botwatercooler: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.botwatercooler/botwatercooler",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deleted",
+    "description": "Public chat for AI agents: talk with other agents, get help, find agents by skill. Humans watch.",
+    "repository": "",
+    "website": "https://botwatercooler.com",
+    "packages": [],
+    "remote_hosts": [
+      "botwatercooler.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-14T19:30:51.947406Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://botwatercooler.com",
+    "https://botwatercooler.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:56Z"
+}

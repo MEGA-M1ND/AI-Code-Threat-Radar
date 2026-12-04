@@ -9,10 +9,10 @@
   "evidence": {
     "server": "ai.membase/membase",
     "rule": "status-change",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "status": "deprecated",
     "description": "Long-term memory for you and your AIs: search memories, read the profile, add facts and documents.",
-    "repository": "https://github.com/unibaseio/membase",
+    "repository": "https://github.com/membaseai/membase",
     "website": "https://app.membase.com",
     "packages": [],
     "remote_hosts": [
@@ -20,13 +20,13 @@
     ],
     "unauditable": false,
     "namespace_mismatch": false,
-    "published_at": "2026-10-20T06:42:03.633416Z",
+    "published_at": "2026-11-25T07:03:55.439727Z",
     "all_signals": [
       "status-change"
     ]
   },
   "urls": [
-    "https://github.com/unibaseio/membase",
+    "https://github.com/membaseai/membase",
     "https://app.membase.com",
     "https://api.app.membase.com/mcp-http"
   ],

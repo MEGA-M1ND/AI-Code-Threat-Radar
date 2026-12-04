@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-sedis-ab-mcp-be26f0d2df",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sedis-ab/mcp",
+  "title": "MCP server io.github.sedis-ab/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sedis-ab/mcp",
+    "rule": "status-change",
+    "version": "1.2.1",
+    "status": "deprecated",
+    "description": "Read-only MCP tools for the Sedis PartnerAPI v2 (Bolagsanalys + Fastighetsbenchmark).",
+    "repository": "https://github.com/sedis-ab/sedis-mcp",
+    "website": "https://www.sedis.se/fraga-sedis/",
+    "packages": [
+      "npm:@sedis/mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-20T06:21:06.440537Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sedis-ab/sedis-mcp",
+    "https://www.sedis.se/fraga-sedis/"
+  ],
+  "discovered_at": "2026-12-04T15:01:00Z"
+}

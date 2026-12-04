@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-fean-developer-mongodb-rea-0417d69fec",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fean-developer/mongodb-readonly-mcp",
+  "title": "MCP server io.github.fean-developer/mongodb-readonly-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fean-developer/mongodb-readonly-mcp",
+    "rule": "status-change",
+    "version": "2.0.0",
+    "status": "deleted",
+    "description": "Read-only MongoDB queries with database, collection and field policies.",
+    "repository": "https://github.com/fean-developer/mongodb-mcp",
+    "website": "https://github.com/fean-developer/mongodb-mcp",
+    "packages": [
+      "npm:@fean-developer/mongodb-readonly-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T17:52:30.353662Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fean-developer/mongodb-mcp",
+    "https://github.com/fean-developer/mongodb-mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:59Z"
+}

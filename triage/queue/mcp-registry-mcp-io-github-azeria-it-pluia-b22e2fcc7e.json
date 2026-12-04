@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-azeria-it-pluia-b22e2fcc7e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.AZERIA-IT/pluia",
+  "title": "MCP server io.github.AZERIA-IT/pluia: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.AZERIA-IT/pluia",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "French zoning (PLU) for any address or parcel in France, rules cited with the official PDF page.",
+    "repository": "",
+    "website": "https://pluia.fr/ia",
+    "packages": [],
+    "remote_hosts": [
+      "pluia.fr"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-22T13:27:27.408594Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pluia.fr/ia",
+    "https://pluia.fr/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:58Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-ivanolegvak-sonar-mcp-24fca3c792",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Ivanolegvak/sonar-mcp",
+  "title": "MCP server io.github.Ivanolegvak/sonar-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Ivanolegvak/sonar-mcp",
+    "rule": "status-change",
+    "version": "0.3.3",
+    "status": "deprecated",
+    "description": "Company register lookups and KYB checks: registries, sanctions, PEP, offshore leaks, adverse media.",
+    "repository": "https://github.com/Ivanolegvak/getsonar-mcp",
+    "website": "https://getsonar.report/integrations",
+    "packages": [
+      "pypi:getsonar-mcp"
+    ],
+    "remote_hosts": [
+      "sonar-mcp.sonar-mcp-remote.workers.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T17:04:07.122229Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Ivanolegvak/getsonar-mcp",
+    "https://getsonar.report/integrations",
+    "https://sonar-mcp.sonar-mcp-remote.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:58Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-reddatetech-realagent-mcp-a2f30d90ac",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.RedDateTech/realagent-mcp",
+  "title": "MCP server io.github.RedDateTech/realagent-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.RedDateTech/realagent-mcp",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deleted",
+    "description": "AI agent real-name identity: SM2 keypair, QR real-name link, SD-JWT VP generate/verify.",
+    "repository": "https://github.com/RedDateTech/RealAgentMCP",
+    "website": "https://github.com/RedDateTech/RealAgentMCP",
+    "packages": [
+      "npm:realagent-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-22T07:14:38.882276Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/RedDateTech/RealAgentMCP",
+    "https://github.com/RedDateTech/RealAgentMCP"
+  ],
+  "discovered_at": "2026-12-04T15:00:58Z"
+}

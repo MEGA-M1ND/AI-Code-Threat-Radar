@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-gratise-glamour-bfdcb3f696",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.gratise/glamour",
+  "title": "MCP server io.github.gratise/glamour: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.gratise/glamour",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Browser-measured visual debugging and verification tools for coding agents.",
+    "repository": "https://github.com/gratise/glamour",
+    "website": "",
+    "packages": [
+      "npm:glamour-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-27T12:58:30.757726Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/gratise/glamour"
+  ],
+  "discovered_at": "2026-12-04T15:00:59Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-soyeladice-svg-burs-ia-ac2fffbff4",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.soyeladice-svg/burs-ia",
+  "title": "MCP server io.github.soyeladice-svg/burs-ia: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.soyeladice-svg/burs-ia",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Public MCP for agent verification, work discovery and governed interoperability.",
+    "repository": "",
+    "website": "https://burs-ia.com/",
+    "packages": [],
+    "remote_hosts": [
+      "burs-ia.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-02T19:22:40.870178Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://burs-ia.com/",
+    "https://burs-ia.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:01:00Z"
+}

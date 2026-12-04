@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-airsurf-airsurf-f3d5d0b149",
+  "source": "mcp-registry",
+  "key": "mcp:app.airsurf/airsurf",
+  "title": "MCP server app.airsurf/airsurf: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.airsurf/airsurf",
+    "rule": "status-change",
+    "version": "1.6.30",
+    "status": "deprecated",
+    "description": "Docs, tables, issues, projects, calendar and designs of an Airsurf workspace: search, read, write.",
+    "repository": "",
+    "website": "https://airsurf.app/developers/ecosystem#mcp",
+    "packages": [],
+    "remote_hosts": [
+      "airsurf.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T17:36:11.751996Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://airsurf.app/developers/ecosystem#mcp",
+    "https://airsurf.app/api/v1/eco/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:56Z"
+}

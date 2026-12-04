@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-coinprice-mcp-08de7b05c1",
+  "source": "mcp-registry",
+  "key": "mcp:dev.coinprice/mcp",
+  "title": "MCP server dev.coinprice/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.coinprice/mcp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Crypto prices, candles, futures and prediction odds. Price lookups work without a key.",
+    "repository": "",
+    "website": "https://coinprice.dev",
+    "packages": [],
+    "remote_hosts": [
+      "api.coinprice.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T16:27:12.761448Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://coinprice.dev",
+    "https://api.coinprice.dev/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:57Z"
+}

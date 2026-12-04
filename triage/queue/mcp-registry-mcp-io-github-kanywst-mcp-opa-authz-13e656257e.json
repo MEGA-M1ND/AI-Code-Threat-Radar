@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-kanywst-mcp-opa-authz-13e656257e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.kanywst/mcp-opa-authz",
+  "title": "MCP server io.github.kanywst/mcp-opa-authz: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.kanywst/mcp-opa-authz",
+    "rule": "status-change",
+    "version": "0.7.0",
+    "status": "deprecated",
+    "description": "Authorization answers from real policy code: evaluate Rego locally, or ask an AuthZEN 1.0 PDP.",
+    "repository": "https://github.com/kanywst/mcp-opa-authz",
+    "website": "https://github.com/kanywst/mcp-opa-authz#readme",
+    "packages": [
+      "oci:ghcr.io/kanywst/mcp-opa-authz:0.7.0"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T13:33:29.3489Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kanywst/mcp-opa-authz",
+    "https://github.com/kanywst/mcp-opa-authz#readme"
+  ],
+  "discovered_at": "2026-12-04T15:00:59Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-umbertobiz-pinin-954a7493a6",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.UmbertoBiz/pinin",
+  "title": "MCP server io.github.UmbertoBiz/pinin: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.UmbertoBiz/pinin",
+    "rule": "status-change",
+    "version": "1.1.3",
+    "status": "deprecated",
+    "description": "Restore, colorize and upscale old photographs. Enterprise plan required, one credit per restoration.",
+    "repository": "https://github.com/UmbertoBiz/pinin-mcp",
+    "website": "https://pinin.ai/developers/docs",
+    "packages": [
+      "npm:pinin-mcp"
+    ],
+    "remote_hosts": [
+      "pinin.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T00:30:19.733242Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/UmbertoBiz/pinin-mcp",
+    "https://pinin.ai/developers/docs",
+    "https://pinin.ai/api/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:58Z"
+}

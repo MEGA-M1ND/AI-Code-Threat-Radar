@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-youtubevideototranscript-youtube-3308c939ff",
+  "source": "mcp-registry",
+  "key": "mcp:com.youtubevideototranscript/youtube-transcript",
+  "title": "MCP server com.youtubevideototranscript/youtube-transcript: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.youtubevideototranscript/youtube-transcript",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Fetch public YouTube transcripts as text, Markdown, SRT, WebVTT or JSON via OAuth or API key.",
+    "repository": "https://github.com/vsaranyuk/youtube-transcript-mcp",
+    "website": "https://subtextapi.com/api",
+    "packages": [],
+    "remote_hosts": [
+      "subtextapi.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T15:57:45.550364Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/vsaranyuk/youtube-transcript-mcp",
+    "https://subtextapi.com/api",
+    "https://subtextapi.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:57Z"
+}

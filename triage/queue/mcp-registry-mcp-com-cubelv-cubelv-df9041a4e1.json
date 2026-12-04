@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-cubelv-cubelv-df9041a4e1",
+  "source": "mcp-registry",
+  "key": "mcp:com.cubelv/cubelv",
+  "title": "MCP server com.cubelv/cubelv: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.cubelv/cubelv",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Build your own automation app. Work with your CubeLV notes, to-dos, agents and tools.",
+    "repository": "",
+    "website": "https://cubelv.com/en/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "app-api.cubelv.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T11:42:34.030473Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cubelv.com/en/mcp/",
+    "https://app-api.cubelv.com/mcp"
+  ],
+  "discovered_at": "2026-12-04T15:00:56Z"
+}

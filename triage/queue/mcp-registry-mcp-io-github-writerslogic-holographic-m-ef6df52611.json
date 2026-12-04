@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-writerslogic-holographic-m-ef6df52611",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.writerslogic/holographic-memory-mcp",
+  "title": "MCP server io.github.writerslogic/holographic-memory-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.writerslogic/holographic-memory-mcp",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deleted",
+    "description": "Local persistent memory for AI agents with recall, search, forgetting, and encrypted storage.",
+    "repository": "https://github.com/writerslogic/holographic-memory",
+    "website": "https://holographic-memory.com/",
+    "packages": [
+      "npm:holographic-memory-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-25T23:47:33.998347Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/writerslogic/holographic-memory",
+    "https://holographic-memory.com/"
+  ],
+  "discovered_at": "2026-12-04T15:01:00Z"
+}
