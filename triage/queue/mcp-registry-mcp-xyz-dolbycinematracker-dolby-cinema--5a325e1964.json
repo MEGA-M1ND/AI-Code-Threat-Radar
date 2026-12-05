@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-dolbycinematracker-dolby-cinema--5a325e1964",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.dolbycinematracker/dolby-cinema-tracker",
+  "title": "MCP server xyz.dolbycinematracker/dolby-cinema-tracker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.dolbycinematracker/dolby-cinema-tracker",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "AMC Dolby, IMAX and PRIME showtimes and drops; planner and alerts, $4.99/mo after 7-day free trial.",
+    "repository": "",
+    "website": "https://dolbycinematracker.xyz/agents",
+    "packages": [],
+    "remote_hosts": [
+      "dolbycinematracker.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T10:52:58.881945Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dolbycinematracker.xyz/agents",
+    "https://dolbycinematracker.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-05T15:45:43Z"
+}

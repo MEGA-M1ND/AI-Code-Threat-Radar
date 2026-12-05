@@ -1,0 +1,39 @@
+{
+  "id": "slopsquat-npm-claude-code-cli-bb2161a9e6",
+  "source": "slopsquat",
+  "key": "npm:claude-code-cli",
+  "title": "claude-code-cli (npm) resembles claude-code",
+  "why": "claude-code with a plausible-looking affix attached",
+  "suggested_category": "slopsquat-package",
+  "confidence": "low",
+  "evidence": {
+    "registry": "npm",
+    "name": "claude-code-cli",
+    "target": "claude-code",
+    "rule": "affix",
+    "distance": 0,
+    "created": "2026-11-05T04:03:28.686Z",
+    "last_release": "2026-11-05T13:04:13.507Z",
+    "release_count": 5,
+    "versions": [
+      "0.0.0-stage",
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0"
+    ],
+    "maintainers": [
+      "kaudkfle"
+    ],
+    "repository": "git+https://github.com/shamsnasiru-netizen/claude-code-cli.git",
+    "description": "Manage your Claude Code configuration, sessions, and API keys from the terminal",
+    "latest_version": "0.3.0",
+    "publisher": "kaudkfle",
+    "age_days": 30.5,
+    "found_via": "claude-code"
+  },
+  "urls": [
+    "https://www.npmjs.com/package/claude-code-cli"
+  ],
+  "discovered_at": "2026-12-05T15:46:31Z"
+}

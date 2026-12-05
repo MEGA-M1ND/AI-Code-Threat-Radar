@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-org-getopenmortgage-openmortgage-f7e9cc2490",
+  "source": "mcp-registry",
+  "key": "mcp:org.getopenmortgage/openmortgage",
+  "title": "MCP server org.getopenmortgage/openmortgage: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "org.getopenmortgage/openmortgage",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Federal HMDA mortgage records by lender: applications, denials, rate spread and closing costs.",
+    "repository": "",
+    "website": "https://getopenmortgage.org/",
+    "packages": [],
+    "remote_hosts": [
+      "getopenmortgage.org"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T05:30:36.23449Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://getopenmortgage.org/",
+    "https://getopenmortgage.org/mcp"
+  ],
+  "discovered_at": "2026-12-05T15:45:42Z"
+}

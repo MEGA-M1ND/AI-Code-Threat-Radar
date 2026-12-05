@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-it-proofprofile-proofit-free-683d62a6ae",
+  "source": "mcp-registry",
+  "key": "mcp:it.proofprofile/proofit-free",
+  "title": "MCP server it.proofprofile/proofit-free: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "it.proofprofile/proofit-free",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deprecated",
+    "description": "Free search of 10 million recordings from before 2022, for checking AI generated songs.",
+    "repository": "",
+    "website": "https://proofprofile.it",
+    "packages": [],
+    "remote_hosts": [
+      "proofprofile.it"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T14:35:30.510974Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://proofprofile.it",
+    "https://proofprofile.it/mcp"
+  ],
+  "discovered_at": "2026-12-05T15:45:42Z"
+}

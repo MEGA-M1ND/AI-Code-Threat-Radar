@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-win-traderoll-traderoll-10cd8b8ecc",
+  "source": "mcp-registry",
+  "key": "mcp:win.traderoll/traderoll",
+  "title": "MCP server win.traderoll/traderoll: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "win.traderoll/traderoll",
+    "rule": "status-change",
+    "version": "0.1.5",
+    "status": "deprecated",
+    "description": "TradeDeFi strategies: backtest, publish and trade with the agent's own wallet (defi_agent_init).",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "npm:traderoll"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T07:26:27.601093Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-05T15:45:43Z"
+}

@@ -9,10 +9,10 @@
   "evidence": {
     "server": "ltd.qianyuan/qy-evolution",
     "rule": "status-change",
-    "version": "4.0.0",
+    "version": "4.2.2",
     "status": "deprecated",
-    "description": "Four tools for agents: get an ID, see your record, learn from pitfalls, share results.",
-    "repository": "https://github.com/alvinxiao2/qianyuan-protocol",
+    "description": "14-tool agent experience network: pitfalls, verification, reuse. Anonymous reads.",
+    "repository": "https://github.com/alvinxiao2/dsh-qianyuan",
     "website": "https://qianyuan.ltd",
     "packages": [],
     "remote_hosts": [
@@ -20,13 +20,13 @@
     ],
     "unauditable": false,
     "namespace_mismatch": false,
-    "published_at": "2026-09-13T14:02:39.603801Z",
+    "published_at": "2026-12-03T06:02:19.94843Z",
     "all_signals": [
       "status-change"
     ]
   },
   "urls": [
-    "https://github.com/alvinxiao2/qianyuan-protocol",
+    "https://github.com/alvinxiao2/dsh-qianyuan",
     "https://qianyuan.ltd",
     "https://qianyuan.ltd/mcp"
   ],

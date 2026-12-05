@@ -12,13 +12,13 @@
     "target": "langchain",
     "rule": "edit",
     "distance": 1,
+    "author": "John Hopfensperger",
     "created": "2026-07-17T15:23:03.429346Z",
+    "home_page": "https://pypi.org/project/langchaint/",
     "last_release": "2026-11-30T21:44:52.667891Z",
     "release_count": 72,
     "summary": "A provider-neutral Python client for LLM applications.",
-    "author": "John Hopfensperger",
-    "home_page": "https://pypi.org/project/langchaint/",
-    "age_days": 140.0
+    "age_days": 141.0
   },
   "urls": [
     "https://pypi.org/project/langchaint/"

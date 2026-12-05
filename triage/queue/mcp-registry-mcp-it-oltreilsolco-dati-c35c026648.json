@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-it-oltreilsolco-dati-c35c026648",
+  "source": "mcp-registry",
+  "key": "mcp:it.oltreilsolco/dati",
+  "title": "MCP server it.oltreilsolco/dati: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "it.oltreilsolco/dati",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Serie storiche su agricoltura, acqua e irrigazione, con la fonte originale di ogni dato.",
+    "repository": "",
+    "website": "https://oltreilsolco.it",
+    "packages": [],
+    "remote_hosts": [
+      "oltreilsolco.it"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-05T21:42:12.546316Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://oltreilsolco.it",
+    "https://oltreilsolco.it/mcp"
+  ],
+  "discovered_at": "2026-12-05T15:45:42Z"
+}
