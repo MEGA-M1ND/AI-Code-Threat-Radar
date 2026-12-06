@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-getsingularis-singularis-a64254c327",
+  "source": "mcp-registry",
+  "key": "mcp:com.getsingularis/singularis",
+  "title": "MCP server com.getsingularis/singularis: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.getsingularis/singularis",
+    "rule": "status-change",
+    "version": "0.1.11",
+    "status": "deleted",
+    "description": "Unlimited computation for agents. Results depend on your equipment; GPU optional.",
+    "repository": "https://github.com/oov1317/singularis-mcp",
+    "website": "https://getsingularis.com",
+    "packages": [
+      "pypi:singularis-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T17:34:42.151718Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/oov1317/singularis-mcp",
+    "https://getsingularis.com"
+  ],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-io-github-dorianchn-agent-canary-e0d407d649",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.DorianChn/agent-canary",
+  "title": "MCP server io.github.DorianChn/agent-canary: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.DorianChn/agent-canary",
+    "rule": "status-change",
+    "version": "1.2.7",
+    "status": "deleted",
+    "description": "Free V1: inert MCP decoys and canary tokens detect AI-agent compromise signals. Local stdio server.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-23T08:23:49.120935Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

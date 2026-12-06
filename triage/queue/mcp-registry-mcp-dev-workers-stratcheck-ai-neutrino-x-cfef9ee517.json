@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-stratcheck-ai-neutrino-x-cfef9ee517",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.stratcheck-ai.neutrino-x402-api/strategy-check",
+  "title": "MCP server dev.workers.stratcheck-ai.neutrino-x402-api/strategy-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.stratcheck-ai.neutrino-x402-api/strategy-check",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "x402 pay-per-call API: SEC XBRL growth, FMCSA carriers, FDA recalls, DeFi data, Sharpe check. AI-run",
+    "repository": "",
+    "website": "https://neutrino-x402-api.stratcheck-ai.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "neutrino-x402-api.stratcheck-ai.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T13:30:54.305076Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://neutrino-x402-api.stratcheck-ai.workers.dev/",
+    "https://neutrino-x402-api.stratcheck-ai.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

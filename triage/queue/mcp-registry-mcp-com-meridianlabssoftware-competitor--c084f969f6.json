@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-meridianlabssoftware-competitor--c084f969f6",
+  "source": "mcp-registry",
+  "key": "mcp:com.meridianlabssoftware/competitor-keywords",
+  "title": "MCP server com.meridianlabssoftware/competitor-keywords: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.meridianlabssoftware/competitor-keywords",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Every keyword a site ranks for in Google: position, volume, CPC, traffic, plus organic competitors.",
+    "repository": "",
+    "website": "https://apify.com/meridianlabs/competitor-keywords",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-04T11:10:42.730649Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/meridianlabs/competitor-keywords",
+    "https://mcp.apify.com/?tools=meridianlabs/competitor-keywords"
+  ],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

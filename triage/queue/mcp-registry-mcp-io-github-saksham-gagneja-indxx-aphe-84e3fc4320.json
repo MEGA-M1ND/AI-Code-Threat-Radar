@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-io-github-saksham-gagneja-indxx-aphe-84e3fc4320",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.saksham-gagneja-indxx/aphelion",
+  "title": "MCP server io.github.saksham-gagneja-indxx/aphelion: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.saksham-gagneja-indxx/aphelion",
+    "rule": "status-change",
+    "version": "0.0.1",
+    "status": "deleted",
+    "description": "Aphelion: LinkedIn reel automation with AI - upload, caption, schedule, and publish via Claude.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-22T04:10:42.429343Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-vibeprogramm-kwin-mcp-4d661a7094",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.VibeProgramm/kwin-mcp",
+  "title": "MCP server io.github.VibeProgramm/kwin-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.VibeProgramm/kwin-mcp",
+    "rule": "status-change",
+    "version": "0.9.0",
+    "status": "deleted",
+    "description": "KDE Plasma 6 Wayland GUI automation for AI agents: 30 tools (EIS input, screenshots, AT-SPI2).",
+    "repository": "https://github.com/VibeProgramm/kwin-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-08T04:03:48.155738Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/VibeProgramm/kwin-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

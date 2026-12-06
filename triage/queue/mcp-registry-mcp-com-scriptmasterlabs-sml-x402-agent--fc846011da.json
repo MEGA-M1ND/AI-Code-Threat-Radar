@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-com-scriptmasterlabs-sml-x402-agent--fc846011da",
+  "source": "mcp-registry",
+  "key": "mcp:com.scriptmasterlabs/sml-x402-agent-wallet",
+  "title": "MCP server com.scriptmasterlabs/sml-x402-agent-wallet: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.scriptmasterlabs/sml-x402-agent-wallet",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Agent payer wallet: trust pre-flight, spend leash, Verdict step-up, evidence log.",
+    "repository": "https://gitlab.com/script-master-labs-llc-group/x402-kit",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T05:48:18.313261Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gitlab.com/script-master-labs-llc-group/x402-kit"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

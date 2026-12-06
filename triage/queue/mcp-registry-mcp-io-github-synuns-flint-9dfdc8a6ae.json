@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-io-github-synuns-flint-9dfdc8a6ae",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.synuns/flint",
+  "title": "MCP server io.github.synuns/flint: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.synuns/flint",
+    "rule": "status-change",
+    "version": "1.47.2",
+    "status": "deleted",
+    "description": "Agent long-term memory with search, recording, and hot injection for AI coding agents",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T15:24:17.803588Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

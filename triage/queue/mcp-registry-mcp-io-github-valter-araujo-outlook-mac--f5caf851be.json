@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-valter-araujo-outlook-mac--f5caf851be",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.valter-araujo/outlook-mac-mcp",
+  "title": "MCP server io.github.valter-araujo/outlook-mac-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.valter-araujo/outlook-mac-mcp",
+    "rule": "status-change",
+    "version": "0.9.0",
+    "status": "deleted",
+    "description": "MCP server for Outlook personal accounts (Hotmail/Outlook.com) via Microsoft Graph API",
+    "repository": "https://github.com/valter-araujo/outlook-mac-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-17T21:36:15.400336Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/valter-araujo/outlook-mac-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-heyrole-heyrole-c65014dd0d",
+  "source": "mcp-registry",
+  "key": "mcp:ai.heyrole/heyrole",
+  "title": "MCP server ai.heyrole/heyrole: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.heyrole/heyrole",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search remote jobs, read postings and get application links. No account or API key required.",
+    "repository": "",
+    "website": "https://heyrole.ai/developers",
+    "packages": [],
+    "remote_hosts": [
+      "heyrole.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-15T05:30:23.848943Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://heyrole.ai/developers",
+    "https://heyrole.ai/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

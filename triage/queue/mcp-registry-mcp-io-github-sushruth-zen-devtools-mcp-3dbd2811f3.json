@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-sushruth-zen-devtools-mcp-3dbd2811f3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sushruth/zen-devtools-mcp",
+  "title": "MCP server io.github.sushruth/zen-devtools-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sushruth/zen-devtools-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Attach firefox-devtools-mcp to your running Zen or Firefox, auto-restarting with Marionette.",
+    "repository": "https://github.com/sushruth/zen-devtools-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T19:31:55.569986Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sushruth/zen-devtools-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

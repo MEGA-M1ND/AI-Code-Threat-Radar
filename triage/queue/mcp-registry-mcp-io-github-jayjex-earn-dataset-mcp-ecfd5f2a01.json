@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-jayjex-earn-dataset-mcp-ecfd5f2a01",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jayjex/earn-dataset-mcp",
+  "title": "MCP server io.github.jayjex/earn-dataset-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jayjex/earn-dataset-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Static Superteam Earn dataset: 28 listings with full text (2026-09-04). Zero network.",
+    "repository": "https://github.com/jayjex/earn-dataset-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-05T08:57:03.54379Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/jayjex/earn-dataset-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

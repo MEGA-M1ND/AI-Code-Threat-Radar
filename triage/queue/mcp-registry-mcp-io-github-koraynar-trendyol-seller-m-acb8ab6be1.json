@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-koraynar-trendyol-seller-m-acb8ab6be1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.koraynar/trendyol-seller-mcp",
+  "title": "MCP server io.github.koraynar/trendyol-seller-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.koraynar/trendyol-seller-mcp",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Unofficial Trendyol seller API for AI assistants: products, orders, Q&A, guarded stock/price writes.",
+    "repository": "https://github.com/koraynar/trendyol-seller-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-28T17:56:20.279681Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/koraynar/trendyol-seller-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

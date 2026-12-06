@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-io-github-proxy-intell-facebook-ads--fcfd974f42",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.proxy-intell/facebook-ads-library",
+  "title": "MCP server io.github.proxy-intell/facebook-ads-library: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.proxy-intell/facebook-ads-library",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Visual MCP server for Facebook Ad Library. Search advertisers and see creatives in chat.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-02T04:13:19.221667Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

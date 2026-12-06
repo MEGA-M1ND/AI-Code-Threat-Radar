@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-jangtrinh-design-os-3d-ble-62f33de870",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jangtrinh/design-os-3d-blender",
+  "title": "MCP server io.github.jangtrinh/design-os-3d-blender: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jangtrinh/design-os-3d-blender",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Free MCP server for native Blender 5.2 modeling, rendering and verification.",
+    "repository": "https://github.com/jangtrinh/design-os-3d-blender",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T03:21:06.127906Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/jangtrinh/design-os-3d-blender"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

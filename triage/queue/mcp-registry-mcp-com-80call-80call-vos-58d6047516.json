@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-com-80call-80call-vos-58d6047516",
+  "source": "mcp-registry",
+  "key": "mcp:com.80call/80call-vos",
+  "title": "MCP server com.80call/80call-vos: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.80call/80call-vos",
+    "rule": "status-change",
+    "version": "0.0.1",
+    "status": "deleted",
+    "description": "80call VOS — reserved entry for an upcoming 80call service.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T01:47:11.253443Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

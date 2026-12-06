@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-theluckystrike-freelance-r-bc8ed1474c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.theluckystrike/freelance-rate-calculator",
+  "title": "MCP server io.github.theluckystrike/freelance-rate-calculator: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.theluckystrike/freelance-rate-calculator",
+    "rule": "status-change",
+    "version": "0.22.5",
+    "status": "deleted",
+    "description": "Freelance hourly-rate calculator with break-even and what-if scenarios.",
+    "repository": "https://github.com/theluckystrike/mcp-servers",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-14T03:58:46.090811Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/theluckystrike/mcp-servers"
+  ],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

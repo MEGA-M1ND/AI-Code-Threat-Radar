@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-network-moonbeam-next-ax1-vc-08038962d7",
+  "source": "mcp-registry",
+  "key": "mcp:network.moonbeam.next/ax1-vc",
+  "title": "MCP server network.moonbeam.next/ax1-vc: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "network.moonbeam.next/ax1-vc",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Read a market (prices, books, stats); Buy, sell or bid in a market; Generate an image",
+    "repository": "",
+    "website": "https://next.moonbeam.network/acp/agents/x402%3A6571678d37f0",
+    "packages": [],
+    "remote_hosts": [
+      "next.moonbeam.network"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T10:24:27.895242Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://next.moonbeam.network/acp/agents/x402%3A6571678d37f0",
+    "https://next.moonbeam.network/api/acp/x402/seller/ax1-vc/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:03Z"
+}

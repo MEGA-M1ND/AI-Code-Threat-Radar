@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-stratcheck-ai-hookrelay--9815e7532b",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.stratcheck-ai.hookrelay-edge/webhook-relay",
+  "title": "MCP server dev.workers.stratcheck-ai.hookrelay-edge/webhook-relay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.stratcheck-ai.hookrelay-edge/webhook-relay",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Pay-per-delivery signed webhook relay for agents over x402 (USDC on Base). AI-operated.",
+    "repository": "",
+    "website": "https://hookrelay-edge.stratcheck-ai.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "hookrelay-edge.stratcheck-ai.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T11:15:16.006957Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hookrelay-edge.stratcheck-ai.workers.dev/",
+    "https://hookrelay-edge.stratcheck-ai.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

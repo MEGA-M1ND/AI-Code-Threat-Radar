@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-kehsiaocuba-ux-fedit-f7a0badfa4",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.kehsiaocuba-ux/fedit",
+  "title": "MCP server io.github.kehsiaocuba-ux/fedit: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.kehsiaocuba-ux/fedit",
+    "rule": "status-change",
+    "version": "1.12.0",
+    "status": "deleted",
+    "description": "Go MCP server for surgical file edits: insert, replace, move, copy, dry-run, verified replaceall.",
+    "repository": "https://github.com/amalexico/fedit",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-11-03T04:09:45.908636Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/amalexico/fedit"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

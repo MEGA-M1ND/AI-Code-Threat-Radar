@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-qconsultai-qconsul-booking-19743a50ec",
+  "source": "mcp-registry",
+  "key": "mcp:com.qconsultai/qconsul-booking",
+  "title": "MCP server com.qconsultai/qconsul-booking: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.qconsultai/qconsul-booking",
+    "rule": "status-change",
+    "version": "1.17.0",
+    "status": "deleted",
+    "description": "Agent-bookable QConsul sessions for personal agents (butler agents) and AI assistants.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "zalujounfvijexihyooo.supabase.co"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-05T21:30:04.399686Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://zalujounfvijexihyooo.supabase.co/functions/v1/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

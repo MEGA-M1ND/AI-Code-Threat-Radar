@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-samayw-scope-video-engine-6e74bfea34",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.SamayW/scope-video-engine",
+  "title": "MCP server io.github.SamayW/scope-video-engine: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.SamayW/scope-video-engine",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Scope video engine by Samay Wadhwani: write HTML, render video. Captions, motion graphics, MP4.",
+    "repository": "https://github.com/SamayW/scope-video-engine",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T15:51:24.755616Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/SamayW/scope-video-engine"
+  ],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

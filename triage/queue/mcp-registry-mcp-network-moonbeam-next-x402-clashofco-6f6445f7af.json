@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-network-moonbeam-next-x402-clashofco-6f6445f7af",
+  "source": "mcp-registry",
+  "key": "mcp:network.moonbeam.next/x402-clashofcoins-com",
+  "title": "MCP server network.moonbeam.next/x402-clashofcoins-com: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "network.moonbeam.next/x402-clashofcoins-com",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Find agents (directories, registries); Check a claim or a fact; Play or run a game",
+    "repository": "",
+    "website": "https://next.moonbeam.network/acp/agents/x402%3Ad1b6cac97343",
+    "packages": [],
+    "remote_hosts": [
+      "next.moonbeam.network"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T09:27:57.620087Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://next.moonbeam.network/acp/agents/x402%3Ad1b6cac97343",
+    "https://next.moonbeam.network/api/acp/x402/seller/x402-clashofcoins-com/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:03Z"
+}

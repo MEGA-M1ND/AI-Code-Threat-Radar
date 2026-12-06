@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gobrewing-os-go-brewing-d253091c5f",
+  "source": "mcp-registry",
+  "key": "mcp:com.gobrewing.os/go-brewing",
+  "title": "MCP server com.gobrewing.os/go-brewing: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gobrewing.os/go-brewing",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Non-alcoholic craft beer from Go Brewing: search beers, find stores near you, make a checkout link.",
+    "repository": "",
+    "website": "https://gobrewing.com",
+    "packages": [],
+    "remote_hosts": [
+      "os.gobrewing.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T15:58:46.646895Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gobrewing.com",
+    "https://os.gobrewing.com/api/agent/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:58Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-dev-cotlet-mailshake-7127fb2ca0",
+  "source": "mcp-registry",
+  "key": "mcp:dev.cotlet/mailshake",
+  "title": "MCP server dev.cotlet/mailshake: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.cotlet/mailshake",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Mailshake cold email sales outreach MCP server: list campaigns, add recipients to a campaign.",
+    "repository": "",
+    "website": "https://cotlet.dev/integrations/mailshake-api-mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "cotlet.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T15:22:50.690881Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cotlet.dev/integrations/mailshake-api-mcp-server",
+    "https://cotlet.dev/mcp/v1/mailshake/connect",
+    "https://cotlet.dev/mcp/v1/mailshake"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

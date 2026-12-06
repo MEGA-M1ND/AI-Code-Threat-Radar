@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-org-p31ca-oasis-mcp-31e22d24f3",
+  "source": "mcp-registry",
+  "key": "mcp:org.p31ca/oasis-mcp",
+  "title": "MCP server org.p31ca/oasis-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "org.p31ca/oasis-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Agent-native CLI: provenance, cost governance, and execution contracts for AI agents.",
+    "repository": "https://github.com/p31labs/P31-local-workspace",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-16T23:55:10.726797Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/p31labs/P31-local-workspace"
+  ],
+  "discovered_at": "2026-12-06T15:47:03Z"
+}

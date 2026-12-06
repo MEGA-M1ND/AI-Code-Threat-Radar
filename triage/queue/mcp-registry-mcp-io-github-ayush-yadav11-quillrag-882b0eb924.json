@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-ayush-yadav11-quillrag-882b0eb924",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Ayush-yadav11/quillrag",
+  "title": "MCP server io.github.Ayush-yadav11/quillrag: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Ayush-yadav11/quillrag",
+    "rule": "status-change",
+    "version": "0.1.3",
+    "status": "deleted",
+    "description": "Single-binary local RAG MCP server in Rust. MiniLM compiled in, hybrid search, zero deps.",
+    "repository": "https://github.com/Ayush-yadav11/quillrag",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-27T05:53:35.561556Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Ayush-yadav11/quillrag"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-amalgix-io-amalgix-3855bc042e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Amalgix-io/Amalgix",
+  "title": "MCP server io.github.Amalgix-io/Amalgix: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Amalgix-io/Amalgix",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "Cross-model evidence pipeline for financial filings & contracts. x402 pay-per-call.",
+    "repository": "https://github.com/Amalgix-io/Amalgix",
+    "website": "https://amalgix.io",
+    "packages": [],
+    "remote_hosts": [
+      "amalgix.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T07:31:42.933884Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Amalgix-io/Amalgix",
+    "https://amalgix.io",
+    "https://amalgix.io/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

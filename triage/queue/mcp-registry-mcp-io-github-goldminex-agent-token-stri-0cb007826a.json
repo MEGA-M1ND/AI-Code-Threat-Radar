@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-goldminex-agent-token-stri-0cb007826a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.GoldMineX/agent-token-stripper",
+  "title": "MCP server io.github.GoldMineX/agent-token-stripper: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.GoldMineX/agent-token-stripper",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Autonomous x402 Token Stripper API settling $0.002 USDC micro-payments on Base L2.",
+    "repository": "https://github.com/GoldMineX/GoldMindMax",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-25T20:52:04.084515Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/GoldMineX/GoldMindMax"
+  ],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

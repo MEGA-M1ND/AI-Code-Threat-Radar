@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-benjaminj-enterprise-mcp-g-3f900b8222",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.BenjaminJ/enterprise-mcp-gateway",
+  "title": "MCP server io.github.BenjaminJ/enterprise-mcp-gateway: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.BenjaminJ/enterprise-mcp-gateway",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Production-grade MCP Gateway in Go with RBAC, in-flight PII redaction, and audit logging.",
+    "repository": "https://github.com/BenjaminJ/enterprise-mcp-gateway",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-30T20:44:23.030006Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/BenjaminJ/enterprise-mcp-gateway"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

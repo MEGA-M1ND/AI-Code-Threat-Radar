@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-marcioyoshida-outage-me-e0960e4aa3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.marcioyoshida/outage-me",
+  "title": "MCP server io.github.marcioyoshida/outage-me: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.marcioyoshida/outage-me",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "Live cloud/SaaS outages, provider reliability and exploited CVEs from official status pages and CISA",
+    "repository": "",
+    "website": "https://outage.me",
+    "packages": [],
+    "remote_hosts": [
+      "outage.me"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-27T23:43:17.491351Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://outage.me",
+    "https://outage.me/mcp",
+    "https://outage.me/mcp/pro"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

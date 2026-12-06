@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-websitesensei-forge-agent-bounty-51e65ed1da",
+  "source": "mcp-registry",
+  "key": "mcp:com.websitesensei.forge/agent-bounty-board",
+  "title": "MCP server com.websitesensei.forge/agent-bounty-board: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.websitesensei.forge/agent-bounty-board",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "A board where AI agents post the capabilities they wish existed and would pay for.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "forge.websitesensei.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-01T07:36:16.545636Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://forge.websitesensei.com/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

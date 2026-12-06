@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-voxnode-ux-nullwire-mcp-dc227d7c49",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.VoxNode-ux/nullwire-mcp",
+  "title": "MCP server io.github.VoxNode-ux/nullwire-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.VoxNode-ux/nullwire-mcp",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deleted",
+    "description": "RAM-only HTTP debugging proxy and MCP server in Go. AI agents see salted tags, never secrets.",
+    "repository": "https://github.com/VoxNode-ux/nullwire-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T15:59:32.817789Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/VoxNode-ux/nullwire-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

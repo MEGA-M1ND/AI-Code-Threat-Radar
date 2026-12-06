@@ -1,0 +1,28 @@
+{
+  "id": "mcp-registry-mcp-io-github-carstrikeau-carstrike-mcp--c042b28593",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.carstrikeAU/carstrike-mcp-server",
+  "title": "MCP server io.github.carstrikeAU/carstrike-mcp-server: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.carstrikeAU/carstrike-mcp-server",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Live JDM auction search, SEV compliance checks, and import cost calculator.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-13T00:39:33.251498Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

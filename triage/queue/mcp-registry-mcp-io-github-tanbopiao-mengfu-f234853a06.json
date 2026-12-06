@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-tanbopiao-mengfu-f234853a06",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tanbopiao/mengfu",
+  "title": "MCP server io.github.tanbopiao/mengfu: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tanbopiao/mengfu",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Credential governance policy MCP: rotation policies, revocation audit, leak scan, no secrets stored.",
+    "repository": "https://github.com/tanbopiao/mengfu",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T08:36:13.144747Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tanbopiao/mengfu"
+  ],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

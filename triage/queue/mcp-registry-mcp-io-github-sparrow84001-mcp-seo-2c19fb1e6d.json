@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-sparrow84001-mcp-seo-2c19fb1e6d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sparrow84001/mcp-seo",
+  "title": "MCP server io.github.sparrow84001/mcp-seo: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sparrow84001/mcp-seo",
+    "rule": "status-change",
+    "version": "1.0.5",
+    "status": "deleted",
+    "description": "SEO, AEO, GEO, Local SEO & CRO Growth Auditor + Safe Code Fixer.",
+    "repository": "https://github.com/sparrow84001/mcp-seo",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-29T12:59:51.326069Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sparrow84001/mcp-seo"
+  ],
+  "discovered_at": "2026-12-06T15:47:02Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-jimmywangjimmy-doubao-remo-a43b4e0505",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.JimmyWangJimmy/doubao-remote",
+  "title": "MCP server io.github.JimmyWangJimmy/doubao-remote: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.JimmyWangJimmy/doubao-remote",
+    "rule": "status-change",
+    "version": "2.1.0",
+    "status": "deleted",
+    "description": "Drive your LOCAL Doubao (豆包) desktop app on macOS & Windows from any agent.",
+    "repository": "https://github.com/JimmyWangJimmy/doubao-remote",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T16:46:33.602877Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/JimmyWangJimmy/doubao-remote"
+  ],
+  "discovered_at": "2026-12-06T15:47:00Z"
+}

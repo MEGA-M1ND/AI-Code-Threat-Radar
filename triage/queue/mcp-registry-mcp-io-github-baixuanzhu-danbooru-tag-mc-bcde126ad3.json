@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-baixuanzhu-danbooru-tag-mc-bcde126ad3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.BaixuanZhu/danbooru-tag-mcp",
+  "title": "MCP server io.github.BaixuanZhu/danbooru-tag-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.BaixuanZhu/danbooru-tag-mcp",
+    "rule": "status-change",
+    "version": "0.8.0",
+    "status": "deleted",
+    "description": "Danbooru tag MCP for anime prompts: tags, aliases, WD14 names, wiki rules, co-occurrence. Windows.",
+    "repository": "https://github.com/BaixuanZhu/danbooru-tag-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T10:51:52.808079Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/BaixuanZhu/danbooru-tag-mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

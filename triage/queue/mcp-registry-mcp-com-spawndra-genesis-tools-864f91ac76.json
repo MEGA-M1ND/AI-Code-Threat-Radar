@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-spawndra-genesis-tools-864f91ac76",
+  "source": "mcp-registry",
+  "key": "mcp:com.spawndra/genesis-tools",
+  "title": "MCP server com.spawndra/genesis-tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.spawndra/genesis-tools",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Live lookups: gas fees, wallets, tokens, tx status, packages, domains, email auth. Free daily calls.",
+    "repository": "",
+    "website": "https://x402.spawndra.com/",
+    "packages": [],
+    "remote_hosts": [
+      "x402.spawndra.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T08:54:47.998239Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://x402.spawndra.com/",
+    "https://x402.spawndra.com/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:46:59Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-kascada-logmcp-96909ba30a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.kascada/logmcp",
+  "title": "MCP server io.github.kascada/logmcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.kascada/logmcp",
+    "rule": "status-change",
+    "version": "0.7.7",
+    "status": "deleted",
+    "description": "MCP server — read-only log access for AI assistants, without giving AI shell access.",
+    "repository": "https://github.com/kascada/logmcp.git",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-25T17:42:17.539172Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kascada/logmcp.git"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}

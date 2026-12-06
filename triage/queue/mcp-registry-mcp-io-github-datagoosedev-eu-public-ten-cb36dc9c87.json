@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-datagoosedev-eu-public-ten-cb36dc9c87",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp",
+  "title": "MCP server io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.datagoosedev/eu-public-tenders-ted-boamp-mcp",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Unified EU TED Europa v3 and France BOAMP public procurement tender feed via REST & MCP.",
+    "repository": "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "website": "https://apify.com/data-goose/eu-public-tenders-ted-boamp-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "data-goose--eu-public-tenders-ted-boamp-mcp.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T03:55:05.133813Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/datagoosedev/datagoose-mcp-docs",
+    "https://apify.com/data-goose/eu-public-tenders-ted-boamp-mcp",
+    "https://data-goose--eu-public-tenders-ted-boamp-mcp.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-06T15:47:01Z"
+}
