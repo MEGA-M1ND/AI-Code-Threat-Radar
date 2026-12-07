@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-dev-yukai-taipei-trash-f38c3c6152",
+  "source": "mcp-registry",
+  "key": "mcp:dev.yukai/taipei-trash",
+  "title": "MCP server dev.yukai/taipei-trash: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.yukai/taipei-trash",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Garbage truck stops and arrival times for Taipei, New Taipei, Taichung and Kaohsiung.",
+    "repository": "https://github.com/Yukaii/garbage",
+    "website": "https://garbage.yukai.dev",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.garbage.yukai.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-20T02:31:19.433504Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Yukaii/garbage",
+    "https://garbage.yukai.dev",
+    "https://mcp.garbage.yukai.dev/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

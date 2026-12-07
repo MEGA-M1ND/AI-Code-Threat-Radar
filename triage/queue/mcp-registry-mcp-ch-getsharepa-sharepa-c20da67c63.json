@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-ch-getsharepa-sharepa-c20da67c63",
+  "source": "mcp-registry",
+  "key": "mcp:ch.getsharepa/sharepa",
+  "title": "MCP server ch.getsharepa/sharepa: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ch.getsharepa/sharepa",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Put chat-built pages online with your own address, forms, calendar bookings, password and stats.",
+    "repository": "https://github.com/kirnski/sharepa-mcp",
+    "website": "https://getsharepa.ch",
+    "packages": [],
+    "remote_hosts": [
+      "app.getsharepa.ch"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-02T09:28:20.944981Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kirnski/sharepa-mcp",
+    "https://getsharepa.ch",
+    "https://app.getsharepa.ch/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:47Z"
+}

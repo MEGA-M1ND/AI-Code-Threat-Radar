@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-online-chainray-chainray-9a2551ea6a",
+  "source": "mcp-registry",
+  "key": "mcp:online.chainray/chainray",
+  "title": "MCP server online.chainray/chainray: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "online.chainray/chainray",
+    "rule": "status-change",
+    "version": "2.5.9-registry.1",
+    "status": "deleted",
+    "description": "Multi-chain on-chain intelligence for AI agents through a public remote MCP server.",
+    "repository": "",
+    "website": "https://chainray.online/",
+    "packages": [],
+    "remote_hosts": [
+      "chainray.online"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T04:58:14.157374Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://chainray.online/",
+    "https://chainray.online/mcp",
+    "https://chainray.online/mcp/sse"
+  ],
+  "discovered_at": "2026-12-07T19:52:51Z"
+}

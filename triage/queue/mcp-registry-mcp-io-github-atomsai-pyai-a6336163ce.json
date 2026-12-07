@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-atomsai-pyai-a6336163ce",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.atomsai/pyai",
+  "title": "MCP server io.github.atomsai/pyai: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.atomsai/pyai",
+    "rule": "status-change",
+    "version": "0.5.31",
+    "status": "deprecated",
+    "description": "Speech, transcription, voice agents, Trace, Recap, dubbing and narration with browser OAuth.",
+    "repository": "https://github.com/atomsai/pyai-plugin",
+    "website": "https://pyai.com/mcp",
+    "packages": [
+      "npm:@pyai/mcp"
+    ],
+    "remote_hosts": [
+      "api.pyai.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T12:14:31.157993Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/atomsai/pyai-plugin",
+    "https://pyai.com/mcp",
+    "https://api.pyai.com/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:49Z"
+}

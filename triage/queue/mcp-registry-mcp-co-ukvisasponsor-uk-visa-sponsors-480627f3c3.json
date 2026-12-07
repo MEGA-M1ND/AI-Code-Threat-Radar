@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-co-ukvisasponsor-uk-visa-sponsors-480627f3c3",
+  "source": "mcp-registry",
+  "key": "mcp:co.ukvisasponsor/uk-visa-sponsors",
+  "title": "MCP server co.ukvisasponsor/uk-visa-sponsors: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "co.ukvisasponsor/uk-visa-sponsors",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Check UK Home Office licensed visa sponsors (workers, students): status, ratings, daily changes",
+    "repository": "",
+    "website": "https://www.ukvisasponsor.co/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "www.ukvisasponsor.co"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T13:55:08.018786Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.ukvisasponsor.co/docs/mcp",
+    "https://www.ukvisasponsor.co/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:47Z"
+}

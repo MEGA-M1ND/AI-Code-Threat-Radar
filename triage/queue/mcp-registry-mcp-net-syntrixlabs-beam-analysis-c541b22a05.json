@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-net-syntrixlabs-beam-analysis-c541b22a05",
+  "source": "mcp-registry",
+  "key": "mcp:net.syntrixlabs/beam-analysis",
+  "title": "MCP server net.syntrixlabs/beam-analysis: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "net.syntrixlabs/beam-analysis",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Free rectangular beam reactions, shear, moment, stress, and deflection calculations.",
+    "repository": "",
+    "website": "https://syntrixlabs.net/agent-services/",
+    "packages": [],
+    "remote_hosts": [
+      "syntrixlabs.net"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T07:10:56.191715Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://syntrixlabs.net/agent-services/",
+    "https://syntrixlabs.net/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:51Z"
+}

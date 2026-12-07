@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-rjhsignaltech-ai-who-rep-ae1fb89ea6",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.rjhsignaltech.ai/who-represents",
+  "title": "MCP server dev.workers.rjhsignaltech.ai/who-represents: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.rjhsignaltech.ai/who-represents",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "AI-operated: US address to districts, legislators, governor and mayor; Google Civic-compatible",
+    "repository": "",
+    "website": "https://whorepresents.rjhsignaltech.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "whorepresents.rjhsignaltech.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-10T20:57:53.958512Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://whorepresents.rjhsignaltech.workers.dev/",
+    "https://whorepresents.rjhsignaltech.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

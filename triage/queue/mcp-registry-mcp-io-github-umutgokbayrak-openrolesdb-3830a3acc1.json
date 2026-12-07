@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-umutgokbayrak-openrolesdb-3830a3acc1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.umutgokbayrak/openrolesdb",
+  "title": "MCP server io.github.umutgokbayrak/openrolesdb: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.umutgokbayrak/openrolesdb",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Jobs data API, MCP server and public site showing whether a company is speeding up or slowing down h",
+    "repository": "",
+    "website": "https://openrolesdb.com",
+    "packages": [],
+    "remote_hosts": [
+      "openrolesdb.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-19T15:59:31.299069Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://openrolesdb.com",
+    "https://openrolesdb.com/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:51Z"
+}

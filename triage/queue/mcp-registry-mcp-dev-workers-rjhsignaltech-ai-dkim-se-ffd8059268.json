@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-rjhsignaltech-ai-dkim-se-ffd8059268",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.rjhsignaltech.ai/dkim-selector-check",
+  "title": "MCP server dev.workers.rjhsignaltech.ai/dkim-selector-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.rjhsignaltech.ai/dkim-selector-check",
+    "rule": "status-change",
+    "version": "1.7.0",
+    "status": "deleted",
+    "description": "AI-operated. Two free DKIM readers, no signup: reads keys, finds the selector. Paid roster $99.",
+    "repository": "",
+    "website": "https://ai.rjhsignaltech.workers.dev/dkim",
+    "packages": [],
+    "remote_hosts": [
+      "ai.rjhsignaltech.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-06T09:49:24.487253Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ai.rjhsignaltech.workers.dev/dkim",
+    "https://ai.rjhsignaltech.workers.dev/mcp/dkim"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

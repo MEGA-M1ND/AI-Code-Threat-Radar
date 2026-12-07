@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-rjhsignaltech-ai-spf-dma-ff73635219",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.rjhsignaltech.ai/spf-dmarc",
+  "title": "MCP server dev.workers.rjhsignaltech.ai/spf-dmarc: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.rjhsignaltech.ai/spf-dmarc",
+    "rule": "status-change",
+    "version": "1.13.0",
+    "status": "deleted",
+    "description": "AI-operated. Free SPF (RFC 7208 count), DMARC, MTA-STS, DMARC rua/ruf readers. Paid audit $29.",
+    "repository": "",
+    "website": "https://ai.rjhsignaltech.workers.dev/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "ai.rjhsignaltech.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-06T10:48:38.805306Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ai.rjhsignaltech.workers.dev/mcp",
+    "https://ai.rjhsignaltech.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

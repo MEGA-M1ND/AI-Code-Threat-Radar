@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-studio-veena-veena-548b01226d",
+  "source": "mcp-registry",
+  "key": "mcp:studio.veena/veena",
+  "title": "MCP server studio.veena/veena: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "studio.veena/veena",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Veena is an AI DAW with a personal music producer built in. Make songs in your studio from chat.",
+    "repository": "",
+    "website": "https://www.veena.studio/help/connect-claude",
+    "packages": [],
+    "remote_hosts": [
+      "daw.veena.studio"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T09:52:33.129209Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.veena.studio/help/connect-claude",
+    "https://daw.veena.studio/api/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:51Z"
+}

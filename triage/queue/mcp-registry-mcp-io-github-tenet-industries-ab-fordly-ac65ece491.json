@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tenet-industries-ab-fordly-ac65ece491",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Tenet-Industries-AB/fordly",
+  "title": "MCP server io.github.Tenet-Industries-AB/fordly: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Tenet-Industries-AB/fordly",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up and set it up here.",
+    "repository": "",
+    "website": "https://fordly.ai",
+    "packages": [],
+    "remote_hosts": [
+      "api.fordly.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T11:38:09.573277Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fordly.ai",
+    "https://api.fordly.ai/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:49Z"
+}

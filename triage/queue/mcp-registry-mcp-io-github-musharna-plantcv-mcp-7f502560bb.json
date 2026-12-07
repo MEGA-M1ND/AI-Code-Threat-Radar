@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-musharna-plantcv-mcp-7f502560bb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.musharna/plantcv-mcp",
+  "title": "MCP server io.github.musharna/plantcv-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.musharna/plantcv-mcp",
+    "rule": "status-change",
+    "version": "1.20.0",
+    "status": "deprecated",
+    "description": "Plant phenotyping via PlantCV — returns traits plus the segmentation overlay they came from",
+    "repository": "https://github.com/musharna/plantcv-mcp",
+    "website": "https://github.com/musharna/plantcv-mcp",
+    "packages": [
+      "pypi:plantcv-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T04:03:29.364295Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/musharna/plantcv-mcp",
+    "https://github.com/musharna/plantcv-mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:50Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-site-chatgpt-eduardobenchoam-before--7d8a9205cc",
+  "source": "mcp-registry",
+  "key": "mcp:site.chatgpt.eduardobenchoam.before-build-cloud/before-build-cloud",
+  "title": "MCP server site.chatgpt.eduardobenchoam.before-build-cloud/before-build-cloud: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "site.chatgpt.eduardobenchoam.before-build-cloud/before-build-cloud",
+    "rule": "status-change",
+    "version": "0.9.0-beta.3",
+    "status": "deleted",
+    "description": "Check a proposed software build for existing features, products, APIs and hybrid approaches.",
+    "repository": "",
+    "website": "https://beforebuild.dev",
+    "packages": [],
+    "remote_hosts": [
+      "beforebuild.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T15:15:39.256987Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://beforebuild.dev",
+    "https://beforebuild.dev/api/check"
+  ],
+  "discovered_at": "2026-12-07T19:52:51Z"
+}

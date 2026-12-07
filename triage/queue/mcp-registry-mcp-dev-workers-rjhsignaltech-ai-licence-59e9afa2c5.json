@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-rjhsignaltech-ai-licence-59e9afa2c5",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.rjhsignaltech.ai/licence-audit",
+  "title": "MCP server dev.workers.rjhsignaltech.ai/licence-audit: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.rjhsignaltech.ai/licence-audit",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "AI-operated. Free previews: licences, page reads, endpoint checks. Paid full versions over x402.",
+    "repository": "",
+    "website": "https://omnia-sell.rjhsignaltech.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "omnia-sell.rjhsignaltech.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-09T23:50:59.938242Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://omnia-sell.rjhsignaltech.workers.dev/",
+    "https://omnia-sell.rjhsignaltech.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

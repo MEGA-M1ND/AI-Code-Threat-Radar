@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-firzus-tauri-agent-kit-763605ce40",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Firzus/tauri-agent-kit",
+  "title": "MCP server io.github.Firzus/tauri-agent-kit: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Firzus/tauri-agent-kit",
+    "rule": "status-change",
+    "version": "0.1.0-alpha.2",
+    "status": "deleted",
+    "description": "Unofficial Windows WebView2 diagnostics and automation for Tauri 2.12 development builds.",
+    "repository": "https://github.com/Firzus/agent-skills",
+    "website": "",
+    "packages": [
+      "npm:tauri-agent-kit"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-23T13:54:20.789755Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Firzus/agent-skills"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}

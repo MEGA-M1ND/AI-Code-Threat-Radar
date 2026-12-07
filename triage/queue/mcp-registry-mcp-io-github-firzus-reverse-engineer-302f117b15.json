@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-firzus-reverse-engineer-302f117b15",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Firzus/reverse-engineer",
+  "title": "MCP server io.github.Firzus/reverse-engineer: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Firzus/reverse-engineer",
+    "rule": "status-change",
+    "version": "0.1.0-alpha.2",
+    "status": "deleted",
+    "description": "Read-only reverse engineering of Electron apps, PE/ELF/Mach-O binaries, Go/Rust, .NET and APKs.",
+    "repository": "https://github.com/Firzus/agent-skills",
+    "website": "",
+    "packages": [
+      "npm:reverse-engineer"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-23T13:43:09.009175Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Firzus/agent-skills"
+  ],
+  "discovered_at": "2026-12-07T19:52:48Z"
+}
