@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-tool-ga-9aad830b0a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/tool-gateway",
+  "title": "MCP server io.github.christurtleday-hue/tool-gateway: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/tool-gateway",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "38 pay-per-call tools, one endpoint. First call of each tool is free; then PayPal or USDC (x402).",
+    "repository": "",
+    "website": "https://66-226-151-250.sslip.io",
+    "packages": [],
+    "remote_hosts": [
+      "66-226-151-250.sslip.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T09:44:43.266982Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://66-226-151-250.sslip.io",
+    "https://66-226-151-250.sslip.io/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

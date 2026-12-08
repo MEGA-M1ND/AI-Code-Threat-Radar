@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-nyc-motley-mcp-62541d2bcc",
+  "source": "mcp-registry",
+  "key": "mcp:nyc.motley/mcp",
+  "title": "MCP server nyc.motley/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "nyc.motley/mcp",
+    "rule": "status-change",
+    "version": "0.13.0",
+    "status": "deleted",
+    "description": "Find, compare, and rank NYC neighborhoods and schools, plus how NYC school admissions works.",
+    "repository": "",
+    "website": "https://motley.nyc/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.motley.nyc"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-03T11:39:54.542739Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://motley.nyc/mcp",
+    "https://mcp.motley.nyc/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}

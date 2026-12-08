@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-shmindmaster-gitpin-29395ad42a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.shmindmaster/gitpin",
+  "title": "MCP server io.github.shmindmaster/gitpin: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.shmindmaster/gitpin",
+    "rule": "status-change",
+    "version": "0.6.4",
+    "status": "deprecated",
+    "description": "Prove and verify multi-repo claims at Git HEAD: path, line, full SHA, no index.",
+    "repository": "https://github.com/shmindmaster/gitpin",
+    "website": "",
+    "packages": [
+      "npm:gitpin"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-16T08:51:33.843001Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/shmindmaster/gitpin"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}

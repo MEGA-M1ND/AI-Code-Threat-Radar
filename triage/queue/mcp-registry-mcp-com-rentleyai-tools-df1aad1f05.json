@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-rentleyai-tools-df1aad1f05",
+  "source": "mcp-registry",
+  "key": "mcp:com.rentleyai/tools",
+  "title": "MCP server com.rentleyai/tools: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.rentleyai/tools",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "PDF to markdown, image OCR, jobs, site health, screenshots, contact finder: Rentley Apify actors",
+    "repository": "https://github.com/tallmastlabs/rentley-mcp",
+    "website": "https://rentleyai.com/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T11:06:13.819138Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tallmastlabs/rentley-mcp",
+    "https://rentleyai.com/",
+    "https://mcp.apify.com?tools=rentley/pdf-tables,rentley/image-ocr,rentley/jobs-feed,rentley/remote-jobs,rentley/site-health,rentley/screenshot,rentley/company-enricher"
+  ],
+  "discovered_at": "2026-12-08T18:44:00Z"
+}

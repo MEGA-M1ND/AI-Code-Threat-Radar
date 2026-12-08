@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-imysfylmz-xrechnung-mcp-5a1085f68d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.imysfylmz/xrechnung-mcp",
+  "title": "MCP server io.github.imysfylmz/xrechnung-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.imysfylmz/xrechnung-mcp",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Validate and parse German e-invoices (XRechnung, ZUGFeRD, Factur-X) offline. No API key.",
+    "repository": "https://github.com/imysfylmz/e-rechnung-inbox",
+    "website": "https://www.e-rechnung-inbox.de",
+    "packages": [
+      "npm:@e-rechnung-inbox/xrechnung-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-24T13:35:28.427218Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/imysfylmz/e-rechnung-inbox",
+    "https://www.e-rechnung-inbox.de"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

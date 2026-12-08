@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-io-github-soyeladice-svg-bursia-util-bfffae90c0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.soyeladice-svg/bursia-utils",
+  "title": "MCP server io.github.soyeladice-svg/bursia-utils: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.soyeladice-svg/bursia-utils",
+    "rule": "status-change",
+    "version": "1.8.2",
+    "status": "deprecated",
+    "description": "502 utilidades deterministas gratis y sin llave para agentes: NIT, festivos, IVA, CUFE, aeropuertos",
+    "repository": "",
+    "website": "https://utils.burs-ia.com/puerta",
+    "packages": [],
+    "remote_hosts": [
+      "utils.burs-ia.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T20:17:55.076235Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://utils.burs-ia.com/puerta",
+    "https://utils.burs-ia.com/mcp/puerta",
+    "https://utils.burs-ia.com/mcp/esencial",
+    "https://utils.burs-ia.com/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}

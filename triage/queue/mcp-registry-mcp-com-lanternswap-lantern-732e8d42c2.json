@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-lanternswap-lantern-732e8d42c2",
+  "source": "mcp-registry",
+  "key": "mcp:com.lanternswap/lantern",
+  "title": "MCP server com.lanternswap/lantern: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.lanternswap/lantern",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Solana token reports paid via x402, unsigned Solana swaps, and Polymarket market data.",
+    "repository": "",
+    "website": "https://lanternswap.com",
+    "packages": [],
+    "remote_hosts": [
+      "lanternswap.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T01:00:32.430994Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://lanternswap.com",
+    "https://lanternswap.com/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:00Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-ai-projectlaunch-mcp-958b05dd03",
+  "source": "mcp-registry",
+  "key": "mcp:ai.projectlaunch/mcp",
+  "title": "MCP server ai.projectlaunch/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.projectlaunch/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Agent-facing site in pre-launch; agents can read the site and submit intent.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "projectlaunch.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-31T00:48:04.223136Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://projectlaunch.ai/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:43:59Z"
+}

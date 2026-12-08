@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-january-nutrition-206303175b",
+  "source": "mcp-registry",
+  "key": "mcp:ai.january/nutrition",
+  "title": "MCP server ai.january/nutrition: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.january/nutrition",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Food photo recognition, nutrition search, meal logging and glucose prediction for health apps",
+    "repository": "",
+    "website": "https://docs.january.ai/docs/mcp-server?utm_source=mcp-registry&utm_medium=directory",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.january.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-29T18:56:33.75371Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://docs.january.ai/docs/mcp-server?utm_source=mcp-registry&utm_medium=directory",
+    "https://mcp.january.ai/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:43:59Z"
+}

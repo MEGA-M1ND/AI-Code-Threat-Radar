@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-schoenpa-firmograph-97a8e1ba19",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.schoenpa/firmograph",
+  "title": "MCP server io.github.schoenpa/firmograph: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.schoenpa/firmograph",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Public-record + domain-graph lookup. Not universal SMB. US-eligible. x402 POST /v1/enrich.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "firmograph.apigrid.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-08T20:00:19.91047Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://firmograph.apigrid.workers.dev"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}

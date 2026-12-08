@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-page-st-d44e2d2560",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/page-structured-data",
+  "title": "MCP server io.github.christurtleday-hue/page-structured-data: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/page-structured-data",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Turn a web page into JSON: schema.org products, orgs, articles, events, OpenGraph and meta.",
+    "repository": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "website": "https://apify.com/geeky_goth_gamer",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T04:48:01.136055Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "https://apify.com/geeky_goth_gamer",
+    "https://mcp.apify.com/?tools=geeky_goth_gamer/page-structured-data-extractor"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

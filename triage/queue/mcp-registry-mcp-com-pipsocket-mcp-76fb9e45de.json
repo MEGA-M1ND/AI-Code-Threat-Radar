@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-pipsocket-mcp-76fb9e45de",
+  "source": "mcp-registry",
+  "key": "mcp:com.pipsocket/mcp",
+  "title": "MCP server com.pipsocket/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.pipsocket/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Read and trade MetaTrader 5 accounts hosted by Pipsocket, and set up TradingView alert hooks.",
+    "repository": "https://github.com/pipsocket/mcp",
+    "website": "https://docs.pipsocket.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.pipsocket.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T02:42:29.529147Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/pipsocket/mcp",
+    "https://docs.pipsocket.com/mcp",
+    "https://mcp.pipsocket.com/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:00Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-global--a7e1d66802",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/global-agent-tools",
+  "title": "MCP server io.github.christurtleday-hue/global-agent-tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/global-agent-tools",
+    "rule": "status-change",
+    "version": "1.0.6",
+    "status": "deleted",
+    "description": "Docs, screenshots, phones, evidence, verify, query, diffs, invoices, holidays, addresses.",
+    "repository": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "website": "https://apify.com/geeky_goth_gamer",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T03:22:41.789824Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "https://apify.com/geeky_goth_gamer",
+    "https://mcp.apify.com/?tools=geeky_goth_gamer/stretch,geeky_goth_gamer/agent-starter-kit,geeky_goth_gamer/http-receipt,geeky_goth_gamer/agent-pass,geeky_goth_gamer/agent-locker,geeky_goth_gamer/multi-exchange-crypto-price,geeky_goth_gamer/agent-door-check,geeky_goth_gamer/data-gap-auditor,geeky_goth_gamer/pdf-docx-to-markdown,geeky_goth_gamer/url-to-screenshot-pdf,geeky_goth_gamer/phone-number-validator-extractor,geeky_goth_gamer/cited-evidence-pack,geeky_goth_gamer/ai-context-distiller,geeky_goth_gamer/live-link-citation-verifier,geeky_goth_gamer/spreadsheet-json-query-engine,geeky_goth_gamer/page-doc-semantic-diff,geeky_goth_gamer/validated-table-invoice-extractor,geeky_goth_gamer/global-public-holidays-business-days,geeky_goth_gamer/global-address-parser-geocoder,geeky_goth_gamer/us-ca-address-parser-geocoder,geeky_goth_gamer/uk-eu-address-parser-geocoder,geeky_goth_gamer/apac-latam-mea-address-parser-geocoder,geeky_goth_gamer/email-verifier-mx-disposable,geeky_goth_gamer/page-structured-data-extractor,geeky_goth_gamer/currency-unit-converter,geeky_goth_gamer/domain-dns-rdap-ssl-checker,geeky_goth_gamer/timezone-meeting-planner,geeky_goth_gamer/business-tax-id-checker,geeky_goth_gamer/agent-safety-gate,geeky_goth_gamer/citation-verifier,geeky_goth_gamer/official-docs-pack,geeky_goth_gamer/schema-guided-page-extractor,geeky_goth_gamer/evidence-claim-verifier,geeky_goth_gamer/public-domain-checker,geeky_goth_gamer/public-domain-day,geeky_goth_gamer/author-death-year-lookup,geeky_goth_gamer/au-nz-address-parser-geocoder,geeky_goth_gamer/au-nz-public-holidays-business-days"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

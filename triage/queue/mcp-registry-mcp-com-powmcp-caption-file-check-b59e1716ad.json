@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-powmcp-caption-file-check-b59e1716ad",
+  "source": "mcp-registry",
+  "key": "mcp:com.powmcp/caption-file-check",
+  "title": "MCP server com.powmcp/caption-file-check: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.powmcp/caption-file-check",
+    "rule": "status-change",
+    "version": "0.3.3",
+    "status": "deprecated",
+    "description": "Parse WebVTT, SRT, or TTML for conformance, timing, overlaps, line length, and reading speed.",
+    "repository": "https://github.com/powmcp/mcp-server-guide",
+    "website": "https://powmcp.com/apps/caption-file-check/",
+    "packages": [],
+    "remote_hosts": [
+      "powmcp.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-22T18:59:47.938076Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/powmcp/mcp-server-guide",
+    "https://powmcp.com/apps/caption-file-check/",
+    "https://powmcp.com/caption-file-check/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:00Z"
+}

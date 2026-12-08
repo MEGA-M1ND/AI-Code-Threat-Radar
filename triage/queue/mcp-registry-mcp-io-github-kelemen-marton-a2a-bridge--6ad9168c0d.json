@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-kelemen-marton-a2a-bridge--6ad9168c0d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.kelemen-marton/a2a-bridge-for-mcp-clients",
+  "title": "MCP server io.github.kelemen-marton/a2a-bridge-for-mcp-clients: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.kelemen-marton/a2a-bridge-for-mcp-clients",
+    "rule": "status-change",
+    "version": "0.5.0",
+    "status": "deprecated",
+    "description": "Talk to any A2A agent from your MCP client, with a built-in Atlassian Rovo preset.",
+    "repository": "https://github.com/kelemen-marton/a2a-bridge-for-mcp-clients",
+    "website": "",
+    "packages": [
+      "npm:a2a-bridge-for-mcp-clients"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T19:54:46.412916Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kelemen-marton/a2a-bridge-for-mcp-clients"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

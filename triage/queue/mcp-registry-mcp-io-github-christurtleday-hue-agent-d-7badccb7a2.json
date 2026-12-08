@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-agent-d-7badccb7a2",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/agent-door-check",
+  "title": "MCP server io.github.christurtleday-hue/agent-door-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/agent-door-check",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Fresh evidence cards for MCP servers and agent APIs: status, hashes, MCP tools/list, llms.txt.",
+    "repository": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "website": "https://apify.com/geeky_goth_gamer",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T04:06:56.1167Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "https://apify.com/geeky_goth_gamer",
+    "https://mcp.apify.com/?tools=geeky_goth_gamer/agent-door-check"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

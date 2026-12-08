@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-certifiedmailsender-certified-ma-ee89e977e2",
+  "source": "mcp-registry",
+  "key": "mcp:com.certifiedmailsender/certified-mail",
+  "title": "MCP server com.certifiedmailsender/certified-mail: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.certifiedmailsender/certified-mail",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deprecated",
+    "description": "Moved to MailmanAPI (com.mailmanapi/usps-certified-mail-letters): https://mailmanapi.com/mcp",
+    "repository": "https://github.com/legitimate-apps/certified-mail-sender-agent",
+    "website": "https://certifiedmailsender.com",
+    "packages": [],
+    "remote_hosts": [
+      "certifiedmailsender.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T23:13:51.202181Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/legitimate-apps/certified-mail-sender-agent",
+    "https://certifiedmailsender.com",
+    "https://certifiedmailsender.com/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:43:59Z"
+}

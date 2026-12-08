@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-website-120af7fb81",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/website-screenshot-pdf",
+  "title": "MCP server io.github.christurtleday-hue/website-screenshot-pdf: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/website-screenshot-pdf",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Full-page website screenshots and web page to PDF with real Chrome, ads and cookie banners hidden.",
+    "repository": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "website": "https://apify.com/geeky_goth_gamer",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T01:30:58.222862Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "https://apify.com/geeky_goth_gamer",
+    "https://mcp.apify.com/?tools=geeky_goth_gamer/url-to-screenshot-pdf"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

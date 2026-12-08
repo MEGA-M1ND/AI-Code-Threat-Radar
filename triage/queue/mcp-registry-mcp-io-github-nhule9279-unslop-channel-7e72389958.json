@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-nhule9279-unslop-channel-7e72389958",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nhule9279/unslop-channel",
+  "title": "MCP server io.github.nhule9279/unslop-channel: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nhule9279/unslop-channel",
+    "rule": "status-change",
+    "version": "0.6.0",
+    "status": "deprecated",
+    "description": "Check faceless and AI-assisted YouTube channels against YouTube's monetization policies. Local.",
+    "repository": "https://github.com/nhule9279/unslop-channel",
+    "website": "",
+    "packages": [
+      "npm:unslop-channel"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T13:04:08.693Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/nhule9279/unslop-channel"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}

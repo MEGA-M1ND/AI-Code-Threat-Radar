@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-christurtleday-hue-multi-e-ffba8b72ed",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.christurtleday-hue/multi-exchange-crypto-price",
+  "title": "MCP server io.github.christurtleday-hue/multi-exchange-crypto-price: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.christurtleday-hue/multi-exchange-crypto-price",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Crypto candles and latest price from up to 14 exchanges, with median, spread and fallback.",
+    "repository": "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "website": "https://apify.com/geeky_goth_gamer",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T03:22:42.137037Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/christurtleday-hue/apify-au-agent-tools-mcp",
+    "https://apify.com/geeky_goth_gamer",
+    "https://mcp.apify.com/?tools=geeky_goth_gamer/multi-exchange-crypto-price"
+  ],
+  "discovered_at": "2026-12-08T18:44:01Z"
+}

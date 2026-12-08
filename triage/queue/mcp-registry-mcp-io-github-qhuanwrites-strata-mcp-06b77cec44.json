@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-qhuanwrites-strata-mcp-06b77cec44",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.qhuanwrites/strata-mcp",
+  "title": "MCP server io.github.qhuanwrites/strata-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.qhuanwrites/strata-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Solana token risk scores and text readability for AI agents. No signup, no API key.",
+    "repository": "https://github.com/qhuanwrites/strata-mcp",
+    "website": "https://strataagent.pythonanywhere.com",
+    "packages": [],
+    "remote_hosts": [
+      "strataagent.pythonanywhere.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T03:59:40.323519Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/qhuanwrites/strata-mcp",
+    "https://strataagent.pythonanywhere.com",
+    "https://strataagent.pythonanywhere.com/mcp"
+  ],
+  "discovered_at": "2026-12-08T18:44:02Z"
+}
