@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-saiarung27-sealgraf-913bc98d56",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.saiarung27/sealgraf",
+  "title": "MCP server io.github.saiarung27/sealgraf: status change",
+  "why": "the registry moved this server from deprecated to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.saiarung27/sealgraf",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Sealgraf checks an AI agent's purchase against your spending limits and seals the receipt.",
+    "repository": "",
+    "website": "https://sealgraf.com",
+    "packages": [],
+    "remote_hosts": [
+      "sealgraf.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T13:31:45.141244Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://sealgraf.com",
+    "https://sealgraf.com/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

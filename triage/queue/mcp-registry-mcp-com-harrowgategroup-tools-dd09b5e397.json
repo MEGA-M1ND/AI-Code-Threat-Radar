@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-harrowgategroup-tools-dd09b5e397",
+  "source": "mcp-registry",
+  "key": "mcp:com.harrowgategroup/tools",
+  "title": "MCP server com.harrowgategroup/tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.harrowgategroup/tools",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Planning tools for commercial paving and site work.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "harrowgategroup.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T21:57:12.165351Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://harrowgategroup.com/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:19Z"
+}

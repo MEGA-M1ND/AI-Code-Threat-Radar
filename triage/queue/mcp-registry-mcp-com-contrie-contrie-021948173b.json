@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-com-contrie-contrie-021948173b",
+  "source": "mcp-registry",
+  "key": "mcp:com.contrie/contrie",
+  "title": "MCP server com.contrie/contrie: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.contrie/contrie",
+    "rule": "status-change",
+    "version": "1.2.3",
+    "status": "deprecated",
+    "description": "Extract structured data from a web page, read it as markdown, verify values against the source.",
+    "repository": "",
+    "website": "https://www.contrie.com/docs/mcp",
+    "packages": [
+      "npm:@contrie/mcp"
+    ],
+    "remote_hosts": [
+      "www.contrie.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T21:30:02.939699Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.contrie.com/docs/mcp",
+    "https://www.contrie.com/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:19Z"
+}

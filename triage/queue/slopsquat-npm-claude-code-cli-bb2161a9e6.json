@@ -29,7 +29,7 @@
     "description": "Manage your Claude Code configuration, sessions, and API keys from the terminal",
     "latest_version": "0.3.0",
     "publisher": "kaudkfle",
-    "age_days": 30.5,
+    "age_days": 34.7,
     "found_via": "claude-code"
   },
   "urls": [

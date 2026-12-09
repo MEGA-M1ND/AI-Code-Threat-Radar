@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-mellow-domain--fbfc84ac9c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/mellow-domain-spam-mcp",
+  "title": "MCP server io.github.mellow-data/mellow-domain-spam-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/mellow-domain-spam-mcp",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Wayback visual spam screening for active GoDaddy and Dynadot closeout domains over Remote MCP.",
+    "repository": "https://github.com/mellow-data/mellow-domain-spam-mcp",
+    "website": "https://mellowdata.net/expiring-domain-spam-api",
+    "packages": [],
+    "remote_hosts": [
+      "domains.mellowdata.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T12:35:37.479833Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/mellow-domain-spam-mcp",
+    "https://mellowdata.net/expiring-domain-spam-api",
+    "https://domains.mellowdata.net/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

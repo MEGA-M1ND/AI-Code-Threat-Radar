@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-macminibaus-sitewide-ab9c48f2c5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.macminibaus/sitewide",
+  "title": "MCP server io.github.macminibaus/sitewide: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.macminibaus/sitewide",
+    "rule": "status-change",
+    "version": "0.5.0",
+    "status": "deprecated",
+    "description": "One MCP connector for GA4, Search Console, Google Ads, Ahrefs, a site crawler and Web Vitals.",
+    "repository": "",
+    "website": "https://alejandrorioja.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.alejandrorioja.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T23:38:32.469826Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://alejandrorioja.com/mcp",
+    "https://mcp.alejandrorioja.com"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

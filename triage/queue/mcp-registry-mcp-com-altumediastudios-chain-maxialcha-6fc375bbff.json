@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-altumediastudios-chain-maxialcha-6fc375bbff",
+  "source": "mcp-registry",
+  "key": "mcp:com.altumediastudios.chain/maxialchain",
+  "title": "MCP server com.altumediastudios.chain/maxialchain: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.altumediastudios.chain/maxialchain",
+    "rule": "status-change",
+    "version": "0.1.3",
+    "status": "deleted",
+    "description": "Safety tools for paying AI agents: token scam check, safe swaps, tx dry-run, Aave alarm (x402)",
+    "repository": "",
+    "website": "https://chain.altumediastudios.com/services",
+    "packages": [
+      "npm:maxialchain-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T20:51:37.859814Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://chain.altumediastudios.com/services"
+  ],
+  "discovered_at": "2026-12-09T21:18:19Z"
+}

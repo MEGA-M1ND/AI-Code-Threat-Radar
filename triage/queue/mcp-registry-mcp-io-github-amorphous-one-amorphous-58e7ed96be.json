@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-amorphous-one-amorphous-58e7ed96be",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.amorphous-one/amorphous",
+  "title": "MCP server io.github.amorphous-one/amorphous: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.amorphous-one/amorphous",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deprecated",
+    "description": "Make and reshape shared web apps (abstracts) with your own agent.",
+    "repository": "https://github.com/amorphous-one/amorphous-plugin",
+    "website": "https://amorphous.one",
+    "packages": [],
+    "remote_hosts": [
+      "amorphous.one"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-05T14:26:36.653101Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/amorphous-one/amorphous-plugin",
+    "https://amorphous.one",
+    "https://amorphous.one/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:20Z"
+}

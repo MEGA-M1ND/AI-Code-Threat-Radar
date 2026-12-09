@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-mellow-data-mc-3271556279",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/mellow-data-mcp",
+  "title": "MCP server io.github.mellow-data/mellow-data-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/mellow-data-mcp",
+    "rule": "status-change",
+    "version": "1.1.2",
+    "status": "deleted",
+    "description": "Structured REST API and Remote MCP for 6 weekly public record datasets on Cloudflare Edge.",
+    "repository": "https://github.com/mellow-data/mellow-data-mcp",
+    "website": "https://mellowdata.net",
+    "packages": [],
+    "remote_hosts": [
+      "api.mellowdata.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T12:35:30.95332Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/mellow-data-mcp",
+    "https://mellowdata.net",
+    "https://api.mellowdata.net/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

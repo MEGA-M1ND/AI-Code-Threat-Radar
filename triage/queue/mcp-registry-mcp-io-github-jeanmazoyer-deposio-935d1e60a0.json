@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-jeanmazoyer-deposio-935d1e60a0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jeanmazoyer/deposio",
+  "title": "MCP server io.github.jeanmazoyer/deposio: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jeanmazoyer/deposio",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Online security deposits by card for rentals: create, send, follow and release deposits.",
+    "repository": "",
+    "website": "https://deposio.fr/serveur-mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "deposio.fr"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T20:57:56.557215Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://deposio.fr/serveur-mcp/",
+    "https://deposio.fr/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

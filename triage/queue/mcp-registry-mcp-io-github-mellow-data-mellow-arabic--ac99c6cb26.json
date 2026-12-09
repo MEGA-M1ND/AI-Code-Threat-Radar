@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-mellow-arabic--ac99c6cb26",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/mellow-arabic-gazette-mcp",
+  "title": "MCP server io.github.mellow-data/mellow-arabic-gazette-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/mellow-arabic-gazette-mcp",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Bilingual Arabic and English official gazette search and UTF-8 BOM CSV export for Qatar and Egypt.",
+    "repository": "https://github.com/mellow-data/mellow-arabic-gazette-mcp",
+    "website": "https://mellowdata.net/arabic-official-gazette-api",
+    "packages": [],
+    "remote_hosts": [
+      "gazette.mellowdata.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T12:30:16.280182Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/mellow-arabic-gazette-mcp",
+    "https://mellowdata.net/arabic-official-gazette-api",
+    "https://gazette.mellowdata.net/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

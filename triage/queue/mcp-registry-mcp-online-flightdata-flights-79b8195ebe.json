@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-online-flightdata-flights-79b8195ebe",
+  "source": "mcp-registry",
+  "key": "mcp:online.flightdata/flights",
+  "title": "MCP server online.flightdata/flights: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "online.flightdata/flights",
+    "rule": "status-change",
+    "version": "0.2.3",
+    "status": "deprecated",
+    "description": "Flight status, timing, gates, and routes for 47 carrier codes, plus 30-day history.",
+    "repository": "https://github.com/gotravelx/flight-status-mcp",
+    "website": "https://flightstatus.online/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "flifo-api.gotravelx.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T18:16:00.651829Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/gotravelx/flight-status-mcp",
+    "https://flightstatus.online/mcp",
+    "https://flifo-api.gotravelx.com/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:21Z"
+}

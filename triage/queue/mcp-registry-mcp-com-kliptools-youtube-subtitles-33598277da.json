@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-kliptools-youtube-subtitles-33598277da",
+  "source": "mcp-registry",
+  "key": "mcp:com.kliptools/youtube-subtitles",
+  "title": "MCP server com.kliptools/youtube-subtitles: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.kliptools/youtube-subtitles",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "YouTube subtitles and transcripts as SRT, VTT or plain text. Pay per download with credits.",
+    "repository": "",
+    "website": "https://kliptools.com/youtube-transcript-mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "kliptools.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-25T05:31:42.636256Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://kliptools.com/youtube-transcript-mcp/",
+    "https://kliptools.com/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:19Z"
+}

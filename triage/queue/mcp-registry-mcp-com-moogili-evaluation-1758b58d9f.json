@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-moogili-evaluation-1758b58d9f",
+  "source": "mcp-registry",
+  "key": "mcp:com.moogili/evaluation",
+  "title": "MCP server com.moogili/evaluation: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.moogili/evaluation",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deprecated",
+    "description": "Source-linked CMS and EIA data. 1,000 free operations per verified account with no expiry.",
+    "repository": "",
+    "website": "https://moogili.com/developers/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "moogili.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T01:15:34.104052Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://moogili.com/developers/mcp/",
+    "https://moogili.com/evaluation/v1/mcp"
+  ],
+  "discovered_at": "2026-12-09T21:18:19Z"
+}
