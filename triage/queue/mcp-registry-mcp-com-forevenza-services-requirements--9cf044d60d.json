@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-requirements--9cf044d60d",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/requirements-desk",
+  "title": "MCP server com.forevenza.services/requirements-desk: status change",
+  "why": "the registry moved this server from deprecated to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/requirements-desk",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Company, sanctions, SEC and federal award lookups, document conversion, and requirement capture.",
+    "repository": "",
+    "website": "https://services.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "services.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-03T22:22:03.076988Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://services.forevenza.com/",
+    "https://services.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

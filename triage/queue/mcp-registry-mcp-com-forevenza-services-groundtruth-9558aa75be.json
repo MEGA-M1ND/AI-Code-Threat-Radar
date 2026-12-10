@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-groundtruth-9558aa75be",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/groundtruth",
+  "title": "MCP server com.forevenza.services/groundtruth: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/groundtruth",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Site photos, inspections and pickups at an address; court, property and business records retrieved.",
+    "repository": "",
+    "website": "https://groundtruth.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "groundtruth.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:20.01051Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://groundtruth.forevenza.com/",
+    "https://groundtruth.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

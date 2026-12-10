@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-tendmark-671350e729",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/tendmark",
+  "title": "MCP server com.forevenza.services/tendmark: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/tendmark",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Washington State Clean Buildings compliance scope and indicative fee requests",
+    "repository": "",
+    "website": "https://tendmark.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "tendmark.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T17:58:35.756701Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tendmark.forevenza.com/",
+    "https://tendmark.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

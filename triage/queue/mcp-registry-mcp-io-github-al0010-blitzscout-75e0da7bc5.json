@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-al0010-blitzscout-75e0da7bc5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Al0010/blitzscout",
+  "title": "MCP server io.github.Al0010/blitzscout: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Al0010/blitzscout",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Find commerce MCP servers: search by platform, see live status, login and tools. Read-only, no key.",
+    "repository": "",
+    "website": "https://www.blitzscout.io/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "www.blitzscout.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T16:20:02.768397Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.blitzscout.io/mcp",
+    "https://www.blitzscout.io/api/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

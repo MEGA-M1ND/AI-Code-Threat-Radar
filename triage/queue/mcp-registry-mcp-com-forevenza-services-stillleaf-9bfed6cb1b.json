@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-stillleaf-9bfed6cb1b",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/stillleaf",
+  "title": "MCP server com.forevenza.services/stillleaf: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/stillleaf",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Existing memorial program correction, printing and delivery coordination for funeral homes",
+    "repository": "",
+    "website": "https://stillleaf.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "stillleaf.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-08T14:42:21.619703Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://stillleaf.forevenza.com/",
+    "https://stillleaf.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

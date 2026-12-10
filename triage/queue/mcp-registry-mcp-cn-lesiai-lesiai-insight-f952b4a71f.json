@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-cn-lesiai-lesiai-insight-f952b4a71f",
+  "source": "mcp-registry",
+  "key": "mcp:cn.lesiai/lesiai-insight",
+  "title": "MCP server cn.lesiai/lesiai-insight: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "cn.lesiai/lesiai-insight",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deprecated",
+    "description": "Structured data on 200,000+ Chinese sites: companies, benchmarks, policies, paid data packages.",
+    "repository": "",
+    "website": "https://www.lesiai.cn/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "api.lesiai.cn"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T11:53:46.828595Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.lesiai.cn/mcp/",
+    "https://api.lesiai.cn/api/v1/mcp/insight"
+  ],
+  "discovered_at": "2026-12-10T23:03:02Z"
+}

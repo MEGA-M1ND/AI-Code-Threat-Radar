@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-decant-6f7281ffb1",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/decant",
+  "title": "MCP server com.forevenza.services/decant: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/decant",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "Hosted MCP: CSV/XLSX to JSON rows and text-PDF pages; private uploads or URLs, no API key.",
+    "repository": "",
+    "website": "https://decant.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "decant.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T03:32:40.82158Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://decant.forevenza.com/",
+    "https://decant.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

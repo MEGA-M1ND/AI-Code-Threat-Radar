@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tinbox-labs-spawnpop-163ff914da",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tinbox-labs/spawnpop",
+  "title": "MCP server io.github.tinbox-labs/spawnpop: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tinbox-labs/spawnpop",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Roblox game assets for your agent: free kit plan, then GUI, icons, thumbnails, 3D props and music.",
+    "repository": "",
+    "website": "https://spawnpop.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "spawnpop.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-24T21:49:39.37693Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://spawnpop.com/mcp",
+    "https://spawnpop.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:06Z"
+}

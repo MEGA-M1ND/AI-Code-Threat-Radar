@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-quarterline-633f6467cd",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/quarterline",
+  "title": "MCP server com.forevenza.services/quarterline: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/quarterline",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Requests for grease trap pumping across Austin restaurant locations on one calendar and invoice",
+    "repository": "",
+    "website": "https://quarterline.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "quarterline.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-05T19:58:01.068865Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://quarterline.forevenza.com/",
+    "https://quarterline.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

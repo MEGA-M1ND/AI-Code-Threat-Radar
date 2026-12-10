@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-aseptway-30fc22e986",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/aseptway",
+  "title": "MCP server com.forevenza.services/aseptway: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/aseptway",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Houston pharmacy cleanroom and hood certification coordination",
+    "repository": "",
+    "website": "https://aseptway.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "aseptway.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T02:44:04.680713Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://aseptway.forevenza.com/",
+    "https://aseptway.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

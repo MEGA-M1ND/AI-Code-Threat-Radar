@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-joinery-836d144eb1",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/joinery",
+  "title": "MCP server com.forevenza.services/joinery: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/joinery",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Integration briefs for ERP, storefront, warehouse, CRM and accounting systems, scoped and quoted.",
+    "repository": "",
+    "website": "https://joinery.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "joinery.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:20.198251Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://joinery.forevenza.com/",
+    "https://joinery.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

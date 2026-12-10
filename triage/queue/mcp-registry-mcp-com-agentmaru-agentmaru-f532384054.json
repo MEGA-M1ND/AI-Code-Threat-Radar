@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-agentmaru-agentmaru-f532384054",
+  "source": "mcp-registry",
+  "key": "mcp:com.agentmaru/agentmaru",
+  "title": "MCP server com.agentmaru/agentmaru: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.agentmaru/agentmaru",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deleted",
+    "description": "Korean export estimates, HARPEX updates and official FX/CPI/GDP data with dates and sources.",
+    "repository": "",
+    "website": "https://agentmaru.com/connect",
+    "packages": [],
+    "remote_hosts": [
+      "agentmaru.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T00:43:40.599887Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agentmaru.com/connect",
+    "https://agentmaru.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

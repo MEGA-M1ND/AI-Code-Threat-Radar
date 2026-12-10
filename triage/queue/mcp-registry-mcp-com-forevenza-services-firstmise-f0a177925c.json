@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-firstmise-f0a177925c",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/firstmise",
+  "title": "MCP server com.forevenza.services/firstmise: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/firstmise",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Austin kitchen openings: grease, hood and backflow scope, schedule and estimate requests",
+    "repository": "",
+    "website": "https://firstmise.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "firstmise.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T17:58:33.761731Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://firstmise.forevenza.com/",
+    "https://firstmise.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

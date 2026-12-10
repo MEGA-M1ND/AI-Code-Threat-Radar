@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-nodehour-1a320d453d",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/nodehour",
+  "title": "MCP server com.forevenza.services/nodehour: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/nodehour",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "GPU cluster sourcing: describe the run, get a sized requirement, quotes compared by email",
+    "repository": "",
+    "website": "https://nodehour.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "nodehour.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T18:25:33.024458Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://nodehour.forevenza.com/",
+    "https://nodehour.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dk-elbilkompas-elbildata-8d59abbe13",
+  "source": "mcp-registry",
+  "key": "mcp:dk.elbilkompas/elbildata",
+  "title": "MCP server dk.elbilkompas/elbildata: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dk.elbilkompas/elbildata",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Danish EV data: cars, chargers, charging prices, electricity deals and advice with source and date.",
+    "repository": "",
+    "website": "https://elbilkompas.dk/data/vejviser.json",
+    "packages": [],
+    "remote_hosts": [
+      "elbilkompas.dk"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T16:53:00.349706Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://elbilkompas.dk/data/vejviser.json",
+    "https://elbilkompas.dk/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

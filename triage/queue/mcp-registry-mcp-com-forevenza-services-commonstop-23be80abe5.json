@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-commonstop-23be80abe5",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/commonstop",
+  "title": "MCP server com.forevenza.services/commonstop: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/commonstop",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Sharps and red-bag pickup proposals for Dallas County offices, with named-office records",
+    "repository": "",
+    "website": "https://commonstop.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "commonstop.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T18:25:29.81564Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://commonstop.forevenza.com/",
+    "https://commonstop.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

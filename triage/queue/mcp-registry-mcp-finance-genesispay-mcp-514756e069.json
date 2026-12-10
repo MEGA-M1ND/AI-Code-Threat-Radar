@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-finance-genesispay-mcp-514756e069",
+  "source": "mcp-registry",
+  "key": "mcp:finance.genesispay/mcp",
+  "title": "MCP server finance.genesispay/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "finance.genesispay/mcp",
+    "rule": "status-change",
+    "version": "1.10.0",
+    "status": "deleted",
+    "description": "Let an AI agent find and pay for x402 APIs and products in USDC on Base, within owner-set limits.",
+    "repository": "https://github.com/GenesisTechAT/genesispay-js",
+    "website": "https://genesispay.finance/docs/mcp",
+    "packages": [
+      "npm:@genesis-tech/genesispay-mcp"
+    ],
+    "remote_hosts": [
+      "genesispay.finance"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-17T07:56:00.442909Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/GenesisTechAT/genesispay-js",
+    "https://genesispay.finance/docs/mcp",
+    "https://genesispay.finance/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-loadfactor-0a966aa3c9",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/loadfactor",
+  "title": "MCP server com.forevenza.services/loadfactor: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/loadfactor",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "A site's electricity, gas, solar or EV charging, specified the way suppliers and installers price.",
+    "repository": "",
+    "website": "https://loadfactor.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "loadfactor.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:20.403319Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://loadfactor.forevenza.com/",
+    "https://loadfactor.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

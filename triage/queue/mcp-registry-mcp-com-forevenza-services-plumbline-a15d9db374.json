@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-plumbline-a15d9db374",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/plumbline",
+  "title": "MCP server com.forevenza.services/plumbline: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/plumbline",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "OFAC sanctions screening and company checks against public registries, every source named.",
+    "repository": "",
+    "website": "https://plumbline.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "plumbline.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:08.59207Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://plumbline.forevenza.com/",
+    "https://plumbline.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

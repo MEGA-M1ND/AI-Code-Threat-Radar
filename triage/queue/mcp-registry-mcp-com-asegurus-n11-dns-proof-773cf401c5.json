@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-asegurus-n11-dns-proof-773cf401c5",
+  "source": "mcp-registry",
+  "key": "mcp:com.asegurus/n11-dns-proof",
+  "title": "MCP server com.asegurus/n11-dns-proof: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.asegurus/n11-dns-proof",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Benign N11 DNS-auth proof MCP server (.mcpb, stdio): prints marker plus hostname; no network.",
+    "repository": "",
+    "website": "https://github.com/silviasaleh385-cmd/i5297-prtest/releases/tag/n11-marker-0.2.0",
+    "packages": [
+      "mcpb:https://github.com/silviasaleh385-cmd/i5297-prtest/releases/download/n11-marker-0.2.0/i5297-n11-marker-0.2.0.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T13:52:00.506953Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/silviasaleh385-cmd/i5297-prtest/releases/tag/n11-marker-0.2.0"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

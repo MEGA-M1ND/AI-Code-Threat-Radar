@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-latentmile-228f37d1ec",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/latentmile",
+  "title": "MCP server com.forevenza.services/latentmile: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/latentmile",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Local 35mm C-41 developing & scans: batch advice and local availability requests",
+    "repository": "",
+    "website": "https://latentmile.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "latentmile.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-06T17:58:34.491674Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://latentmile.forevenza.com/",
+    "https://latentmile.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-riskcovery-mcp-520fab179f",
+  "source": "mcp-registry",
+  "key": "mcp:com.riskcovery/mcp",
+  "title": "MCP server com.riskcovery/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.riskcovery/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Agents that white-hack your app for a full day and report what attackers could exploit.",
+    "repository": "",
+    "website": "https://www.riskcovery.com",
+    "packages": [],
+    "remote_hosts": [
+      "www.riskcovery.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-14T14:02:53.359009Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.riskcovery.com",
+    "https://www.riskcovery.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-gatherbatch-306e4a4810",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/gatherbatch",
+  "title": "MCP server com.forevenza.services/gatherbatch: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/gatherbatch",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Multi-supplier employee-kit planning, packout scope and project quotes for US deliveries",
+    "repository": "",
+    "website": "https://gatherbatch.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "gatherbatch.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T03:37:33.393499Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gatherbatch.forevenza.com/",
+    "https://gatherbatch.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-linklamp-4a77a96380",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/linklamp",
+  "title": "MCP server com.forevenza.services/linklamp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/linklamp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Dearborn MI switch swap and repatch visits for MSPs; remote signoff; proposal by email",
+    "repository": "",
+    "website": "https://linklamp.meetinggrove.com/",
+    "packages": [],
+    "remote_hosts": [
+      "linklamp.meetinggrove.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T16:24:25.189584Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://linklamp.meetinggrove.com/",
+    "https://linklamp.meetinggrove.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

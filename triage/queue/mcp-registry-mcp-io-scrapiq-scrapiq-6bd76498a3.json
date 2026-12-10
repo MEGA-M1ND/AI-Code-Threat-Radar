@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-scrapiq-scrapiq-6bd76498a3",
+  "source": "mcp-registry",
+  "key": "mcp:io.scrapiq/scrapiq",
+  "title": "MCP server io.scrapiq/scrapiq: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.scrapiq/scrapiq",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Any URL to clean text, markdown, or JSON for LLM/RAG pipelines.",
+    "repository": "https://github.com/NG-PR0JECT/scrapiq-mcp-server",
+    "website": "https://scrapiq.io",
+    "packages": [],
+    "remote_hosts": [
+      "scrapiq.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-19T06:06:51.852939Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/NG-PR0JECT/scrapiq-mcp-server",
+    "https://scrapiq.io",
+    "https://scrapiq.io/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:07Z"
+}

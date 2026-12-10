@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-photo2ads-ad-studio-3325f8f46d",
+  "source": "mcp-registry",
+  "key": "mcp:com.photo2ads/ad-studio",
+  "title": "MCP server com.photo2ads/ad-studio: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.photo2ads/ad-studio",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "AI ad workflows, product photography prompts, video ad styles and pricing for product photo ads.",
+    "repository": "",
+    "website": "https://photo2ads.com",
+    "packages": [],
+    "remote_hosts": [
+      "photo2ads.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T10:53:52.566217Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://photo2ads.com",
+    "https://photo2ads.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

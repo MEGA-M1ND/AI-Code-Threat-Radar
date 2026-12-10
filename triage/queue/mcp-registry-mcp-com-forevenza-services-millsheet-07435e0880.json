@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-millsheet-07435e0880",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/millsheet",
+  "title": "MCP server com.forevenza.services/millsheet: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/millsheet",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Specify metals, resins, chemicals and gases by grade, and plan a bulk CO2 supply from your volume.",
+    "repository": "",
+    "website": "https://millsheet.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "millsheet.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:20.598203Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://millsheet.forevenza.com/",
+    "https://millsheet.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ing-compoundinterest-market-intellig-929abf062e",
+  "source": "mcp-registry",
+  "key": "mcp:ing.compoundinterest/market-intelligence",
+  "title": "MCP server ing.compoundinterest/market-intelligence: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ing.compoundinterest/market-intelligence",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Source-backed US market signals: insider filings, Congress trades, institutions, consensus.",
+    "repository": "",
+    "website": "https://compoundinterest.ing/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.compoundinterest.ing"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-20T11:37:14.565944Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://compoundinterest.ing/mcp",
+    "https://api.compoundinterest.ing/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

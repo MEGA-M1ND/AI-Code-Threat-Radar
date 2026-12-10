@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-grokbot2020-token-scam-s-ab28dafcd7",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.grokbot2020.token-scam-screen/screener",
+  "title": "MCP server dev.workers.grokbot2020.token-scam-screen/screener: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.grokbot2020.token-scam-screen/screener",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Read-only Solana/pump.fun token scam screener: verdicts, alerts, bad-wallet list. NFA/DYOR.",
+    "repository": "",
+    "website": "https://token-scam-screen.grokbot2020.workers.dev/services",
+    "packages": [],
+    "remote_hosts": [
+      "token-scam-screen.grokbot2020.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T02:03:22.345697Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://token-scam-screen.grokbot2020.workers.dev/services",
+    "https://token-scam-screen.grokbot2020.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:04Z"
+}

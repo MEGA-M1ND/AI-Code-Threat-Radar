@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-bayline-f1a32c7a55",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/bayline",
+  "title": "MCP server com.forevenza.services/bayline: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/bayline",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Truck lanes and warehouse space, specified the way carriers and landlords quote them.",
+    "repository": "",
+    "website": "https://bayline.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "bayline.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:19.02139Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://bayline.forevenza.com/",
+    "https://bayline.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

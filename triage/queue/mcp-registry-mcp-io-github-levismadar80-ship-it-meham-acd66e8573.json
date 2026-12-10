@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-levismadar80-ship-it-meham-acd66e8573",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.levismadar80-ship-it/mehamakor",
+  "title": "MCP server io.github.levismadar80-ship-it/mehamakor: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.levismadar80-ship-it/mehamakor",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Find food from local businesses in Israel, near home, in one place. Hebrew, read-only.",
+    "repository": "",
+    "website": "https://mehamakor.co.il",
+    "packages": [],
+    "remote_hosts": [
+      "mehamakor.co.il"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T19:44:38.278346Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mehamakor.co.il",
+    "https://mehamakor.co.il/api/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:06Z"
+}

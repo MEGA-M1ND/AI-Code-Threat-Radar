@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-colophon-486b9c8bea",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/colophon",
+  "title": "MCP server com.forevenza.services/colophon: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/colophon",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Translation by language pair and field, and licences for images, music, fonts and patents.",
+    "repository": "",
+    "website": "https://colophon.forevenza.com/",
+    "packages": [],
+    "remote_hosts": [
+      "colophon.forevenza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T04:29:19.423099Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://colophon.forevenza.com/",
+    "https://colophon.forevenza.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

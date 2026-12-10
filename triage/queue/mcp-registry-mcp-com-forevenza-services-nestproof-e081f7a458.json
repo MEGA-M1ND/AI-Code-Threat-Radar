@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-forevenza-services-nestproof-e081f7a458",
+  "source": "mcp-registry",
+  "key": "mcp:com.forevenza.services/nestproof",
+  "title": "MCP server com.forevenza.services/nestproof: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.forevenza.services/nestproof",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Graded pattern-file transfer to LA factories, with factory sign-off checks; terms by email",
+    "repository": "",
+    "website": "https://nestproof.meetinggrove.com/",
+    "packages": [],
+    "remote_hosts": [
+      "nestproof.meetinggrove.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T15:35:53.344022Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://nestproof.meetinggrove.com/",
+    "https://nestproof.meetinggrove.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}

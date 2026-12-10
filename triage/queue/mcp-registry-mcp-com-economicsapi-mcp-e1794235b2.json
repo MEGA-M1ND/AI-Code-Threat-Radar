@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-economicsapi-mcp-e1794235b2",
+  "source": "mcp-registry",
+  "key": "mcp:com.economicsapi/mcp",
+  "title": "MCP server com.economicsapi/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.economicsapi/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Macroeconomic, trade, FX and commodity data for 50 countries over one MCP endpoint.",
+    "repository": "",
+    "website": "https://economicsapi.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.economicsapi.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-02T16:24:05.701074Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://economicsapi.com/mcp",
+    "https://mcp.economicsapi.com/mcp"
+  ],
+  "discovered_at": "2026-12-10T23:03:03Z"
+}
