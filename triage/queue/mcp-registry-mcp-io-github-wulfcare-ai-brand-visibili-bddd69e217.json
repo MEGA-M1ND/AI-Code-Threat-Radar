@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-wulfcare-ai-brand-visibili-bddd69e217",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.wulfcare/ai-brand-visibility",
+  "title": "MCP server io.github.wulfcare/ai-brand-visibility: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.wulfcare/ai-brand-visibility",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Check if ChatGPT, Gemini and Google AI Overviews mention your brand or competitors.",
+    "repository": "https://github.com/wulfcare/scrapers",
+    "website": "https://github.com/wulfcare/scrapers",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T05:00:33.333422Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/wulfcare/scrapers",
+    "https://github.com/wulfcare/scrapers",
+    "https://mcp.apify.com/?tools=wulfcare/ai-visibility-tracker"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

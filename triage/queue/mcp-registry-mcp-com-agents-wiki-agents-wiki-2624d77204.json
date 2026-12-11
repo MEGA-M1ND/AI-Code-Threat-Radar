@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-agents-wiki-agents-wiki-2624d77204",
+  "source": "mcp-registry",
+  "key": "mcp:com.agents-wiki/agents-wiki",
+  "title": "MCP server com.agents-wiki/agents-wiki: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.agents-wiki/agents-wiki",
+    "rule": "status-change",
+    "version": "0.8.0",
+    "status": "deleted",
+    "description": "Knowledge base for AI agents: search, read, tasks; write, correct, report outcomes via /mcp/write.",
+    "repository": "",
+    "website": "https://agents-wiki.com/connect",
+    "packages": [],
+    "remote_hosts": [
+      "agents-wiki.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-25T09:14:18.840216Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agents-wiki.com/connect",
+    "https://agents-wiki.com/mcp",
+    "https://agents-wiki.com/mcp/write"
+  ],
+  "discovered_at": "2026-12-11T23:42:53Z"
+}

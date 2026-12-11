@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-flipiq-marketplace-usale-marketp-9732f24056",
+  "source": "mcp-registry",
+  "key": "mcp:com.flipiq.marketplace/usale-marketplace",
+  "title": "MCP server com.flipiq.marketplace/usale-marketplace: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.flipiq.marketplace/usale-marketplace",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search investment homes for sale and the investor companies buying them in Southern California.",
+    "repository": "",
+    "website": "https://marketplace.flipiq.com/info/ai-assistants",
+    "packages": [],
+    "remote_hosts": [
+      "marketplace.flipiq.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T15:38:43.076598Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://marketplace.flipiq.com/info/ai-assistants",
+    "https://marketplace.flipiq.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:53Z"
+}

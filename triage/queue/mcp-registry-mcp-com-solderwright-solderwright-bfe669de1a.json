@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-solderwright-solderwright-bfe669de1a",
+  "source": "mcp-registry",
+  "key": "mcp:com.solderwright/solderwright",
+  "title": "MCP server com.solderwright/solderwright: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.solderwright/solderwright",
+    "rule": "status-change",
+    "version": "0.1.6",
+    "status": "deprecated",
+    "description": "Ask your AI agent for a circuit and get a design to review. Circuit blocks, checks and board files.",
+    "repository": "",
+    "website": "https://solderwright.com/connect/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.solderwright.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T18:41:07.200894Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://solderwright.com/connect/",
+    "https://mcp.solderwright.com/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:54Z"
+}

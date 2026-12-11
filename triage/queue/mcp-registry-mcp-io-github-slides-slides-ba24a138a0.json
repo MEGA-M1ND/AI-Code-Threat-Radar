@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-slides-slides-ba24a138a0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.slides/slides",
+  "title": "MCP server io.github.slides/slides: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.slides/slides",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Create, edit, preview, and share Slides.com presentations. Requires a paid Slides.com account.",
+    "repository": "",
+    "website": "https://slides.com/docs/connect-ai-tools",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.slides.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-29T09:47:42.998958Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://slides.com/docs/connect-ai-tools",
+    "https://mcp.slides.com/"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

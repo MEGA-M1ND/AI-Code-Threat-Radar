@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-tools-z-z-tools-mcp-1363cf636f",
+  "source": "mcp-registry",
+  "key": "mcp:tools.z/z-tools-mcp",
+  "title": "MCP server tools.z/z-tools-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "tools.z/z-tools-mcp",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Short links with click stats, temporary mailboxes that read verification codes, tool catalog search.",
+    "repository": "",
+    "website": "https://z.tools",
+    "packages": [],
+    "remote_hosts": [
+      "z.tools"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T12:18:01.332636Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://z.tools",
+    "https://z.tools/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

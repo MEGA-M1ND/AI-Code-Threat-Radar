@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-cloud-fuelai-mcp-28eddeb476",
+  "source": "mcp-registry",
+  "key": "mcp:cloud.fuelai/mcp",
+  "title": "MCP server cloud.fuelai/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "cloud.fuelai/mcp",
+    "rule": "status-change",
+    "version": "0.1.3",
+    "status": "deleted",
+    "description": "Compute for AI agents: run prompts on the cheapest provider, rent GPUs, see live prices and balance.",
+    "repository": "",
+    "website": "https://fuelai.cloud/docs/integrations",
+    "packages": [
+      "npm:@fuelcompute/mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T12:19:50.337714Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fuelai.cloud/docs/integrations"
+  ],
+  "discovered_at": "2026-12-11T23:42:53Z"
+}

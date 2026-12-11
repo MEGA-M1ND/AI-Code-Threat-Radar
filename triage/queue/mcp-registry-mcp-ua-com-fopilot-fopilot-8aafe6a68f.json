@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ua-com-fopilot-fopilot-8aafe6a68f",
+  "source": "mcp-registry",
+  "key": "mcp:ua.com.fopilot/fopilot",
+  "title": "MCP server ua.com.fopilot/fopilot: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ua.com.fopilot/fopilot",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Nova Poshta, Prom/Horoshop orders, Checkbox receipts and monobank for Ukrainian online sellers.",
+    "repository": "",
+    "website": "https://fopilot.com.ua",
+    "packages": [],
+    "remote_hosts": [
+      "fopilot.com.ua"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-19T12:51:47.538943Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fopilot.com.ua",
+    "https://fopilot.com.ua/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

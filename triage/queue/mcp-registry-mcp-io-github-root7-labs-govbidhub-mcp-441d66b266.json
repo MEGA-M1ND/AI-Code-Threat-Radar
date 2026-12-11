@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-root7-labs-govbidhub-mcp-441d66b266",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.root7-labs/govbidhub-mcp",
+  "title": "MCP server io.github.root7-labs/govbidhub-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.root7-labs/govbidhub-mcp",
+    "rule": "status-change",
+    "version": "0.5.0",
+    "status": "deleted",
+    "description": "South African government tenders and the buyers behind them: budgets, spending, payment risk.",
+    "repository": "https://github.com/root7-labs/govbidhub-mcp",
+    "website": "https://root7.co.za/govbidhub.html",
+    "packages": [
+      "npm:govbidhub-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T18:25:33.599881Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/root7-labs/govbidhub-mcp",
+    "https://root7.co.za/govbidhub.html"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

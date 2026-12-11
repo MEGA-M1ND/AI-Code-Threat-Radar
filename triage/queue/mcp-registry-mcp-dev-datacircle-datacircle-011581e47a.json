@@ -3,30 +3,30 @@
   "source": "mcp-registry",
   "key": "mcp:dev.datacircle/datacircle",
   "title": "MCP server dev.datacircle/datacircle: status change",
-  "why": "the registry moved this server from active to deleted",
+  "why": "the registry moved this server from active to deprecated",
   "suggested_category": "malicious-mcp-server",
   "confidence": "medium",
   "evidence": {
     "server": "dev.datacircle/datacircle",
     "rule": "status-change",
-    "version": "1.0.2",
-    "status": "deleted",
-    "description": "Query your favorite B2B data APIs through us. Same request, same price, no markup.",
+    "version": "2.2.0",
+    "status": "deprecated",
+    "description": "Find the best GTM APIs. Ask the server for the price and rate limits of every GTM API plan.",
     "repository": "",
-    "website": "https://docs.datacircle.dev/mcp-server",
+    "website": "https://datacircle.dev",
     "packages": [],
     "remote_hosts": [
       "api.datacircle.dev"
     ],
     "unauditable": true,
     "namespace_mismatch": false,
-    "published_at": "2026-10-09T10:06:41.607674Z",
+    "published_at": "2026-11-22T19:15:17.980382Z",
     "all_signals": [
       "status-change"
     ]
   },
   "urls": [
-    "https://docs.datacircle.dev/mcp-server",
+    "https://datacircle.dev",
     "https://api.datacircle.dev/mcp"
   ],
   "discovered_at": "2026-10-19T13:33:09Z"

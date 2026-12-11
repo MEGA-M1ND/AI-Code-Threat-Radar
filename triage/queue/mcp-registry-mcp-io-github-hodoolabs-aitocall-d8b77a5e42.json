@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-hodoolabs-aitocall-d8b77a5e42",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.hodoolabs/aitocall",
+  "title": "MCP server io.github.hodoolabs/aitocall: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.hodoolabs/aitocall",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "AI calls to South Korean numbers (+82), results and transcripts. 한국 번호 전용. Account & OAuth required.",
+    "repository": "",
+    "website": "https://www.aitocall.com",
+    "packages": [],
+    "remote_hosts": [
+      "www.aitocall.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-21T07:20:22.717456Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.aitocall.com",
+    "https://www.aitocall.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

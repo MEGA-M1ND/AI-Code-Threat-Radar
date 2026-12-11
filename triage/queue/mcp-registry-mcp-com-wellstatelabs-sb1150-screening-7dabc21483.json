@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-wellstatelabs-sb1150-screening-7dabc21483",
+  "source": "mcp-registry",
+  "key": "mcp:com.wellstatelabs/sb1150-screening",
+  "title": "MCP server com.wellstatelabs/sb1150-screening: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.wellstatelabs/sb1150-screening",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Signed Texas SB 1150 screens. Cost proxies, not ARO, not legal determinations, not bond amounts.",
+    "repository": "",
+    "website": "https://mcp.wellstatelabs.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.wellstatelabs.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-30T06:49:22.915218Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.wellstatelabs.com",
+    "https://mcp.wellstatelabs.com/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:54Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-superbelt-super-artifacts-4d5965f9f5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Superbelt/super-artifacts",
+  "title": "MCP server io.github.Superbelt/super-artifacts: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Superbelt/super-artifacts",
+    "rule": "status-change",
+    "version": "0.244.0",
+    "status": "deprecated",
+    "description": "Publish live pages from any agent, collect what visitors submit, and read it back.",
+    "repository": "https://github.com/Superbelt/plugins",
+    "website": "https://superartifacts.app",
+    "packages": [],
+    "remote_hosts": [
+      "superartifacts.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T16:35:57.122255Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Superbelt/plugins",
+    "https://superartifacts.app",
+    "https://superartifacts.app/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:54Z"
+}

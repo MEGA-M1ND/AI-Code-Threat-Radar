@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-spacesos-com-spaces-f358756f4f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.spacesOS-com/spaces",
+  "title": "MCP server io.github.spacesOS-com/spaces: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.spacesOS-com/spaces",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Read and answer Instagram, WhatsApp, LinkedIn and Messenger. TikTok posts and comments.",
+    "repository": "",
+    "website": "https://www.spacesos.com/docs/agents",
+    "packages": [],
+    "remote_hosts": [
+      "api.spacesos.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T18:53:35.273156Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.spacesos.com/docs/agents",
+    "https://api.spacesos.com/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

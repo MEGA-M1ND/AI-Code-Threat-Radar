@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-primeguest-mcp-hotels-61227084fc",
+  "source": "mcp-registry",
+  "key": "mcp:io.primeguest.mcp/hotels",
+  "title": "MCP server io.primeguest.mcp/hotels: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.primeguest.mcp/hotels",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Find hotels and live prices, then book direct with the hotel. No OTA markup.",
+    "repository": "",
+    "website": "https://mcp.primeguest.io",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.primeguest.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T07:49:03.84601Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.primeguest.io",
+    "https://mcp.primeguest.io/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}

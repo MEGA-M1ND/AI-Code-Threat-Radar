@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-byimprint-public-guidance-798df97708",
+  "source": "mcp-registry",
+  "key": "mcp:com.byimprint/public-guidance",
+  "title": "MCP server com.byimprint/public-guidance: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.byimprint/public-guidance",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Read-only byImprint service guidance and canonical public site routes.",
+    "repository": "",
+    "website": "https://byimprint.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "byimprint.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-22T23:59:23.437484Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://byimprint.com/developers",
+    "https://byimprint.com/.well-known/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:53Z"
+}

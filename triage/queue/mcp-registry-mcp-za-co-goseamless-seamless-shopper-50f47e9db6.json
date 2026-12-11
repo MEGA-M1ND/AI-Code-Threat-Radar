@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-za-co-goseamless-seamless-shopper-50f47e9db6",
+  "source": "mcp-registry",
+  "key": "mcp:za.co.goseamless/seamless-shopper",
+  "title": "MCP server za.co.goseamless/seamless-shopper: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "za.co.goseamless/seamless-shopper",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "Search and compare Checkers Sixty60, Woolworths and Pick n Pay asap! groceries.",
+    "repository": "",
+    "website": "https://shopper.goseamless.co.za",
+    "packages": [],
+    "remote_hosts": [
+      "shopper.goseamless.co.za"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T11:28:27.188307Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://shopper.goseamless.co.za",
+    "https://shopper.goseamless.co.za/mcp"
+  ],
+  "discovered_at": "2026-12-11T23:42:55Z"
+}
