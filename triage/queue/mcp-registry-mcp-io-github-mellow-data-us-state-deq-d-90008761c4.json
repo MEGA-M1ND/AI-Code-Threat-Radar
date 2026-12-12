@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-us-state-deq-d-90008761c4",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/us-state-deq-data-center-title-v-air-permits",
+  "title": "MCP server io.github.mellow-data/us-state-deq-data-center-title-v-air-permits: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/us-state-deq-data-center-title-v-air-permits",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Query US State DEQ data center and Title V air permit emission units and limits.",
+    "repository": "https://github.com/mellow-data/us-deq-data-center-air-permits-sample",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "7jyhdqz2zuys9wp7y.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T23:07:52.458802Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/us-deq-data-center-air-permits-sample",
+    "https://7JyhdQZ2ZUys9wP7y.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}

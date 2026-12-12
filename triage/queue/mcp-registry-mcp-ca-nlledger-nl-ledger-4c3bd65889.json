@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ca-nlledger-nl-ledger-4c3bd65889",
+  "source": "mcp-registry",
+  "key": "mcp:ca.nlledger/nl-ledger",
+  "title": "MCP server ca.nlledger/nl-ledger: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ca.nlledger/nl-ledger",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "NL provincial and federal spending records, each with its source. Addresses do not locate work.",
+    "repository": "",
+    "website": "https://nlledger.ca/data/",
+    "packages": [],
+    "remote_hosts": [
+      "nlledger.ca"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-01T14:19:48.011305Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://nlledger.ca/data/",
+    "https://nlledger.ca/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:08Z"
+}

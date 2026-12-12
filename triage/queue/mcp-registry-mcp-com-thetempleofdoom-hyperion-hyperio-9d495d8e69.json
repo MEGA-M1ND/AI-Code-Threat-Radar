@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-thetempleofdoom-hyperion-hyperio-9d495d8e69",
+  "source": "mcp-registry",
+  "key": "mcp:com.thetempleofdoom.hyperion/hyperion",
+  "title": "MCP server com.thetempleofdoom.hyperion/hyperion: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.thetempleofdoom.hyperion/hyperion",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "MCP tool marketplace for AI agents: web, OSINT, security and research tools through one key.",
+    "repository": "",
+    "website": "https://hyperion.thetempleofdoom.com/",
+    "packages": [],
+    "remote_hosts": [
+      "hyperion.thetempleofdoom.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T22:14:21.130449Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hyperion.thetempleofdoom.com/",
+    "https://hyperion.thetempleofdoom.com/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:09Z"
+}

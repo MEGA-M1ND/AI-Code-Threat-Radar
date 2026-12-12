@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-app-useordr-ordr-956308991d",
+  "source": "mcp-registry",
+  "key": "mcp:app.useordr/ordr",
+  "title": "MCP server app.useordr/ordr: status change",
+  "why": "the registry moved this server from deprecated to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.useordr/ordr",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Task manager and daily planner: manage to-do lists, tasks, recurring events and reminders.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.useordr.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T20:48:54.247351Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.useordr.app/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:08Z"
+}

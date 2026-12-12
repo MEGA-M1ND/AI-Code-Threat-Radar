@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-torfbot-api-s21-node-eb1410c2ed",
+  "source": "mcp-registry",
+  "key": "mcp:com.torfbot.api/s21-node",
+  "title": "MCP server com.torfbot.api/s21-node: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.torfbot.api/s21-node",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deleted",
+    "description": "Web to Markdown, data extraction, link preview, screenshots, PDF, SEO and a11y audits. Pay per call.",
+    "repository": "",
+    "website": "https://api.torfbot.com",
+    "packages": [],
+    "remote_hosts": [
+      "api.torfbot.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-11T02:34:40.573023Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://api.torfbot.com",
+    "https://api.torfbot.com/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:09Z"
+}

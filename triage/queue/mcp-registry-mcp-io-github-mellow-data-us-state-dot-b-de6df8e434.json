@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-us-state-dot-b-de6df8e434",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/us-state-dot-bid-tabs-unit-prices",
+  "title": "MCP server io.github.mellow-data/us-state-dot-bid-tabs-unit-prices: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/us-state-dot-bid-tabs-unit-prices",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Query itemized US State DOT highway bid tabs, unit prices, and vendor rankings.",
+    "repository": "https://github.com/mellow-data/us-state-dot-bid-tabs-unit-prices-sample",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "s6golhjpacjcnw8d5.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T23:07:53.645249Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/us-state-dot-bid-tabs-unit-prices-sample",
+    "https://S6GOlHjpacjcnw8d5.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}

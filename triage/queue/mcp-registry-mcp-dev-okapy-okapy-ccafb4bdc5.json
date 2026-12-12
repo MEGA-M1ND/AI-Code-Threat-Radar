@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-okapy-okapy-ccafb4bdc5",
+  "source": "mcp-registry",
+  "key": "mcp:dev.okapy/okapy",
+  "title": "MCP server dev.okapy/okapy: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.okapy/okapy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Your AI builds full-stack web apps; okapy tests them, hosts them and keeps each user's data private.",
+    "repository": "",
+    "website": "https://www.okapy.dev",
+    "packages": [],
+    "remote_hosts": [
+      "app.okapy.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T18:33:56.285648Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.okapy.dev",
+    "https://app.okapy.dev/api/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:10Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-truelook-truelook-5cd46f7923",
+  "source": "mcp-registry",
+  "key": "mcp:app.truelook/truelook",
+  "title": "MCP server app.truelook/truelook: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.truelook/truelook",
+    "rule": "status-change",
+    "version": "2.0.0",
+    "status": "deprecated",
+    "description": "Make hyperrealistic AI dating photos of yourself from a chat: free photo review, 62 styles.",
+    "repository": "",
+    "website": "https://truelook.app/mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "truelook.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-05T08:48:42.672997Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://truelook.app/mcp-server",
+    "https://truelook.app/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:08Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-thetempleofdoom-argus-argus-8293015ea0",
+  "source": "mcp-registry",
+  "key": "mcp:com.thetempleofdoom.argus/argus",
+  "title": "MCP server com.thetempleofdoom.argus/argus: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.thetempleofdoom.argus/argus",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Agent rental platform: web-vulnerability scanning, OSINT and red-team tools by subscription.",
+    "repository": "",
+    "website": "https://argus.thetempleofdoom.com/",
+    "packages": [],
+    "remote_hosts": [
+      "argus.thetempleofdoom.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T22:14:20.38922Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://argus.thetempleofdoom.com/",
+    "https://argus.thetempleofdoom.com/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:09Z"
+}

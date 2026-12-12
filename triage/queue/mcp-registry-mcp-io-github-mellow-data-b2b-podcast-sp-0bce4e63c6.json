@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-b2b-podcast-sp-0bce4e63c6",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/b2b-podcast-sponsor-audio-intel",
+  "title": "MCP server io.github.mellow-data/b2b-podcast-sponsor-audio-intel: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/b2b-podcast-sponsor-audio-intel",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Query spoken B2B podcast sponsors, promo codes, landing domains, and ad timestamps.",
+    "repository": "https://github.com/mellow-data/b2b-podcast-sponsors-dataset-sample",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "baa78tzeq00qbqztu.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T23:07:48.538292Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/b2b-podcast-sponsors-dataset-sample",
+    "https://BAa78tZeq00qbqztu.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-leadsmetro-bot-free-web-mc-ba34ae8051",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.leadsmetro-bot/free-web-mcp",
+  "title": "MCP server io.github.leadsmetro-bot/free-web-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.leadsmetro-bot/free-web-mcp",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Local MCP server for keyless web search and bounded webpage-to-Markdown extraction.",
+    "repository": "https://github.com/leadsmetro-bot/free-web-mcp",
+    "website": "",
+    "packages": [
+      "pypi:free-web-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-11T10:15:18.193644Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/leadsmetro-bot/free-web-mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:10Z"
+}

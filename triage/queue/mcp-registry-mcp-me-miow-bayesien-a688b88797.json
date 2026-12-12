@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-me-miow-bayesien-a688b88797",
+  "source": "mcp-registry",
+  "key": "mcp:me.miow/bayesien",
+  "title": "MCP server me.miow/bayesien: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "me.miow/bayesien",
+    "rule": "status-change",
+    "version": "4.0.0-20261212121922",
+    "status": "deleted",
+    "description": "Bayesien.",
+    "repository": "",
+    "website": "https://bayesien.miow.me",
+    "packages": [],
+    "remote_hosts": [
+      "bayesien.miow.me"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T12:19:23.058097Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://bayesien.miow.me",
+    "https://bayesien.miow.me/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}

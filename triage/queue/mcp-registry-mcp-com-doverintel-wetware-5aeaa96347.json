@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-doverintel-wetware-5aeaa96347",
+  "source": "mcp-registry",
+  "key": "mcp:com.doverintel/wetware",
+  "title": "MCP server com.doverintel/wetware: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.doverintel/wetware",
+    "rule": "status-change",
+    "version": "0.4.4",
+    "status": "deleted",
+    "description": "Sub-ms multi-agent contagion guard, creative fatigue CSV calibrator, and character voice rails.",
+    "repository": "https://github.com/dover-intel/wetware-skill",
+    "website": "https://wetware.doverintel.com",
+    "packages": [],
+    "remote_hosts": [
+      "api.doverintel.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T19:17:34.747083Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/dover-intel/wetware-skill",
+    "https://wetware.doverintel.com",
+    "https://api.doverintel.com/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:08Z"
+}

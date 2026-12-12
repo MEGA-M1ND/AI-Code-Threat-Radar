@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mellow-data-uk-companies-h-080091586e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mellow-data/uk-companies-house-pdf-financials",
+  "title": "MCP server io.github.mellow-data/uk-companies-house-pdf-financials: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mellow-data/uk-companies-house-pdf-financials",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Query private UK Companies House PDF balance sheets parsed into GBP financial columns.",
+    "repository": "https://github.com/mellow-data/uk-companies-house-pdf-financials-sample",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "ut0ir2e2nfsx5k8z2.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T23:07:51.347363Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mellow-data/uk-companies-house-pdf-financials-sample",
+    "https://ut0IR2E2Nfsx5k8Z2.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}

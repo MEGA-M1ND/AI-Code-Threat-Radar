@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-jp-yomitasu-datasetsearch-jp-a550e7506f",
+  "source": "mcp-registry",
+  "key": "mcp:jp.yomitasu/datasetsearch-jp",
+  "title": "MCP server jp.yomitasu/datasetsearch-jp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "jp.yomitasu/datasetsearch-jp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "誰でも無料でアンケートの作成・投票ができるアンケートサイトです。（datasetsearch.jp の内容を検索して答える。ヨミタス経由）",
+    "repository": "",
+    "website": "https://www.yomitasu.jp/sites/datasetsearch-jp/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.yomitasu.jp"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-29T04:30:56.671831Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.yomitasu.jp/sites/datasetsearch-jp/",
+    "https://mcp.yomitasu.jp/s/datasetsearch-jp/mcp"
+  ],
+  "discovered_at": "2026-12-12T22:26:11Z"
+}
