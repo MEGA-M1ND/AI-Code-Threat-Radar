@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-fortifielabs-fortifie-4d8faeca04",
+  "source": "mcp-registry",
+  "key": "mcp:com.fortifielabs/fortifie",
+  "title": "MCP server com.fortifielabs/fortifie: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.fortifielabs/fortifie",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Assess and harden JS or Mac app builds you own, and find copies of your app online.",
+    "repository": "",
+    "website": "https://fortifielabs.com/cli/",
+    "packages": [],
+    "remote_hosts": [
+      "fortifie-mcp.fly.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T14:19:02.993384Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fortifielabs.com/cli/",
+    "https://fortifie-mcp.fly.dev/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

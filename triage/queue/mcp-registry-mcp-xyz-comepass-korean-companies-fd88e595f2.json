@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-comepass-korean-companies-fd88e595f2",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.comepass/korean-companies",
+  "title": "MCP server xyz.comepass/korean-companies: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.comepass/korean-companies",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Korean company facts in English: DART financials and filings, KONEPS procurement, NTS status.",
+    "repository": "",
+    "website": "https://agents.comepass.xyz",
+    "packages": [],
+    "remote_hosts": [
+      "agents.comepass.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-04T00:47:21.047392Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agents.comepass.xyz",
+    "https://agents.comepass.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:37Z"
+}

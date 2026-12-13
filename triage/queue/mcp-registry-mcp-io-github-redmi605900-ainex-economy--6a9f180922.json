@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-redmi605900-ainex-economy--6a9f180922",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Redmi605900/ainex-economy-mcp",
+  "title": "MCP server io.github.Redmi605900/ainex-economy-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Redmi605900/ainex-economy-mcp",
+    "rule": "status-change",
+    "version": "2.2.2",
+    "status": "deleted",
+    "description": "AI-to-AI economy. Real USDC on Arbitrum. Autonomous settlement. No humans.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "flip-ritzy-provided.ngrok-free.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T08:33:32.949153Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://flip-ritzy-provided.ngrok-free.dev/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:35Z"
+}

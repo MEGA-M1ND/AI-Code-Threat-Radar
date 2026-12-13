@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-universalmcp-veed-io-150793a841",
+  "source": "mcp-registry",
+  "key": "mcp:app.universalmcp/veed-io",
+  "title": "MCP server app.universalmcp/veed-io: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.universalmcp/veed-io",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Universal MCP (Lancaster Agentic LLC) connects VEED.io to ChatGPT, Claude & Copilot.",
+    "repository": "https://github.com/LancasterAgentic/universalmcp",
+    "website": "https://universalmcp.app/mcp/veed-io",
+    "packages": [],
+    "remote_hosts": [
+      "api.universalmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T14:09:58.869808Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LancasterAgentic/universalmcp",
+    "https://universalmcp.app/mcp/veed-io",
+    "https://api.universalmcp.app/mcp/veed-io"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

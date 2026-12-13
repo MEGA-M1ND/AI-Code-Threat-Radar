@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-online-meal-planner-public-recipes-6f656ca201",
+  "source": "mcp-registry",
+  "key": "mcp:online.meal-planner/public-recipes",
+  "title": "MCP server online.meal-planner/public-recipes: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "online.meal-planner/public-recipes",
+    "rule": "status-change",
+    "version": "1.0.0-beta",
+    "status": "deleted",
+    "description": "Free dinner samples: search ingredients, read recipes, and learn about Plus weekly planning.",
+    "repository": "",
+    "website": "https://www.meal-planner.online/meal-planner-api/",
+    "packages": [],
+    "remote_hosts": [
+      "www.meal-planner.online"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-09T20:27:01.171344Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.meal-planner.online/meal-planner-api/",
+    "https://www.meal-planner.online/wp-json/ksl-mp/v1/mcp-public"
+  ],
+  "discovered_at": "2026-12-13T21:54:37Z"
+}

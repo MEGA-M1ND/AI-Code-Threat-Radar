@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-universalmcp-eightfold-ai-ca332a83ad",
+  "source": "mcp-registry",
+  "key": "mcp:app.universalmcp/eightfold-ai",
+  "title": "MCP server app.universalmcp/eightfold-ai: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.universalmcp/eightfold-ai",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Universal MCP (Lancaster Agentic LLC) connects Eightfold AI to ChatGPT, Claude & Copilot.",
+    "repository": "https://github.com/LancasterAgentic/universalmcp",
+    "website": "https://universalmcp.app/mcp/eightfold-ai",
+    "packages": [],
+    "remote_hosts": [
+      "api.universalmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T14:09:43.64765Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LancasterAgentic/universalmcp",
+    "https://universalmcp.app/mcp/eightfold-ai",
+    "https://api.universalmcp.app/mcp/eightfold-ai"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

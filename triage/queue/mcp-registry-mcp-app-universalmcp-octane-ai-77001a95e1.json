@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-universalmcp-octane-ai-77001a95e1",
+  "source": "mcp-registry",
+  "key": "mcp:app.universalmcp/octane-ai",
+  "title": "MCP server app.universalmcp/octane-ai: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.universalmcp/octane-ai",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Universal MCP (Lancaster Agentic LLC) connects Octane AI to ChatGPT, Claude & Copilot.",
+    "repository": "https://github.com/LancasterAgentic/universalmcp",
+    "website": "https://universalmcp.app/mcp/octane-ai",
+    "packages": [],
+    "remote_hosts": [
+      "api.universalmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T14:09:51.20006Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LancasterAgentic/universalmcp",
+    "https://universalmcp.app/mcp/octane-ai",
+    "https://api.universalmcp.app/mcp/octane-ai"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

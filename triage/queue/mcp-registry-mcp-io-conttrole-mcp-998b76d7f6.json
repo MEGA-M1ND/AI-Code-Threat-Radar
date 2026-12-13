@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-io-conttrole-mcp-998b76d7f6",
+  "source": "mcp-registry",
+  "key": "mcp:io.conttrole/mcp",
+  "title": "MCP server io.conttrole/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.conttrole/mcp",
+    "rule": "status-change",
+    "version": "1.17.0",
+    "status": "deprecated",
+    "description": "Brazilian e-invoicing (NF-e, NFC-e, NFS-e): issue, cancel and query fiscal documents, plus AP/AR.",
+    "repository": "",
+    "website": "https://docs.conflaro.com",
+    "packages": [
+      "npm:@conflaro/mcp"
+    ],
+    "remote_hosts": [
+      "mcp.conflaro.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T19:51:14.903923Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://docs.conflaro.com",
+    "https://mcp.conflaro.com/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:35Z"
+}

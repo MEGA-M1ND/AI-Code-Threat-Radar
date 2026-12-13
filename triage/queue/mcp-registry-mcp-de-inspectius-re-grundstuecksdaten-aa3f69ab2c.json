@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-de-inspectius-re-grundstuecksdaten-aa3f69ab2c",
+  "source": "mcp-registry",
+  "key": "mcp:de.inspectius-re/grundstuecksdaten",
+  "title": "MCP server de.inspectius-re/grundstuecksdaten: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "de.inspectius-re/grundstuecksdaten",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "German property data per address, mostly from public authorities: parcel, land value, zoning, risks",
+    "repository": "",
+    "website": "https://inspectius-re.de/konnektor",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.inspectius.de"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-20T12:22:40.227395Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://inspectius-re.de/konnektor",
+    "https://mcp.inspectius.de/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:34Z"
+}

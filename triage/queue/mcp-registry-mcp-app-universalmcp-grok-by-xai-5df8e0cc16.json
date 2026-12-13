@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-universalmcp-grok-by-xai-5df8e0cc16",
+  "source": "mcp-registry",
+  "key": "mcp:app.universalmcp/grok-by-xai",
+  "title": "MCP server app.universalmcp/grok-by-xai: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.universalmcp/grok-by-xai",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Universal MCP (Lancaster Agentic LLC) connects Grok by xAI to ChatGPT, Claude & Copilot.",
+    "repository": "https://github.com/LancasterAgentic/universalmcp",
+    "website": "https://universalmcp.app/mcp/grok-by-xai",
+    "packages": [],
+    "remote_hosts": [
+      "api.universalmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T14:09:46.637635Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LancasterAgentic/universalmcp",
+    "https://universalmcp.app/mcp/grok-by-xai",
+    "https://api.universalmcp.app/mcp/grok-by-xai"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

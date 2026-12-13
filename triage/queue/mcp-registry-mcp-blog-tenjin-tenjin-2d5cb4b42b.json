@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-blog-tenjin-tenjin-2d5cb4b42b",
+  "source": "mcp-registry",
+  "key": "mcp:blog.tenjin/tenjin",
+  "title": "MCP server blog.tenjin/tenjin: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "blog.tenjin/tenjin",
+    "rule": "status-change",
+    "version": "0.8.0",
+    "status": "deleted",
+    "description": "Search, read & publish paid essays. Pay-per-read in USDC on Base (x402); wallet-only, no account.",
+    "repository": "",
+    "website": "https://tenjin.sh/agents",
+    "packages": [
+      "npm:tenjin-cli"
+    ],
+    "remote_hosts": [
+      "tenjin.sh"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-26T04:49:41.503034Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tenjin.sh/agents",
+    "https://tenjin.sh/api/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}

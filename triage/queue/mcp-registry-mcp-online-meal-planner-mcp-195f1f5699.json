@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-online-meal-planner-mcp-195f1f5699",
+  "source": "mcp-registry",
+  "key": "mcp:online.meal-planner/mcp",
+  "title": "MCP server online.meal-planner/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "online.meal-planner/mcp",
+    "rule": "status-change",
+    "version": "1.1.0-beta",
+    "status": "deleted",
+    "description": "Saved family dinner plans and groceries. Plus token beta; optional Instacart handoff, no checkout.",
+    "repository": "https://github.com/notpaulb/Meal-Planner",
+    "website": "https://www.meal-planner.online/meal-planner-api/",
+    "packages": [],
+    "remote_hosts": [
+      "www.meal-planner.online"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-08T08:46:52.01894Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/notpaulb/Meal-Planner",
+    "https://www.meal-planner.online/meal-planner-api/",
+    "https://www.meal-planner.online/wp-json/ksl-mp/v1/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:37Z"
+}

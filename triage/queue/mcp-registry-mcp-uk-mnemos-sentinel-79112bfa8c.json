@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-uk-mnemos-sentinel-79112bfa8c",
+  "source": "mcp-registry",
+  "key": "mcp:uk.mnemos/sentinel",
+  "title": "MCP server uk.mnemos/sentinel: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "uk.mnemos/sentinel",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Which dependencies to upgrade first: known-exploited, then EPSS, then severity. 100 free credits.",
+    "repository": "",
+    "website": "https://mnemos.uk/sentinel/deps",
+    "packages": [],
+    "remote_hosts": [
+      "mnemos.uk"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T16:17:46.199646Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mnemos.uk/sentinel/deps",
+    "https://mnemos.uk/sentinel/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:37Z"
+}

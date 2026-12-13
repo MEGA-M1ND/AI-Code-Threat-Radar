@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-focusbff-focusbff-29cf20140b",
+  "source": "mcp-registry",
+  "key": "mcp:com.focusbff/focusbff",
+  "title": "MCP server com.focusbff/focusbff: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.focusbff/focusbff",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Day planner: plan your day, review your week, and manage tasks, habits and projects.",
+    "repository": "",
+    "website": "https://www.focusbff.com/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.focusbff.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T09:58:50.096529Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.focusbff.com/docs/mcp",
+    "https://mcp.focusbff.com/mcp"
+  ],
+  "discovered_at": "2026-12-13T21:54:33Z"
+}
