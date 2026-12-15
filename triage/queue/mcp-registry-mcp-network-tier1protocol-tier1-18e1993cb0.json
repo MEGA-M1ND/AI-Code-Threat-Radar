@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-network-tier1protocol-tier1-18e1993cb0",
+  "source": "mcp-registry",
+  "key": "mcp:network.tier1protocol/tier1",
+  "title": "MCP server network.tier1protocol/tier1: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "network.tier1protocol/tier1",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Search files while they stay encrypted: the problem DARPA chased for a decade. Exact quotes back.",
+    "repository": "https://github.com/Tier-1-Protocol/tier1-protocol-connector",
+    "website": "https://www.tier1protocol.network",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.tier1protocol.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T02:42:45.399667Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Tier-1-Protocol/tier1-protocol-connector",
+    "https://www.tier1protocol.network",
+    "https://mcp.tier1protocol.app/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

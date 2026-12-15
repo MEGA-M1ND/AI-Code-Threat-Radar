@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pl-testypolskiego-testy-b257c410f6",
+  "source": "mcp-registry",
+  "key": "mcp:pl.testypolskiego/testy",
+  "title": "MCP server pl.testypolskiego/testy: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pl.testypolskiego/testy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Free Polish tests A1-C1 for foreigners, B1 state exam: levels, topics, sample questions. Read-only.",
+    "repository": "",
+    "website": "https://testypolskiego.pl/asystenci-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "testypolskiego.pl"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T20:57:35.13865Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://testypolskiego.pl/asystenci-ai/",
+    "https://testypolskiego.pl/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

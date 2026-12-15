@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-tensorust-ontology-f5e739ad33",
+  "source": "mcp-registry",
+  "key": "mcp:com.tensorust/ontology",
+  "title": "MCP server com.tensorust/ontology: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.tensorust/ontology",
+    "rule": "status-change",
+    "version": "0.6.0",
+    "status": "deprecated",
+    "description": "US ownership graph, BDC loan marks, banned-vendor exposure, ROAD Act checks, 145-dataset catalog",
+    "repository": "",
+    "website": "https://shop.tensorust.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "shop.tensorust.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-07T04:32:40.765338Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://shop.tensorust.com/mcp",
+    "https://shop.tensorust.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:24Z"
+}

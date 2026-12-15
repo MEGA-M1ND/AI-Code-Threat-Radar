@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gatherhq-synthetic-research-repo-1769dd1d37",
+  "source": "mcp-registry",
+  "key": "mcp:com.gatherhq.synthetic/research-reports",
+  "title": "MCP server com.gatherhq.synthetic/research-reports: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gatherhq.synthetic/research-reports",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Turn a business question into a customer research report from simulated interviews.",
+    "repository": "",
+    "website": "https://synthetic.gatherhq.com/docs/reports-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "synthetic.gatherhq.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-27T05:02:05.09139Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://synthetic.gatherhq.com/docs/reports-mcp",
+    "https://synthetic.gatherhq.com/api/v1/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:23Z"
+}

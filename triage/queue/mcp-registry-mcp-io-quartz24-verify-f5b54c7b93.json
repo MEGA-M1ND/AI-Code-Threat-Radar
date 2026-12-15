@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-quartz24-verify-f5b54c7b93",
+  "source": "mcp-registry",
+  "key": "mcp:io.quartz24/verify",
+  "title": "MCP server io.quartz24/verify: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.quartz24/verify",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "Verify what your agents were authorized to do, what they did, and whether anything changed.",
+    "repository": "",
+    "website": "https://quartz24.io/for-agents/connect",
+    "packages": [],
+    "remote_hosts": [
+      "quartz24.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-13T21:27:41.012943Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://quartz24.io/for-agents/connect",
+    "https://quartz24.io/api/public/mcp-verify"
+  ],
+  "discovered_at": "2026-12-15T02:06:26Z"
+}

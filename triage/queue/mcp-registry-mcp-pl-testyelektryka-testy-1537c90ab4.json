@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pl-testyelektryka-testy-1537c90ab4",
+  "source": "mcp-registry",
+  "key": "mcp:pl.testyelektryka/testy",
+  "title": "MCP server pl.testyelektryka/testy: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pl.testyelektryka/testy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Polish electrician exam ELE.02 and SEP G1: sections, lessons, guides, sample questions. Read-only.",
+    "repository": "",
+    "website": "https://testyelektryka.pl/asystenci-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "testyelektryka.pl"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T20:56:47.437262Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://testyelektryka.pl/asystenci-ai/",
+    "https://testyelektryka.pl/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

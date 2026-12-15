@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-midplane-midplane-9dcd872c68",
+  "source": "mcp-registry",
+  "key": "mcp:ai.midplane/midplane",
+  "title": "MCP server ai.midplane/midplane: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.midplane/midplane",
+    "rule": "status-change",
+    "version": "0.26.3",
+    "status": "deprecated",
+    "description": "A gateway between AI agents and Postgres: table access, masking at the source, approvals and audit.",
+    "repository": "https://github.com/midplaneai/midplane",
+    "website": "https://midplane.ai/docs",
+    "packages": [
+      "npm:midplane"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-18T07:48:55.028742Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/midplaneai/midplane",
+    "https://midplane.ai/docs"
+  ],
+  "discovered_at": "2026-12-15T02:06:22Z"
+}

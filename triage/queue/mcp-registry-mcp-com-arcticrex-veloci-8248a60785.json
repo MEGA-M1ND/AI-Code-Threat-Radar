@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-arcticrex-veloci-8248a60785",
+  "source": "mcp-registry",
+  "key": "mcp:com.arcticrex/veloci",
+  "title": "MCP server com.arcticrex/veloci: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.arcticrex/veloci",
+    "rule": "status-change",
+    "version": "0.3.2",
+    "status": "deprecated",
+    "description": "Connect goals, reconcile commitments, and keep work moving with Veloci.",
+    "repository": "https://github.com/ArcticRexOrg/veloci-plugins",
+    "website": "https://www.useveloci.com/",
+    "packages": [],
+    "remote_hosts": [
+      "veloci.arcticrex.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-09T10:46:17.148226Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ArcticRexOrg/veloci-plugins",
+    "https://www.useveloci.com/",
+    "https://veloci.arcticrex.com/mcp/veloci"
+  ],
+  "discovered_at": "2026-12-15T02:06:22Z"
+}

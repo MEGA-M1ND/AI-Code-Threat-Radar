@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-bilbop1-prestige-voices-a75a604965",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.bilbop1/prestige-voices",
+  "title": "MCP server io.github.bilbop1/prestige-voices: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.bilbop1/prestige-voices",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Archived and retired entry.",
+    "repository": "",
+    "website": "https://github.com/bilbop1",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T00:18:33.57266Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/bilbop1"
+  ],
+  "discovered_at": "2026-12-15T02:06:25Z"
+}

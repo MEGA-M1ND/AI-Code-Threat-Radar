@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-tarsanbeats-audiowrench--ceac00d7c1",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.tarsanbeats.audiowrench-mcp/audio-tools",
+  "title": "MCP server dev.workers.tarsanbeats.audiowrench-mcp/audio-tools: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.tarsanbeats.audiowrench-mcp/audio-tools",
+    "rule": "status-change",
+    "version": "0.1.0-beta.1",
+    "status": "deprecated",
+    "description": "Reverse or trim selected WAV files, or transcribe WAV to TXT/SRT with Whisper Tiny and Base.",
+    "repository": "",
+    "website": "https://audiowrench.com/",
+    "packages": [],
+    "remote_hosts": [
+      "audiowrench-mcp.tarsanbeats.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T23:38:36.772776Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://audiowrench.com/",
+    "https://audiowrench-mcp.tarsanbeats.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:24Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pl-topaimuza-ranking-907b50686f",
+  "source": "mcp-registry",
+  "key": "mcp:pl.topaimuza/ranking",
+  "title": "MCP server pl.topaimuza/ranking: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pl.topaimuza/ranking",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Chart and catalogue of Polish AI-generated music: artists, tracks, genres, new releases.",
+    "repository": "",
+    "website": "https://topaimuza.pl/asystenci-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "topaimuza.pl"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-25T17:20:01.62542Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://topaimuza.pl/asystenci-ai/",
+    "https://topaimuza.pl/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

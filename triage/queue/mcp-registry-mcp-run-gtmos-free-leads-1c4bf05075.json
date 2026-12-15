@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-run-gtmos-free-leads-1c4bf05075",
+  "source": "mcp-registry",
+  "key": "mcp:run.gtmos/free-leads",
+  "title": "MCP server run.gtmos/free-leads: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "run.gtmos/free-leads",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Five free B2B leads with a dated buying signal, built from your website.",
+    "repository": "",
+    "website": "https://gtmos.run/free-b2b-leads",
+    "packages": [],
+    "remote_hosts": [
+      "gtmosr-self-serve-api.onrender.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T17:42:42.361022Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gtmos.run/free-b2b-leads",
+    "https://gtmosr-self-serve-api.onrender.com/free/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

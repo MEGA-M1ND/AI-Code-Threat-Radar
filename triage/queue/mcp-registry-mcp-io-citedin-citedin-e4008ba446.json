@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-citedin-citedin-e4008ba446",
+  "source": "mcp-registry",
+  "key": "mcp:io.citedin/citedin",
+  "title": "MCP server io.citedin/citedin: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.citedin/citedin",
+    "rule": "status-change",
+    "version": "2.0.0",
+    "status": "deleted",
+    "description": "Free AI-crawler and schema checks; with a token, weekly AI-visibility tasks and measured results.",
+    "repository": "",
+    "website": "https://citedin.io",
+    "packages": [],
+    "remote_hosts": [
+      "citedin.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-03T08:06:06.452072Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://citedin.io",
+    "https://citedin.io/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:24Z"
+}

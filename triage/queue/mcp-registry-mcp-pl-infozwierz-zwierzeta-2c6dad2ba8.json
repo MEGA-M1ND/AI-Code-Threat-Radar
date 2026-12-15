@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pl-infozwierz-zwierzeta-2c6dad2ba8",
+  "source": "mcp-registry",
+  "key": "mcp:pl.infozwierz/zwierzeta",
+  "title": "MCP server pl.infozwierz/zwierzeta: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pl.infozwierz/zwierzeta",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "How much does a pet cost in Poland: purchase, startup, monthly and vet costs per breed. Read-only.",
+    "repository": "",
+    "website": "https://infozwierz.pl/asystenci-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "infozwierz.pl"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T20:57:08.361577Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://infozwierz.pl/asystenci-ai/",
+    "https://infozwierz.pl/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-structime-calculateurs-a64761352f",
+  "source": "mcp-registry",
+  "key": "mcp:com.structime/calculateurs",
+  "title": "MCP server com.structime/calculateurs: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.structime/calculateurs",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Calculs de gestion du bâtiment (TVA, marge, retenue de garantie) et modèles Word et Excel.",
+    "repository": "",
+    "website": "https://structime.com/blog/intelligence-artificielle/connecteur-structime-claude-chatgpt/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.structime.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T19:41:02.384325Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://structime.com/blog/intelligence-artificielle/connecteur-structime-claude-chatgpt/",
+    "https://mcp.structime.com/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:23Z"
+}

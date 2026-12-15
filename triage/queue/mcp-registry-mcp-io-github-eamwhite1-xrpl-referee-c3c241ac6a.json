@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-eamwhite1-xrpl-referee-c3c241ac6a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.eamwhite1/xrpl-referee",
+  "title": "MCP server io.github.eamwhite1/xrpl-referee: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.eamwhite1/xrpl-referee",
+    "rule": "status-change",
+    "version": "7.0.45",
+    "status": "deprecated",
+    "description": "Escrow for AI agents on the XRP Ledger. 52 tools. Free testnet sandbox (no real XRP).",
+    "repository": "https://github.com/eamwhite1/xrpl-referee",
+    "website": "https://agenttrustxrpl.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.cryptovault.co.uk"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T17:35:52.881012Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/eamwhite1/xrpl-referee",
+    "https://agenttrustxrpl.com",
+    "https://mcp.cryptovault.co.uk/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:25Z"
+}

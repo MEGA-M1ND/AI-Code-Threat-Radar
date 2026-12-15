@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pl-testyangielskiego-testy-47fe262198",
+  "source": "mcp-registry",
+  "key": "mcp:pl.testyangielskiego/testy",
+  "title": "MCP server pl.testyangielskiego/testy: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pl.testyangielskiego/testy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Free English tests A1-C2 for Polish learners: levels, topics, exams, sample questions. Read-only.",
+    "repository": "",
+    "website": "https://testyangielskiego.pl/asystenci-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "testyangielskiego.pl"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T20:05:50.944122Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://testyangielskiego.pl/asystenci-ai/",
+    "https://testyangielskiego.pl/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

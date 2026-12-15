@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-worked-fine-in-dev-weirkey-54abab6d83",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Worked-Fine-In-Dev/weirkey",
+  "title": "MCP server io.github.Worked-Fine-In-Dev/weirkey: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Worked-Fine-In-Dev/weirkey",
+    "rule": "status-change",
+    "version": "0.2.2",
+    "status": "deleted",
+    "description": "Ask for infrastructure access in plain language: policy-checked, human-approved, short-lived.",
+    "repository": "https://github.com/Worked-Fine-In-Dev/weirkey",
+    "website": "https://github.com/Worked-Fine-In-Dev/weirkey",
+    "packages": [
+      "pypi:weirkey"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-13T17:44:18.873421Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Worked-Fine-In-Dev/weirkey",
+    "https://github.com/Worked-Fine-In-Dev/weirkey"
+  ],
+  "discovered_at": "2026-12-15T02:06:25Z"
+}

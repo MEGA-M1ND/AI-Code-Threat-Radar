@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-peerlytics-peerlytics-data-194ac66333",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.peerlytics/peerlytics-data",
+  "title": "MCP server xyz.peerlytics/peerlytics-data: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.peerlytics/peerlytics-data",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Peer protocol seller-rate and liquidity history on Base. Paid aggregate reads via x402 USDC.",
+    "repository": "",
+    "website": "https://peerlytics.xyz/explorer/data",
+    "packages": [],
+    "remote_hosts": [
+      "peerlytics.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-14T11:11:46.243483Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://peerlytics.xyz/explorer/data",
+    "https://peerlytics.xyz/api/mcp/data"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

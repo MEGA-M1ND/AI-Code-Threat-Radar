@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-ranjian-mcp-mysql-dbf540840c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ranjian/mcp-mysql",
+  "title": "MCP server io.github.ranjian/mcp-mysql: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ranjian/mcp-mysql",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Read-only MySQL MCP server with multi-connection profiles and safe SELECT queries.",
+    "repository": "https://github.com/ranjian/mcp-mysql",
+    "website": "",
+    "packages": [
+      "pypi:jj-mcp-mysql"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-30T03:49:25.233143Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ranjian/mcp-mysql"
+  ],
+  "discovered_at": "2026-12-15T02:06:26Z"
+}

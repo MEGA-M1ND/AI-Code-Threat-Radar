@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-comparinger-app-jobs-e527b1daa5",
+  "source": "mcp-registry",
+  "key": "mcp:com.comparinger.app/jobs",
+  "title": "MCP server com.comparinger.app/jobs: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.comparinger.app/jobs",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "Cyprus jobs and internships, employers, advertised salaries and job-market statistics.",
+    "repository": "",
+    "website": "https://app.comparinger.com/ai",
+    "packages": [],
+    "remote_hosts": [
+      "app.comparinger.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-11T07:29:45.417338Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://app.comparinger.com/ai",
+    "https://app.comparinger.com/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:23Z"
+}

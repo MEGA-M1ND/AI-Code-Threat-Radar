@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-usdctofiat-cash-out-48590f8235",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.usdctofiat/cash-out",
+  "title": "MCP server xyz.usdctofiat/cash-out: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.usdctofiat/cash-out",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Compare ways to cash out USDC, open a prefilled sell form, and check on a cash-out. Read-only.",
+    "repository": "",
+    "website": "https://usdctofiat.xyz",
+    "packages": [],
+    "remote_hosts": [
+      "usdctofiat.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T21:56:06.647547Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://usdctofiat.xyz",
+    "https://usdctofiat.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

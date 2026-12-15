@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-inkujapanese-inku-cf287172b0",
+  "source": "mcp-registry",
+  "key": "mcp:com.inkujapanese/inku",
+  "title": "MCP server com.inkujapanese/inku: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.inkujapanese/inku",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Inku: Learn Japanese with Flashcards. Search words, build decks, and review with Inku Pro.",
+    "repository": "",
+    "website": "https://inkujapanese.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "inkujapanese.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-19T12:03:21.154454Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://inkujapanese.com/mcp",
+    "https://inkujapanese.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:23Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-peerlytics-peerlytics-bc7c683661",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.peerlytics/peerlytics",
+  "title": "MCP server xyz.peerlytics/peerlytics: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.peerlytics/peerlytics",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Public Peer activity, receipts, seller rates and liquidity on Base. Read-only; no key or wallet.",
+    "repository": "",
+    "website": "https://peerlytics.xyz/connect",
+    "packages": [],
+    "remote_hosts": [
+      "peerlytics.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-03T15:13:40.209637Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://peerlytics.xyz/connect",
+    "https://peerlytics.xyz/api/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:27Z"
+}

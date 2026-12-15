@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-samiswoi-firmy-76c19effe3",
+  "source": "mcp-registry",
+  "key": "mcp:app.samiswoi/firmy",
+  "title": "MCP server app.samiswoi/firmy: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.samiswoi/firmy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Directory of Polish-run businesses outside Poland: shops, tradespeople, doctors, services.",
+    "repository": "",
+    "website": "https://samiswoi.app/asystenci-ai",
+    "packages": [],
+    "remote_hosts": [
+      "samiswoi.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T19:18:16.653373Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://samiswoi.app/asystenci-ai",
+    "https://samiswoi.app/mcp"
+  ],
+  "discovered_at": "2026-12-15T02:06:22Z"
+}
