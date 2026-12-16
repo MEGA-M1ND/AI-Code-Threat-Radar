@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-alordincans-rankdelta-70311c8545",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.alordincans/rankdelta",
+  "title": "MCP server io.github.alordincans/rankdelta: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.alordincans/rankdelta",
+    "rule": "status-change",
+    "version": "0.3.1",
+    "status": "deleted",
+    "description": "Open-source AI SEO over MCP: audits, ranks, keywords, backlinks + AI visibility (GEO).",
+    "repository": "https://github.com/rankdelta/rankdelta",
+    "website": "https://rankdelta.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.rankdelta.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-09-28T12:32:36.528045Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/rankdelta/rankdelta",
+    "https://rankdelta.ai",
+    "https://mcp.rankdelta.ai/mcp"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}

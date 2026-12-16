@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-kymoscope-kymoscope-7afbc46261",
+  "source": "mcp-registry",
+  "key": "mcp:com.kymoscope/kymoscope",
+  "title": "MCP server com.kymoscope/kymoscope: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.kymoscope/kymoscope",
+    "rule": "status-change",
+    "version": "0.3.19",
+    "status": "deleted",
+    "description": "Your AI assistant connects your data to Kymoscope, tests it and keeps the collector running.",
+    "repository": "",
+    "website": "https://kymoscope.com/mcp",
+    "packages": [
+      "pypi:kymoscope-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T20:12:14.247361Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://kymoscope.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}

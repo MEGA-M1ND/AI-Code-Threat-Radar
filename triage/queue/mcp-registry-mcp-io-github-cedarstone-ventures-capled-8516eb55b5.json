@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-cedarstone-ventures-capled-8516eb55b5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.cedarstone-ventures/capledger",
+  "title": "MCP server io.github.cedarstone-ventures/capledger: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.cedarstone-ventures/capledger",
+    "rule": "status-change",
+    "version": "2.35.0",
+    "status": "deleted",
+    "description": "Zero-PII Form 6765 Section G, IRC 174A vs Foreign 174, and R&D tax credit calculator tools.",
+    "repository": "https://github.com/cedarstone-ventures/form-6765-section-g-reference",
+    "website": "https://capledger.cedarstonellc.com",
+    "packages": [],
+    "remote_hosts": [
+      "capledger.cedarstonellc.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T02:41:45.652411Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/cedarstone-ventures/form-6765-section-g-reference",
+    "https://capledger.cedarstonellc.com",
+    "https://capledger.cedarstonellc.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}

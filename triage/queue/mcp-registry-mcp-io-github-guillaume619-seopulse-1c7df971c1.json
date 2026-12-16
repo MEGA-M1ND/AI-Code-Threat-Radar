@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-guillaume619-seopulse-1c7df971c1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.guillaume619/seopulse",
+  "title": "MCP server io.github.guillaume619/seopulse: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.guillaume619/seopulse",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Free SEOPulse tools for AI search: bot, brand, gap, and content audits.",
+    "repository": "",
+    "website": "https://seopulse.io",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.seopulse.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T01:23:55.696711Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://seopulse.io",
+    "https://mcp.seopulse.io/directory"
+  ],
+  "discovered_at": "2026-12-16T17:23:14Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-agent402-dev-a402-check-mc-5b902d7ae3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.agent402-dev/a402-check-mcp",
+  "title": "MCP server io.github.agent402-dev/a402-check-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.agent402-dev/a402-check-mcp",
+    "rule": "status-change",
+    "version": "0.3.3",
+    "status": "deprecated",
+    "description": "Solana token mint facts from public on-chain data, with evidence addresses. Not investment advice.",
+    "repository": "https://github.com/agent402-dev/agent402-toolkit",
+    "website": "",
+    "packages": [
+      "npm:@agent402-dev/check-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T04:42:21.485478Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/agent402-dev/agent402-toolkit"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}

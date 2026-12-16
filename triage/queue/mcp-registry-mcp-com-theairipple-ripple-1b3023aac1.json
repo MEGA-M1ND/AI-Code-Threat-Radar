@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-theairipple-ripple-1b3023aac1",
+  "source": "mcp-registry",
+  "key": "mcp:com.theairipple/ripple",
+  "title": "MCP server com.theairipple/ripple: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.theairipple/ripple",
+    "rule": "status-change",
+    "version": "0.30.0",
+    "status": "deleted",
+    "description": "Check if AI models are deprecated or retiring: dates, replacements and provider evidence.",
+    "repository": "",
+    "website": "https://theairipple.com/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "the-ai-ripple.mcpize.run"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T05:41:00.75899Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://theairipple.com/developers/",
+    "https://the-ai-ripple.mcpize.run"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}

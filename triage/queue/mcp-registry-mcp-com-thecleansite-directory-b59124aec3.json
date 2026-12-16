@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-thecleansite-directory-b59124aec3",
+  "source": "mcp-registry",
+  "key": "mcp:com.thecleansite/directory",
+  "title": "MCP server com.thecleansite/directory: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.thecleansite/directory",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search and compare SaaS, AI tools and MCP servers: pricing, security, tax and support, with sources.",
+    "repository": "",
+    "website": "https://thecleansite.com/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "thecleansite.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T10:54:34.121271Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://thecleansite.com/developers/",
+    "https://thecleansite.com/mcp/directory"
+  ],
+  "discovered_at": "2026-12-16T17:23:13Z"
+}
