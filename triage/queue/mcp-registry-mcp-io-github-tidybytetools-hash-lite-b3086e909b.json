@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-hash-lite-b3086e909b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/hash-lite",
+  "title": "MCP server io.github.tidybytetools/hash-lite: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/hash-lite",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Free file and text hashes, local. Use it when you ask: What is the SHA-256 of this file?",
+    "repository": "https://github.com/tidybytetools/hash-lite",
+    "website": "https://tidybytetools.com/tools/hash-lite/",
+    "packages": [
+      "pypi:tidy-hash-lite"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T23:49:52.653505Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tidybytetools/hash-lite",
+    "https://tidybytetools.com/tools/hash-lite/"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

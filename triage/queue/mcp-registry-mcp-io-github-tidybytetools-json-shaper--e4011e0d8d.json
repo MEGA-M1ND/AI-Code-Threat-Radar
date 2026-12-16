@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-json-shaper--e4011e0d8d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/json-shaper-lite",
+  "title": "MCP server io.github.tidybytetools/json-shaper-lite: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/json-shaper-lite",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Free notes and tables to typed JSON. Use it when you ask: Turn these key: value notes into JSON.",
+    "repository": "https://github.com/tidybytetools/json-shaper-lite",
+    "website": "https://tidybytetools.com/tools/json-shaper/",
+    "packages": [
+      "pypi:json-shaper-lite"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T23:49:55.291795Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tidybytetools/json-shaper-lite",
+    "https://tidybytetools.com/tools/json-shaper/"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

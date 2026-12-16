@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-pdf-table-pu-a427d69486",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/pdf-table-pull-lite",
+  "title": "MCP server io.github.tidybytetools/pdf-table-pull-lite: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/pdf-table-pull-lite",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deprecated",
+    "description": "Free PDF tables to CSV, local. Use it when you ask: Pull the tables out of this PDF as CSV.",
+    "repository": "https://github.com/tidybytetools/pdf-table-pull-lite",
+    "website": "https://tidybytetools.com/tools/pdf-table-pull/",
+    "packages": [
+      "pypi:pdf-table-pull-lite"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T00:04:12.992037Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tidybytetools/pdf-table-pull-lite",
+    "https://tidybytetools.com/tools/pdf-table-pull/"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

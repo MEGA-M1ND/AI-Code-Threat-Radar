@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-wygogogo19-robotbase-conte-d82de3e5c5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.wygogogo19/robotbase-content",
+  "title": "MCP server io.github.wygogogo19/robotbase-content: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.wygogogo19/robotbase-content",
+    "rule": "status-change",
+    "version": "0.40.1",
+    "status": "deleted",
+    "description": "Agent MCP: 18 tools — social hot lists, attention trends and 80k+ books.",
+    "repository": "https://github.com/wygogogo19/robotbase-mcp",
+    "website": "https://content.robotbase.cc/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "content.robotbase.cc"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T10:36:03.42078Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/wygogogo19/robotbase-mcp",
+    "https://content.robotbase.cc/mcp",
+    "https://content.robotbase.cc/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-chrischinchilla-vale-mcp-eb034f53f4",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ChrisChinchilla/vale-mcp",
+  "title": "MCP server io.github.ChrisChinchilla/vale-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ChrisChinchilla/vale-mcp",
+    "rule": "status-change",
+    "version": "0.4.1",
+    "status": "deprecated",
+    "description": "Deprecated: use the built-in `vale mcp` server in Vale 3.31 or later instead.",
+    "repository": "https://github.com/ChrisChinchilla/Vale-MCP",
+    "website": "",
+    "packages": [
+      "npm:vale-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T20:26:46.83427Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ChrisChinchilla/Vale-MCP"
+  ],
+  "discovered_at": "2026-12-16T02:27:44Z"
+}

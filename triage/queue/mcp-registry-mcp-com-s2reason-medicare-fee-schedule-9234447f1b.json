@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-s2reason-medicare-fee-schedule-9234447f1b",
+  "source": "mcp-registry",
+  "key": "mcp:com.s2reason/medicare-fee-schedule",
+  "title": "MCP server com.s2reason/medicare-fee-schedule: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.s2reason/medicare-fee-schedule",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Medicare Physician Fee Schedule amounts by code, date and locality, traced to archived CMS files.",
+    "repository": "",
+    "website": "https://s2reason.com/medicare-rate-connector",
+    "packages": [],
+    "remote_hosts": [
+      "s2reason.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-06T11:46:01.791905Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://s2reason.com/medicare-rate-connector",
+    "https://s2reason.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:44Z"
+}

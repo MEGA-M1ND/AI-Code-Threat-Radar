@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-jhashantanu987-beep-krypth-362a71ca5f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jhashantanu987-beep/kryptheon",
+  "title": "MCP server io.github.jhashantanu987-beep/kryptheon: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jhashantanu987-beep/kryptheon",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deleted",
+    "description": "Record a flow through your app, check it after every change, and attack a copy of your database.",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "npm:kryptheon-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-25T13:27:46.101062Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-16T02:27:45Z"
+}

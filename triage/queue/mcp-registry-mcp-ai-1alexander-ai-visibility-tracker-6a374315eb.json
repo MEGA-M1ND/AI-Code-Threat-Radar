@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-ai-1alexander-ai-visibility-tracker-6a374315eb",
+  "source": "mcp-registry",
+  "key": "mcp:ai.1alexander/ai-visibility-tracker",
+  "title": "MCP server ai.1alexander/ai-visibility-tracker: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.1alexander/ai-visibility-tracker",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Read brand mentions and citations in AI answers with Watchfire by 1Alexander.",
+    "repository": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
+    "website": "https://1alexander.ai/watchfire/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "1alexander.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T07:01:29.089958Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
+    "https://1alexander.ai/watchfire/mcp",
+    "https://1alexander.ai/watchfire/api/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:42Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-kunoluapps-citelog-47cbfdd5b9",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.kunoluapps/citelog",
+  "title": "MCP server io.github.kunoluapps/citelog: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.kunoluapps/citelog",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Can ChatGPT, Claude, Perplexity and Gemini crawl, read and cite your site? Local checks, no account.",
+    "repository": "https://github.com/kunoluapps/citelog",
+    "website": "https://getmorningdesk.com/citelog/",
+    "packages": [
+      "npm:citelog"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T21:25:01.538233Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kunoluapps/citelog",
+    "https://getmorningdesk.com/citelog/"
+  ],
+  "discovered_at": "2026-12-16T02:27:45Z"
+}

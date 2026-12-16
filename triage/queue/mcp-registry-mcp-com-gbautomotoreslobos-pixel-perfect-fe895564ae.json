@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-gbautomotoreslobos-pixel-perfect-fe895564ae",
+  "source": "mcp-registry",
+  "key": "mcp:com.gbautomotoreslobos/pixel-perfect-replay-6260",
+  "title": "MCP server com.gbautomotoreslobos/pixel-perfect-replay-6260: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gbautomotoreslobos/pixel-perfect-replay-6260",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "MCP server for pixel-perfect replay functionality",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "gbautomotoreslobos.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-09T22:00:45.194875Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gbautomotoreslobos.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:43Z"
+}

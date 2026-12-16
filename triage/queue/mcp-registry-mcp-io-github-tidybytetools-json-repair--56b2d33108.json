@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-json-repair--56b2d33108",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/json-repair-lite",
+  "title": "MCP server io.github.tidybytetools/json-repair-lite: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/json-repair-lite",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Free broken JSON fixer, local. Use it when you ask: Fix this broken JSON.",
+    "repository": "https://github.com/tidybytetools/json-repair-lite",
+    "website": "https://tidybytetools.com/tools/json-repair-lite/",
+    "packages": [
+      "pypi:json-repair-lite"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T23:40:11.738293Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tidybytetools/json-repair-lite",
+    "https://tidybytetools.com/tools/json-repair-lite/"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

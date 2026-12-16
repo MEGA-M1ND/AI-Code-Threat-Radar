@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gurify-signing-68ecbb68b0",
+  "source": "mcp-registry",
+  "key": "mcp:com.gurify/signing",
+  "title": "MCP server com.gurify/signing: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gurify/signing",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "E-signatures for AI agents: a signing link for each person, which you send. It sends no email.",
+    "repository": "",
+    "website": "https://sign.gurify.com",
+    "packages": [],
+    "remote_hosts": [
+      "sign.gurify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-24T16:00:28.407736Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://sign.gurify.com",
+    "https://sign.gurify.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:43Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-picktimeapp-booking-2e1f95306f",
+  "source": "mcp-registry",
+  "key": "mcp:com.picktimeapp/booking",
+  "title": "MCP server com.picktimeapp/booking: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.picktimeapp/booking",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Calendly for AI agents: booking pages for the person you work for. It sends no email; you do.",
+    "repository": "",
+    "website": "https://ai.picktimeapp.com",
+    "packages": [],
+    "remote_hosts": [
+      "ai.picktimeapp.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-24T15:08:11.427053Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ai.picktimeapp.com",
+    "https://ai.picktimeapp.com/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:44Z"
+}

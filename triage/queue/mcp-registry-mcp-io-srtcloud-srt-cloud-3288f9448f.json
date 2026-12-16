@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-srtcloud-srt-cloud-3288f9448f",
+  "source": "mcp-registry",
+  "key": "mcp:io.srtcloud/srt-cloud",
+  "title": "MCP server io.srtcloud/srt-cloud: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.srtcloud/srt-cloud",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Run SRT Cloud from your AI assistant: SRT streams, outputs and team. Billing stays with people.",
+    "repository": "",
+    "website": "https://srtcloud.io/ai",
+    "packages": [],
+    "remote_hosts": [
+      "srtcloud.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T13:52:27.544236Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://srtcloud.io/ai",
+    "https://srtcloud.io/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

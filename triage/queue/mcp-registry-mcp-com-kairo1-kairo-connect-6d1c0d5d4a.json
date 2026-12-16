@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-kairo1-kairo-connect-6d1c0d5d4a",
+  "source": "mcp-registry",
+  "key": "mcp:com.kairo1/kairo-connect",
+  "title": "MCP server com.kairo1/kairo-connect: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.kairo1/kairo-connect",
+    "rule": "status-change",
+    "version": "1.0.4",
+    "status": "deleted",
+    "description": "Use Kairo in Claude Code for full power: one memory, to-do lists and your devices.",
+    "repository": "",
+    "website": "https://kairoconnect.ai",
+    "packages": [],
+    "remote_hosts": [
+      "kairoconnect.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T14:04:58.330451Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://kairoconnect.ai",
+    "https://kairoconnect.ai/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:43Z"
+}

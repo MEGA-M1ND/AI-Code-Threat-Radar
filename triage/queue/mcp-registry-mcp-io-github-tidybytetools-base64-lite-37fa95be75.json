@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-tidybytetools-base64-lite-37fa95be75",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.tidybytetools/base64-lite",
+  "title": "MCP server io.github.tidybytetools/base64-lite: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.tidybytetools/base64-lite",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Free Base64 tool. Use it when you ask: Decode this base64 text and show me what it says.",
+    "repository": "https://github.com/tidybytetools/base64-lite",
+    "website": "https://tidybytetools.com/tools/base64-lite/",
+    "packages": [
+      "pypi:base64-lite"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T23:49:47.52648Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/tidybytetools/base64-lite",
+    "https://tidybytetools.com/tools/base64-lite/"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

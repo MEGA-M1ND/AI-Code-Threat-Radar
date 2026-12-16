@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-emblemstudio-ai-emblem-stu-988083909b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.emblemstudio-ai/emblem-studio",
+  "title": "MCP server io.github.emblemstudio-ai/emblem-studio: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.emblemstudio-ai/emblem-studio",
+    "rule": "status-change",
+    "version": "1.4.133-beta",
+    "status": "deprecated",
+    "description": "Build popups and opt-in forms on your website with AI. Lead capture, A/B tests, stats and surveys.",
+    "repository": "",
+    "website": "https://emblemstudio.ai/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "emblemstudio.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-14T15:37:29.770339Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://emblemstudio.ai/mcp",
+    "https://emblemstudio.ai/mcp/strategist"
+  ],
+  "discovered_at": "2026-12-16T02:27:45Z"
+}

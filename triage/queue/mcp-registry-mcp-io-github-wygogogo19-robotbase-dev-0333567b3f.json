@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-wygogogo19-robotbase-dev-0333567b3f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.wygogogo19/robotbase-dev",
+  "title": "MCP server io.github.wygogogo19/robotbase-dev: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.wygogogo19/robotbase-dev",
+    "rule": "status-change",
+    "version": "0.40.1",
+    "status": "deleted",
+    "description": "Agent MCP: 1 tool — developer ecosystem trends (GitHub, HF, npm, PyPI, HN).",
+    "repository": "https://github.com/wygogogo19/robotbase-dev",
+    "website": "https://dev.robotbase.cc/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "dev.robotbase.cc"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T10:36:02.408664Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/wygogogo19/robotbase-dev",
+    "https://dev.robotbase.cc/mcp",
+    "https://dev.robotbase.cc/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

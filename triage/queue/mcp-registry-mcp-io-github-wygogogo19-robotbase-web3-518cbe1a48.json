@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-wygogogo19-robotbase-web3-518cbe1a48",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.wygogogo19/robotbase-web3",
+  "title": "MCP server io.github.wygogogo19/robotbase-web3: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.wygogogo19/robotbase-web3",
+    "rule": "status-change",
+    "version": "0.40.1",
+    "status": "deleted",
+    "description": "Agent MCP: 14 tools — 5 live chains, prediction & crypto trends.",
+    "repository": "https://github.com/wygogogo19/robotbase-mcp",
+    "website": "https://web3.robotbase.cc/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "web3.robotbase.cc"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T10:36:02.112805Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/wygogogo19/robotbase-mcp",
+    "https://web3.robotbase.cc/mcp",
+    "https://web3.robotbase.cc/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:46Z"
+}

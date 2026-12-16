@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-ribqa-sentinel-aleph-ae97d4bf52",
+  "source": "mcp-registry",
+  "key": "mcp:com.ribqa/sentinel-aleph",
+  "title": "MCP server com.ribqa/sentinel-aleph: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.ribqa/sentinel-aleph",
+    "rule": "status-change",
+    "version": "2.1.0",
+    "status": "deprecated",
+    "description": "Crypto signals, public ledger, BTC chart read, news, your strategies and backtests. No trading.",
+    "repository": "",
+    "website": "https://ribqa.com",
+    "packages": [],
+    "remote_hosts": [
+      "ribqa.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-22T14:50:48.469276Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ribqa.com",
+    "https://ribqa.com/api/v1/mcp"
+  ],
+  "discovered_at": "2026-12-16T02:27:44Z"
+}

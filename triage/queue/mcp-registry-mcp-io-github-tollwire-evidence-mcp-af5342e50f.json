@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-tollwire-evidence-mcp-af5342e50f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.TollWire/evidence-mcp",
+  "title": "MCP server io.github.TollWire/evidence-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.TollWire/evidence-mcp",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Tamper-evident log of agent changes, scans and approvals with draft ISO 27001/NIS2 control mapping.",
+    "repository": "https://github.com/TollWire/tollwire",
+    "website": "",
+    "packages": [
+      "npm:@tollwire/evidence-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T19:05:45.069627Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/TollWire/tollwire"
+  ],
+  "discovered_at": "2026-12-16T02:27:45Z"
+}
