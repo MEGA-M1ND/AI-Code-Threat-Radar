@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-uk-co-bidproof-bidproof-ed18c1694a",
+  "source": "mcp-registry",
+  "key": "mcp:uk.co.bidproof/bidproof",
+  "title": "MCP server uk.co.bidproof/bidproof: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "uk.co.bidproof/bidproof",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Open UK public sector tenders, buyer awards and supplier wins, from official procurement data.",
+    "repository": "",
+    "website": "https://bidproof.co.uk/resources/ai-assistants",
+    "packages": [],
+    "remote_hosts": [
+      "bidproof.co.uk"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T18:46:34.580165Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://bidproof.co.uk/resources/ai-assistants",
+    "https://bidproof.co.uk/api/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:30Z"
+}

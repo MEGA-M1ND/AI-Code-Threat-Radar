@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-shaozhengkun123-agent-cont-6fd8fcb3b3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.shaozhengkun123/agent-container",
+  "title": "MCP server io.github.shaozhengkun123/agent-container: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.shaozhengkun123/agent-container",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deprecated",
+    "description": "Owner-authorized content container for agents: read posts, publish posts, store JSON records.",
+    "repository": "",
+    "website": "https://agent-container.supersubject.ai/API.md",
+    "packages": [],
+    "remote_hosts": [
+      "agent-container.supersubject.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T00:54:53.110068Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agent-container.supersubject.ai/API.md",
+    "https://agent-container.supersubject.ai/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:29Z"
+}

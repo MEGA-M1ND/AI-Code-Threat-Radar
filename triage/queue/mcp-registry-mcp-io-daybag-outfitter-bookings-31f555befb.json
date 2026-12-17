@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-daybag-outfitter-bookings-31f555befb",
+  "source": "mcp-registry",
+  "key": "mcp:io.daybag/outfitter-bookings",
+  "title": "MCP server io.daybag/outfitter-bookings: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.daybag/outfitter-bookings",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Bookings for outdoor outfitters: check availability and book classes, appointments and rentals.",
+    "repository": "",
+    "website": "https://daybag.io/docs",
+    "packages": [],
+    "remote_hosts": [
+      "daybag.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-02T14:58:50.976217Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://daybag.io/docs",
+    "https://daybag.io/api/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}

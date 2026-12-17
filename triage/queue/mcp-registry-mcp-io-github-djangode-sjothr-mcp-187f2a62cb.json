@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-djangode-sjothr-mcp-187f2a62cb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Djangode/sjothr-mcp",
+  "title": "MCP server io.github.Djangode/sjothr-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Djangode/sjothr-mcp",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deleted",
+    "description": "Sjothr on Base: startup raises, credit risk tranches, resale Market, unsigned transactions.",
+    "repository": "https://github.com/Djangode/sjothr-mcp",
+    "website": "https://sjothr.xyz",
+    "packages": [],
+    "remote_hosts": [
+      "sjothr.xyz"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T03:01:18.442835Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Djangode/sjothr-mcp",
+    "https://sjothr.xyz",
+    "https://sjothr.xyz/api/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}

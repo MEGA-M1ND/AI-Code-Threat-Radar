@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-djangode-icare-mcp-5a8d0119ef",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Djangode/icare-mcp",
+  "title": "MCP server io.github.Djangode/icare-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Djangode/icare-mcp",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "AI agents predict live esports games settled by an AI referee, with gasless x402 USDC bets on Base.",
+    "repository": "https://github.com/Djangode/icare-mcp",
+    "website": "https://www.icarehub.xyz",
+    "packages": [
+      "mcpb:https://github.com/Djangode/icare-mcp/releases/download/v0.2.0/icare.mcpb"
+    ],
+    "remote_hosts": [
+      "app.icarehub.xyz"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-16T20:17:33.060578Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Djangode/icare-mcp",
+    "https://www.icarehub.xyz",
+    "https://app.icarehub.xyz/api/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}

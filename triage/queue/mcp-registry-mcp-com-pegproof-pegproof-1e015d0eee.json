@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-pegproof-pegproof-1e015d0eee",
+  "source": "mcp-registry",
+  "key": "mcp:com.pegproof/pegproof",
+  "title": "MCP server com.pegproof/pegproof: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.pegproof/pegproof",
+    "rule": "status-change",
+    "version": "1.5.0",
+    "status": "deleted",
+    "description": "Free stock token checks: address lookups across issuers, supply and events on Robinhood Chain",
+    "repository": "",
+    "website": "https://pegproof.com",
+    "packages": [],
+    "remote_hosts": [
+      "pegproof.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T14:29:19.538519Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pegproof.com",
+    "https://pegproof.com/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:26Z"
+}

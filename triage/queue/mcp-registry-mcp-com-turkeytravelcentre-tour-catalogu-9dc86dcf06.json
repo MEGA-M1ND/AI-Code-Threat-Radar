@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-turkeytravelcentre-tour-catalogu-9dc86dcf06",
+  "source": "mcp-registry",
+  "key": "mcp:com.turkeytravelcentre/tour-catalogue",
+  "title": "MCP server com.turkeytravelcentre/tour-catalogue: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.turkeytravelcentre/tour-catalogue",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Search official Turkey Travel Centre tours and look up published AUD and EUR rates by date.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "ttc-tour-catalogue-mcp.i-m-au.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T05:49:09.553659Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ttc-tour-catalogue-mcp.i-m-au.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:26Z"
+}

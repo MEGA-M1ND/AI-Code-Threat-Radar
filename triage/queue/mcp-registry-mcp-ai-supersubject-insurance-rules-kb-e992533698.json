@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-ai-supersubject-insurance-rules-kb-e992533698",
+  "source": "mcp-registry",
+  "key": "mcp:ai.supersubject/insurance-rules-kb",
+  "title": "MCP server ai.supersubject/insurance-rules-kb: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.supersubject/insurance-rules-kb",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Contivo 精算师：《精算制度汇编5.0》225份中国保险监管文件的检索与原文服务。已迁移至 ai.supersubject/contivo-actuary，本条目保留兼容。",
+    "repository": "https://github.com/shaozhengkun123/insurance-actuary-mcp",
+    "website": "https://contivo-actuary.supersubject.ai/",
+    "packages": [],
+    "remote_hosts": [
+      "contivo-actuary.supersubject.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T13:16:04.896169Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/shaozhengkun123/insurance-actuary-mcp",
+    "https://contivo-actuary.supersubject.ai/",
+    "https://contivo-actuary.supersubject.ai/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:24Z"
+}

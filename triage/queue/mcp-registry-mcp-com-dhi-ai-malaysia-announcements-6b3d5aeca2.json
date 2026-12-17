@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-dhi-ai-malaysia-announcements-6b3d5aeca2",
+  "source": "mcp-registry",
+  "key": "mcp:com.dhi-ai/malaysia-announcements",
+  "title": "MCP server com.dhi-ai/malaysia-announcements: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.dhi-ai/malaysia-announcements",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deprecated",
+    "description": "Official Bursa Malaysia announcements, disclosures and validated key figures for listed companies.",
+    "repository": "",
+    "website": "https://my-mcp.dhi-ai.com",
+    "packages": [],
+    "remote_hosts": [
+      "my-mcp.dhi-ai.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-14T12:09:08.967804Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://my-mcp.dhi-ai.com",
+    "https://my-mcp.dhi-ai.com/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:25Z"
+}

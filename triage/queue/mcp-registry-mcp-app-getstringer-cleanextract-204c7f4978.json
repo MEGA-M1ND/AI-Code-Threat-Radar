@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-app-getstringer-cleanextract-204c7f4978",
+  "source": "mcp-registry",
+  "key": "mcp:app.getstringer/cleanextract",
+  "title": "MCP server app.getstringer/cleanextract: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.getstringer/cleanextract",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deprecated",
+    "description": "Convert public HTML or a public URL into token-dense Markdown through one remote MCP tool.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "extract.getstringer.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-30T13:19:10.095078Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://extract.getstringer.app/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:25Z"
+}

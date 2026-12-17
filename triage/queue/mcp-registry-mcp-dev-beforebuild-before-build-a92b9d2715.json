@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-beforebuild-before-build-a92b9d2715",
+  "source": "mcp-registry",
+  "key": "mcp:dev.beforebuild/before-build",
+  "title": "MCP server dev.beforebuild/before-build: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.beforebuild/before-build",
+    "rule": "status-change",
+    "version": "0.9.0-beta.25",
+    "status": "deleted",
+    "description": "Compare building, buying, using an API or hiring someone with the tools you already have.",
+    "repository": "",
+    "website": "https://beforebuild.dev",
+    "packages": [],
+    "remote_hosts": [
+      "beforebuild.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T14:05:50.49333Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://beforebuild.dev",
+    "https://beforebuild.dev/api/check"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}

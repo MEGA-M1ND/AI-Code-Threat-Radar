@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-eu-iotpay-de-grid-oracle-e7d12b0d40",
+  "source": "mcp-registry",
+  "key": "mcp:eu.iotpay/de-grid-oracle",
+  "title": "MCP server eu.iotpay/de-grid-oracle: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "eu.iotpay/de-grid-oracle",
+    "rule": "status-change",
+    "version": "0.9.7",
+    "status": "deprecated",
+    "description": "German § 14a EnWG grid fee & BNetzA SMARD load-shift preview oracle with Ed25519 VC.",
+    "repository": "https://github.com/AWR69/iotpay-mcp",
+    "website": "https://iotpay.eu",
+    "packages": [],
+    "remote_hosts": [
+      "iotpay.eu"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T15:53:38.668948Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/AWR69/iotpay-mcp",
+    "https://iotpay.eu",
+    "https://iotpay.eu/mcp/de-grid-oracle"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}

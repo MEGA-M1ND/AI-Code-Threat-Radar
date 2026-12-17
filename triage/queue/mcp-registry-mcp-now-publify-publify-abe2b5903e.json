@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-now-publify-publify-abe2b5903e",
+  "source": "mcp-registry",
+  "key": "mcp:now.publify/publify",
+  "title": "MCP server now.publify/publify: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "now.publify/publify",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "App Store, Google Play and Microsoft Store releases: status, listings, TestFlight, App Review watch",
+    "repository": "",
+    "website": "https://pubfly.io/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "app.pubfly.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-14T01:13:13.083423Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pubfly.io/docs/mcp",
+    "https://app.pubfly.io/api/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:30Z"
+}

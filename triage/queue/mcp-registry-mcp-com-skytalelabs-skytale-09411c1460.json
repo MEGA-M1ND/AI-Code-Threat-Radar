@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-skytalelabs-skytale-09411c1460",
+  "source": "mcp-registry",
+  "key": "mcp:com.skytalelabs/skytale",
+  "title": "MCP server com.skytalelabs/skytale: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.skytalelabs/skytale",
+    "rule": "status-change",
+    "version": "0.0.12",
+    "status": "deprecated",
+    "description": "Live vulnerability search for AI agents. We scan your code and dependencies without seeing them.",
+    "repository": "",
+    "website": "https://skytalelabs.com/",
+    "packages": [
+      "cargo:skytale-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T09:07:48.960233Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://skytalelabs.com/"
+  ],
+  "discovered_at": "2026-12-17T13:24:26Z"
+}

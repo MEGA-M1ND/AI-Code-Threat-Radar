@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-nz-agentline-agentline-nz-1893791588",
+  "source": "mcp-registry",
+  "key": "mcp:nz.agentline/agentline-nz",
+  "title": "MCP server nz.agentline/agentline-nz: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "nz.agentline/agentline-nz",
+    "rule": "status-change",
+    "version": "1.2.1",
+    "status": "deprecated",
+    "description": "Give your AI assistant its own email inbox: send, read and catch sign-in codes. Texting coming soon.",
+    "repository": "",
+    "website": "https://agentline.nz",
+    "packages": [],
+    "remote_hosts": [
+      "agentline.nz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T20:02:25.377714Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agentline.nz",
+    "https://agentline.nz/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:30Z"
+}

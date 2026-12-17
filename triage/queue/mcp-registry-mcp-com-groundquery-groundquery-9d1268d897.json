@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-groundquery-groundquery-9d1268d897",
+  "source": "mcp-registry",
+  "key": "mcp:com.groundquery/groundquery",
+  "title": "MCP server com.groundquery/groundquery: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.groundquery/groundquery",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Trusted facts for AI from named sources (Wikipedia, FDA recalls, SEC filings), with link and date.",
+    "repository": "",
+    "website": "https://groundquery.com",
+    "packages": [],
+    "remote_hosts": [
+      "groundquery.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T13:06:03.018567Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://groundquery.com",
+    "https://groundquery.com/mcp"
+  ],
+  "discovered_at": "2026-12-17T13:24:25Z"
+}

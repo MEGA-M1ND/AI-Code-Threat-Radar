@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-eu-iotpay-eudamed-udi-verify-a65c41ee65",
+  "source": "mcp-registry",
+  "key": "mcp:eu.iotpay/eudamed-udi-verify",
+  "title": "MCP server eu.iotpay/eudamed-udi-verify: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "eu.iotpay/eudamed-udi-verify",
+    "rule": "status-change",
+    "version": "0.9.7",
+    "status": "deprecated",
+    "description": "Verify EU medical device UDI-DI, EMDN codes, risk class & Actor SRN via EUDAMED API.",
+    "repository": "https://github.com/AWR69/iotpay-mcp",
+    "website": "https://iotpay.eu",
+    "packages": [],
+    "remote_hosts": [
+      "iotpay.eu"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T15:53:40.285855Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/AWR69/iotpay-mcp",
+    "https://iotpay.eu",
+    "https://iotpay.eu/mcp/eudamed-udi-verify"
+  ],
+  "discovered_at": "2026-12-17T13:24:27Z"
+}
