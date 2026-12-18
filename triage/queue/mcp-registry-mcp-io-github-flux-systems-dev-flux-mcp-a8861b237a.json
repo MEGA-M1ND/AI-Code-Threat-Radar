@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-flux-systems-dev-flux-mcp-a8861b237a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.flux-systems-dev/flux-mcp",
+  "title": "MCP server io.github.flux-systems-dev/flux-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.flux-systems-dev/flux-mcp",
+    "rule": "status-change",
+    "version": "0.2.4",
+    "status": "deleted",
+    "description": "Inspect, start, fork, and audit Temporal workflows and durable AI agents on Flux (fluxd).",
+    "repository": "https://github.com/flux-systems-dev/flux",
+    "website": "https://tryflux.dev",
+    "packages": [
+      "npm:flux-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T08:27:52.187625Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/flux-systems-dev/flux",
+    "https://tryflux.dev"
+  ],
+  "discovered_at": "2026-12-18T12:58:49Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-infocubatv-handlevo-labor--0a4f51c08c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.infocubatv/handlevo-labor-comparisons",
+  "title": "MCP server io.github.infocubatv/handlevo-labor-comparisons: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.infocubatv/handlevo-labor-comparisons",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deleted",
+    "description": "Legacy ZIP comparisons for existing credits only. Use Handlevo Cotizaciones for MPP. No booking.",
+    "repository": "https://github.com/infocubatv/handlevo-cotizaciones",
+    "website": "https://handlevo.com/api/quotes/commercial",
+    "packages": [],
+    "remote_hosts": [
+      "handlevo.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T05:46:11.687848Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/infocubatv/handlevo-cotizaciones",
+    "https://handlevo.com/api/quotes/commercial",
+    "https://handlevo.com/api/quotes/mcp/commercial"
+  ],
+  "discovered_at": "2026-12-18T12:58:49Z"
+}

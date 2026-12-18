@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-neurobird-search-ebc06c7f1d",
+  "source": "mcp-registry",
+  "key": "mcp:com.neurobird/search",
+  "title": "MCP server com.neurobird/search: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.neurobird/search",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Web search for AI agents. Ranked results with page passages already extracted, plus URL to markdown.",
+    "repository": "https://github.com/seblosiv/neurobird-search-mcp",
+    "website": "https://search.neurobird.com",
+    "packages": [],
+    "remote_hosts": [
+      "search.neurobird.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-29T17:42:11.565905Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/seblosiv/neurobird-search-mcp",
+    "https://search.neurobird.com",
+    "https://search.neurobird.com/mcp"
+  ],
+  "discovered_at": "2026-12-18T12:58:46Z"
+}

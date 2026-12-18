@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-hakariza-valuation-941897aea4",
+  "source": "mcp-registry",
+  "key": "mcp:com.hakariza/valuation",
+  "title": "MCP server com.hakariza/valuation: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.hakariza/valuation",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Read-only company valuation datasets for AI clients. Free with a hakariza account (API key).",
+    "repository": "",
+    "website": "https://hakariza.com/developers?tab=mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.hakariza.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T14:37:57.432342Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hakariza.com/developers?tab=mcp",
+    "https://mcp.hakariza.com/mcp"
+  ],
+  "discovered_at": "2026-12-18T12:58:46Z"
+}

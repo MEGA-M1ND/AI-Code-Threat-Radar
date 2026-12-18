@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-loci-labs-real-world-observations-7d8db31e2e",
+  "source": "mcp-registry",
+  "key": "mcp:ai.loci-labs/real-world-observations",
+  "title": "MCP server ai.loci-labs/real-world-observations: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.loci-labs/real-world-observations",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Fresh human-observable information about physical places and conditions that may be stale online.",
+    "repository": "",
+    "website": "https://mcp.loci-labs.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.loci-labs.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-27T02:11:03.342842Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.loci-labs.ai",
+    "https://mcp.loci-labs.ai/mcp"
+  ],
+  "discovered_at": "2026-12-18T12:58:46Z"
+}

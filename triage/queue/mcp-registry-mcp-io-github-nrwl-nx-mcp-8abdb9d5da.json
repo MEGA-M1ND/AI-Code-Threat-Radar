@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-nrwl-nx-mcp-8abdb9d5da",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nrwl/nx-mcp",
+  "title": "MCP server io.github.nrwl/nx-mcp: package affix",
+  "why": "ships npm package nx-mcp, nx with a plausible-looking affix attached",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "low",
+  "evidence": {
+    "server": "io.github.nrwl/nx-mcp",
+    "rule": "package-affix",
+    "version": "0.25.5",
+    "status": "active",
+    "description": "A Model Context Protocol server implementation for Nx",
+    "repository": "https://github.com/nrwl/nx-console",
+    "website": "",
+    "packages": [
+      "npm:nx-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T12:09:26.074599Z",
+    "all_signals": [
+      "package-affix"
+    ]
+  },
+  "urls": [
+    "https://github.com/nrwl/nx-console"
+  ],
+  "discovered_at": "2026-12-18T12:58:50Z"
+}

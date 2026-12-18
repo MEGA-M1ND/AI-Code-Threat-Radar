@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-zhiyuanv-noterecall-b29f400341",
+  "source": "mcp-registry",
+  "key": "mcp:com.zhiyuanv/noterecall",
+  "title": "MCP server com.zhiyuanv/noterecall: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.zhiyuanv/noterecall",
+    "rule": "status-change",
+    "version": "0.2.108",
+    "status": "deprecated",
+    "description": "Local AI notes, memo & second brain: quick capture, Markdown/SQLite vault & cited Q&A over notes.",
+    "repository": "https://github.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall",
+    "website": "https://zhiyuanv.com/noterecall.html?from=mcp_registry",
+    "packages": [
+      "npm:ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T12:26:19.782314Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/gifts1912/ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall",
+    "https://zhiyuanv.com/noterecall.html?from=mcp_registry"
+  ],
+  "discovered_at": "2026-12-18T12:58:47Z"
+}

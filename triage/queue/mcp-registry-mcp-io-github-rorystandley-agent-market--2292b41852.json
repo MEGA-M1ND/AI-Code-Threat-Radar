@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-rorystandley-agent-market--2292b41852",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.rorystandley/agent-market-lab-preflight-test",
+  "title": "MCP server io.github.rorystandley/agent-market-lab-preflight-test: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.rorystandley/agent-market-lab-preflight-test",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Test-only preflight MCP server; fake payment only, no production payments.",
+    "repository": "https://github.com/rorystandley/agent-market-lab",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "agent-market-lab-test.github-453.workers.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T13:20:22.611095Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/rorystandley/agent-market-lab",
+    "https://agent-market-lab-test.github-453.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-18T12:58:50Z"
+}
