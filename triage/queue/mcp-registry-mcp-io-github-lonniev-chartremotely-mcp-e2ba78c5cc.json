@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-chartremotely-mcp-e2ba78c5cc",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/chartremotely-mcp",
+  "title": "MCP server io.github.lonniev/chartremotely-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/chartremotely-mcp",
+    "rule": "status-change",
+    "version": "0.4.8",
+    "status": "deleted",
+    "description": "ChartRemotely — put a security on a desktop chart anywhere in the world, by voice or by tool call",
+    "repository": "https://github.com/lonniev/ChartRemotely-mcp",
+    "website": "https://chartremotely.tollbooth-dpyc.com",
+    "packages": [],
+    "remote_hosts": [
+      "chartremotely-mcp.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T12:24:33.190004Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/ChartRemotely-mcp",
+    "https://chartremotely.tollbooth-dpyc.com",
+    "https://chartremotely-mcp.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:21Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-studio-synther-synther-18318ffaed",
+  "source": "mcp-registry",
+  "key": "mcp:studio.synther/synther",
+  "title": "MCP server studio.synther/synther: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "studio.synther/synther",
+    "rule": "status-change",
+    "version": "0.5.0",
+    "status": "deleted",
+    "description": "Browser music studio — compose full multi-track songs and open playable links in Synther.",
+    "repository": "",
+    "website": "https://synther.studio",
+    "packages": [],
+    "remote_hosts": [
+      "synther.studio"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T20:14:45.888584Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://synther.studio",
+    "https://synther.studio/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:23Z"
+}

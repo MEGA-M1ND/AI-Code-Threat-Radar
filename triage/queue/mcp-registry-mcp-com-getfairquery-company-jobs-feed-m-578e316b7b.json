@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-com-getfairquery-company-jobs-feed-m-578e316b7b",
+  "source": "mcp-registry",
+  "key": "mcp:com.getfairquery/company-jobs-feed-mcp",
+  "title": "MCP server com.getfairquery/company-jobs-feed-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.getfairquery/company-jobs-feed-mcp",
+    "rule": "status-change",
+    "version": "1.1.19",
+    "status": "deprecated",
+    "description": "COMING SOON: indexed search, 8,700+ boards. Apify $5 credit. Free 135-board scan.",
+    "repository": "",
+    "website": "https://getfairquery.com/posts/live-job-listings-api-greenhouse-lever-ashby/",
+    "packages": [
+      "npm:@fairquery/company-jobs-feed-mcp"
+    ],
+    "remote_hosts": [
+      "mcp.getfairquery.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T18:03:09.568706Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://getfairquery.com/posts/live-job-listings-api-greenhouse-lever-ashby/",
+    "https://mcp.getfairquery.com/jobs/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:18Z"
+}

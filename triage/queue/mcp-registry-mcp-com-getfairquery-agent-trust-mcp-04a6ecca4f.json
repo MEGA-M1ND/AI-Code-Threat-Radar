@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-com-getfairquery-agent-trust-mcp-04a6ecca4f",
+  "source": "mcp-registry",
+  "key": "mcp:com.getfairquery/agent-trust-mcp",
+  "title": "MCP server com.getfairquery/agent-trust-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.getfairquery/agent-trust-mcp",
+    "rule": "status-change",
+    "version": "1.1.10",
+    "status": "deprecated",
+    "description": "PII/secret redaction, email checks, sanctions screening, OSV lookups and an MCP server pre-check.",
+    "repository": "",
+    "website": "https://getfairquery.com/posts/give-ai-agent-trust-safety-tools-mcp-server/",
+    "packages": [
+      "npm:@fairquery/agent-trust-mcp"
+    ],
+    "remote_hosts": [
+      "mcp.getfairquery.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-26T23:26:48.302011Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://getfairquery.com/posts/give-ai-agent-trust-safety-tools-mcp-server/",
+    "https://mcp.getfairquery.com/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:18Z"
+}

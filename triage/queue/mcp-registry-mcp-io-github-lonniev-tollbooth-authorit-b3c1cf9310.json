@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-tollbooth-authorit-b3c1cf9310",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/tollbooth-authority",
+  "title": "MCP server io.github.lonniev/tollbooth-authority: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/tollbooth-authority",
+    "rule": "status-change",
+    "version": "0.12.4",
+    "status": "deleted",
+    "description": "Tollbooth Authority — Certified Purchase Order Service for DPYC operators",
+    "repository": "https://github.com/lonniev/tollbooth-authority",
+    "website": "https://cafe.tollbooth-dpyc.com/products/tollbooth-authority",
+    "packages": [],
+    "remote_hosts": [
+      "tollbooth-authority.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T12:25:03.368929Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/tollbooth-authority",
+    "https://cafe.tollbooth-dpyc.com/products/tollbooth-authority",
+    "https://tollbooth-authority.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:22Z"
+}

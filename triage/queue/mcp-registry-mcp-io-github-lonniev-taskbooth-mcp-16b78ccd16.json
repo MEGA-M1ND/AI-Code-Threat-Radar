@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-taskbooth-mcp-16b78ccd16",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/taskbooth-mcp",
+  "title": "MCP server io.github.lonniev/taskbooth-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/taskbooth-mcp",
+    "rule": "status-change",
+    "version": "0.14.0",
+    "status": "deleted",
+    "description": "Task Booth — work with a signed rubric, paid in sats once graded — a Tollbooth DPYC™ Operator",
+    "repository": "https://github.com/lonniev/taskbooth-mcp",
+    "website": "https://cafe.tollbooth-dpyc.com/products/taskbooth-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "taskbooth-mcp.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T14:09:44.013985Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/taskbooth-mcp",
+    "https://cafe.tollbooth-dpyc.com/products/taskbooth-mcp",
+    "https://taskbooth-mcp.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:22Z"
+}

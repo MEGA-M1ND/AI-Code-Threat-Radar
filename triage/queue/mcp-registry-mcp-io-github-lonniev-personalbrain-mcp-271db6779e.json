@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-personalbrain-mcp-271db6779e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/personalbrain-mcp",
+  "title": "MCP server io.github.lonniev/personalbrain-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/personalbrain-mcp",
+    "rule": "status-change",
+    "version": "1.20.0",
+    "status": "deleted",
+    "description": "Personal Brain — AI access to your TheBrain knowledge graph, a Tollbooth DPYC™ Operator",
+    "repository": "https://github.com/lonniev/thebrain-mcp",
+    "website": "https://cafe.tollbooth-dpyc.com/products/personal-brain-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "personal-brain.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T18:24:39.652835Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/thebrain-mcp",
+    "https://cafe.tollbooth-dpyc.com/products/personal-brain-mcp",
+    "https://personal-brain.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:22Z"
+}

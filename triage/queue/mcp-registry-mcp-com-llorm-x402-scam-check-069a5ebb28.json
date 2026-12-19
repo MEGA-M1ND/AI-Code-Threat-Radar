@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-llorm-x402-scam-check-069a5ebb28",
+  "source": "mcp-registry",
+  "key": "mcp:com.llorm/x402-scam-check",
+  "title": "MCP server com.llorm/x402-scam-check: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.llorm/x402-scam-check",
+    "rule": "status-change",
+    "version": "1.1.1797584367",
+    "status": "deprecated",
+    "description": "Before you pay an x402 URL: check its live price, receiving wallet and network for scam signs.",
+    "repository": "https://github.com/dewtears1/agent-trust-search",
+    "website": "https://trust.llorm.com/guides/check-x402-price-and-wallet-before-paying",
+    "packages": [],
+    "remote_hosts": [
+      "trust.llorm.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T08:59:28.540823Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/dewtears1/agent-trust-search",
+    "https://trust.llorm.com/guides/check-x402-price-and-wallet-before-paying",
+    "https://trust.llorm.com/mcp?profile=scam-check"
+  ],
+  "discovered_at": "2026-12-19T12:28:18Z"
+}

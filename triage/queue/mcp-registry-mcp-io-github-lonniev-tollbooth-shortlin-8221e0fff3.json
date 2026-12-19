@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-tollbooth-shortlin-8221e0fff3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/tollbooth-shortlinks",
+  "title": "MCP server io.github.lonniev/tollbooth-shortlinks: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/tollbooth-shortlinks",
+    "rule": "status-change",
+    "version": "0.2.2",
+    "status": "deleted",
+    "description": "Ephemeral, human-friendly short URLs for Tollbooth MCP services",
+    "repository": "https://github.com/lonniev/tollbooth-shortlinks",
+    "website": "https://cafe.tollbooth-dpyc.com/products/tollbooth-shortlinks",
+    "packages": [],
+    "remote_hosts": [
+      "tollbooth-shortlinks.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T03:10:54.45064Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/tollbooth-shortlinks",
+    "https://cafe.tollbooth-dpyc.com/products/tollbooth-shortlinks",
+    "https://tollbooth-shortlinks.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:22Z"
+}

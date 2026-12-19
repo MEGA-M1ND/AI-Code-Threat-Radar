@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-lonniev-beesknees-mcp-82498705e8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lonniev/beesknees-mcp",
+  "title": "MCP server io.github.lonniev/beesknees-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lonniev/beesknees-mcp",
+    "rule": "status-change",
+    "version": "0.4.9",
+    "status": "deleted",
+    "description": "The Bee's Knees — a monetized multiplayer race to the queen, on Tollbooth DPYC™",
+    "repository": "https://github.com/lonniev/beesknees-mcp",
+    "website": "https://beesknees.tollbooth-dpyc.com",
+    "packages": [],
+    "remote_hosts": [
+      "beesknees-mcp.fastmcp.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T20:38:24.507913Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lonniev/beesknees-mcp",
+    "https://beesknees.tollbooth-dpyc.com",
+    "https://beesknees-mcp.fastmcp.app/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:21Z"
+}

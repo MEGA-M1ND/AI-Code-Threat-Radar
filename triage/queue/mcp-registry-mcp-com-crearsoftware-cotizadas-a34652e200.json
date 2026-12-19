@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-crearsoftware-cotizadas-a34652e200",
+  "source": "mcp-registry",
+  "key": "mcp:com.crearsoftware/cotizadas",
+  "title": "MCP server com.crearsoftware/cotizadas: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.crearsoftware/cotizadas",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Annual accounts of Spanish listed companies: income, balance sheet, cash flow, ratios and rankings.",
+    "repository": "",
+    "website": "https://crearsoftware.com/empresas/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "crearsoftware.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T13:52:51.817798Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://crearsoftware.com/empresas/mcp/",
+    "https://crearsoftware.com/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:18Z"
+}

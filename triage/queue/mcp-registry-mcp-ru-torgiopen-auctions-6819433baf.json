@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ru-torgiopen-auctions-6819433baf",
+  "source": "mcp-registry",
+  "key": "mcp:ru.torgiopen/auctions",
+  "title": "MCP server ru.torgiopen/auctions: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ru.torgiopen/auctions",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Russian property auctions: bankruptcy, state, seized, bank and leasing lots. Read-only, in Russian.",
+    "repository": "",
+    "website": "https://torgiopen.ru",
+    "packages": [],
+    "remote_hosts": [
+      "torgiopen.ru"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-03T10:46:08.255711Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://torgiopen.ru",
+    "https://torgiopen.ru/mcp"
+  ],
+  "discovered_at": "2026-12-19T12:28:23Z"
+}
