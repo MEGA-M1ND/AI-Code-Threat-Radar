@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-gtmworks-apollo-sequence-reports-d22c4c5129",
+  "source": "mcp-registry",
+  "key": "mcp:ai.gtmworks/apollo-sequence-reports",
+  "title": "MCP server ai.gtmworks/apollo-sequence-reports: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.gtmworks/apollo-sequence-reports",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "How your Apollo.io email sequences did this week: replies, warm replies and bounces. Read-only.",
+    "repository": "",
+    "website": "https://www.gtmworks.ai/gtm-mcp?utm_source=mcp_registry&utm_medium=directory",
+    "packages": [],
+    "remote_hosts": [
+      "app.gtmworks.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T05:43:12.129835Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.gtmworks.ai/gtm-mcp?utm_source=mcp_registry&utm_medium=directory",
+    "https://app.gtmworks.ai/sequence-reports/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:55Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-equinoxaifinance-rgb-livin-e09b249475",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.equinoxaifinance-rgb/living-stack-commerce",
+  "title": "MCP server io.github.equinoxaifinance-rgb/living-stack-commerce: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.equinoxaifinance-rgb/living-stack-commerce",
+    "rule": "status-change",
+    "version": "0.3.1-beta.3",
+    "status": "deleted",
+    "description": "Remote MCP for Living Stack offer discovery and buyer-authorized checkout preparation.",
+    "repository": "",
+    "website": "https://living-stack-agent-checkout-live.neoaethel.workers.dev/checkout/team-local/policies",
+    "packages": [],
+    "remote_hosts": [
+      "living-stack-agent-checkout-live.neoaethel.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-10T21:27:11.803753Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://living-stack-agent-checkout-live.neoaethel.workers.dev/checkout/team-local/policies",
+    "https://living-stack-agent-checkout-live.neoaethel.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

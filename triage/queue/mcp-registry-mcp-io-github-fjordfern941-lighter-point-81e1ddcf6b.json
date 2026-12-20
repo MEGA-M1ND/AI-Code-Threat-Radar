@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-fjordfern941-lighter-point-81e1ddcf6b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fjordfern941/lighter-points",
+  "title": "MCP server io.github.fjordfern941/lighter-points: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fjordfern941/lighter-points",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Lighter DEX points, leaderboard rank and account stats via MCP (check_points, check_ranking).",
+    "repository": "https://github.com/fjordfern941/lighter-points",
+    "website": "https://github.com/fjordfern941/lighter-points",
+    "packages": [
+      "pypi:lighter-points-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T21:57:15.255908Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fjordfern941/lighter-points",
+    "https://github.com/fjordfern941/lighter-points"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

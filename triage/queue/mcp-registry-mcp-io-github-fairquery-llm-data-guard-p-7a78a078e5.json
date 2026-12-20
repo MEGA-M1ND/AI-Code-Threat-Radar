@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-fairquery-llm-data-guard-p-7a78a078e5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fairquery/llm-data-guard-pii-secrets",
+  "title": "MCP server io.github.fairquery/llm-data-guard-pii-secrets: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fairquery/llm-data-guard-pii-secrets",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Detect and redact PII and secrets (API keys, tokens) in text, HTML or PDF before it reaches an LLM.",
+    "repository": "https://github.com/fairquery/llm-data-guard-pii-secrets",
+    "website": "https://getfairquery.com/posts/redact-pii-secrets-before-sending-data-to-llm/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T05:35:50.510295Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fairquery/llm-data-guard-pii-secrets",
+    "https://getfairquery.com/posts/redact-pii-secrets-before-sending-data-to-llm/",
+    "https://mcp.apify.com/?tools=fetch-actor-details,fairquery/llm-data-guard-pii-secrets"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

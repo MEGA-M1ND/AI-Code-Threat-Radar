@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-vasanth289-keyhush-b76a5dc3a9",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Vasanth289/keyhush",
+  "title": "MCP server io.github.Vasanth289/keyhush: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Vasanth289/keyhush",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Lets agents read and edit .env files and dotfiles with every secret value masked.",
+    "repository": "https://github.com/Vasanth289/keyhush",
+    "website": "",
+    "packages": [
+      "pypi:keyhush"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T11:48:47.179766Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Vasanth289/keyhush"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

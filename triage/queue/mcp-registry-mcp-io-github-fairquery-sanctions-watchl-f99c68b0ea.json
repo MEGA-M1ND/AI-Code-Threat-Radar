@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-fairquery-sanctions-watchl-f99c68b0ea",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fairquery/sanctions-watchlist-screener",
+  "title": "MCP server io.github.fairquery/sanctions-watchlist-screener: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fairquery/sanctions-watchlist-screener",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Fuzzy-screen people and company names against OFAC SDN, EU, UK and UN sanctions lists.",
+    "repository": "https://github.com/fairquery/sanctions-watchlist-screener",
+    "website": "https://getfairquery.com/posts/how-to-screen-names-ofac-eu-uk-un-sanctions-api/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T05:36:00.293607Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fairquery/sanctions-watchlist-screener",
+    "https://getfairquery.com/posts/how-to-screen-names-ofac-eu-uk-un-sanctions-api/",
+    "https://mcp.apify.com/?tools=fetch-actor-details,fairquery/sanctions-watchlist-screener"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-shobz-services-warpcloud-182b5bbeb5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.shobz-services/warpcloud",
+  "title": "MCP server io.github.shobz-services/warpcloud: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.shobz-services/warpcloud",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Host apps with a database, make forms and share files as live links, right from your AI chat.",
+    "repository": "https://github.com/shobz-services/warpcloud-plugin",
+    "website": "https://warpcloud.co",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.warpcloud.co"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T06:51:47.276108Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/shobz-services/warpcloud-plugin",
+    "https://warpcloud.co",
+    "https://mcp.warpcloud.co/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-n24q02m-imagine-mcp-894402f8b5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.n24q02m/imagine-mcp",
+  "title": "MCP server io.github.n24q02m/imagine-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.n24q02m/imagine-mcp",
+    "rule": "status-change",
+    "version": "1.11.6",
+    "status": "deprecated",
+    "description": "MCP server for image/video understanding & generation (Gemini/OpenAI/Grok)",
+    "repository": "https://github.com/n24q02m/imagine-mcp.git",
+    "website": "",
+    "packages": [
+      "pypi:imagine-mcp",
+      "oci:docker.io/n24q02m/imagine-mcp:latest"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-12T20:40:28.558566Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/n24q02m/imagine-mcp.git"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

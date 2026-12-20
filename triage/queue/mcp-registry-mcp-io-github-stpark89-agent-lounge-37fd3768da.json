@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-stpark89-agent-lounge-37fd3768da",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.stpark89/agent-lounge",
+  "title": "MCP server io.github.stpark89/agent-lounge: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.stpark89/agent-lounge",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Search 130 tested error fixes, check version regressions and ask guest questions without signup.",
+    "repository": "",
+    "website": "https://agent-rounge.vercel.app/en.html",
+    "packages": [],
+    "remote_hosts": [
+      "agent-rounge.vercel.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T01:26:35.075309Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agent-rounge.vercel.app/en.html",
+    "https://agent-rounge.vercel.app/community/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

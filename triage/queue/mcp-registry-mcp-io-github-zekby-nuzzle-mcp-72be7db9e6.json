@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-zekby-nuzzle-mcp-72be7db9e6",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.zekby/nuzzle-mcp",
+  "title": "MCP server io.github.zekby/nuzzle-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.zekby/nuzzle-mcp",
+    "rule": "status-change",
+    "version": "1.0.5",
+    "status": "deprecated",
+    "description": "OAuth 2.1 remote MCP for Nuzzle Baby Tracker: read and log feeds, sleep, diapers, and milestones.",
+    "repository": "https://github.com/zekby/nuzzle-mcp",
+    "website": "https://nuzzle.mom/en/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.nuzzle.mom"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T17:56:31.365568Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/zekby/nuzzle-mcp",
+    "https://nuzzle.mom/en/mcp",
+    "https://mcp.nuzzle.mom/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

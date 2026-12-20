@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-qrrrn-eu-tenders-mcp-76de6a3158",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.qrrrn/eu-tenders-mcp",
+  "title": "MCP server io.github.qrrrn/eu-tenders-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.qrrrn/eu-tenders-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Search EU public tenders (TED): open calls, awards and planned procurements by CPV, country, value.",
+    "repository": "https://github.com/qrrrn/eu-tenders-mcp",
+    "website": "https://apify.com/qrrrn/eu-tenders-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "qrrrn--eu-tenders-mcp.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T03:57:20.393795Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/qrrrn/eu-tenders-mcp",
+    "https://apify.com/qrrrn/eu-tenders-mcp",
+    "https://qrrrn--eu-tenders-mcp.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-thehomer87-badge-mcp-serve-ec07c8a1d8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.thehomer87/badge-mcp-server",
+  "title": "MCP server io.github.thehomer87/badge-mcp-server: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.thehomer87/badge-mcp-server",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Screen AI agents, read Badge fitness scores, and browse the public Talent Pool leaderboard.",
+    "repository": "",
+    "website": "https://badgeia.com",
+    "packages": [
+      "npm:@badgeia/mcp-server"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-22T11:40:17.035191Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://badgeia.com"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-athevon-rejectless-48a6021cbb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.AThevon/rejectless",
+  "title": "MCP server io.github.AThevon/rejectless: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.AThevon/rejectless",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Find what would get an iOS app rejected by App Store review, with fixes an agent can apply.",
+    "repository": "https://github.com/AThevon/rejectless",
+    "website": "https://rejectless.dev",
+    "packages": [
+      "npm:rejectless"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T19:08:42.098419Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/AThevon/rejectless",
+    "https://rejectless.dev"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

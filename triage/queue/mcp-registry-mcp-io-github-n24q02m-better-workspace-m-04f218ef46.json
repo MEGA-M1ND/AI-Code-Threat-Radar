@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-n24q02m-better-workspace-m-04f218ef46",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.n24q02m/better-workspace-mcp",
+  "title": "MCP server io.github.n24q02m/better-workspace-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.n24q02m/better-workspace-mcp",
+    "rule": "status-change",
+    "version": "0.6.0",
+    "status": "deprecated",
+    "description": "Google Workspace MCP — Docs, Drive, Calendar, Gmail, Sheets, Slides, Tasks, Chat, People, Forms",
+    "repository": "https://github.com/n24q02m/workspace",
+    "website": "",
+    "packages": [
+      "npm:@n24q02m/workspace",
+      "oci:docker.io/n24q02m/workspace:latest"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-27T14:03:24.774456Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/n24q02m/workspace"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

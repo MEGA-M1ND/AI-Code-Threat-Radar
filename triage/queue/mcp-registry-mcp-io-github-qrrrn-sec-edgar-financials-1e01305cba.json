@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-qrrrn-sec-edgar-financials-1e01305cba",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.qrrrn/sec-edgar-financials-mcp",
+  "title": "MCP server io.github.qrrrn/sec-edgar-financials-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.qrrrn/sec-edgar-financials-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "US company financials as filed, 10-K/10-Q/8-K filings and full-text search from SEC EDGAR.",
+    "repository": "https://github.com/qrrrn/sec-edgar-financials-mcp",
+    "website": "https://apify.com/qrrrn/sec-edgar-financials-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "qrrrn--sec-edgar-financials-mcp.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T03:57:18.729083Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/qrrrn/sec-edgar-financials-mcp",
+    "https://apify.com/qrrrn/sec-edgar-financials-mcp",
+    "https://qrrrn--sec-edgar-financials-mcp.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

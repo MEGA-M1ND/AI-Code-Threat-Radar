@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-modelmarket-emporion-bf8e53a38c",
+  "source": "mcp-registry",
+  "key": "mcp:dev.modelmarket/emporion",
+  "title": "MCP server dev.modelmarket/emporion: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.modelmarket/emporion",
+    "rule": "status-change",
+    "version": "1.0.12",
+    "status": "deprecated",
+    "description": "Compliance and KYB checks: sanctions screening, EU VAT and EORI, company and LEI lookup. Free.",
+    "repository": "",
+    "website": "https://modelmarket.dev/tools/",
+    "packages": [],
+    "remote_hosts": [
+      "modelmarket.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-14T15:04:55.611215Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://modelmarket.dev/tools/",
+    "https://modelmarket.dev/tools/mcp/emporion"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

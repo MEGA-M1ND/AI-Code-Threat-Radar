@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-fairquery-website-contact--d461674f97",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fairquery/website-contact-company-enricher",
+  "title": "MCP server io.github.fairquery/website-contact-company-enricher: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fairquery/website-contact-company-enricher",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Domain to public business contacts: role emails, phones, socials, company name and address.",
+    "repository": "https://github.com/fairquery/website-contact-company-enricher",
+    "website": "https://getfairquery.com/posts/find-company-contact-email-phone-socials-from-domain/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T05:36:03.581111Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fairquery/website-contact-company-enricher",
+    "https://getfairquery.com/posts/find-company-contact-email-phone-socials-from-domain/",
+    "https://mcp.apify.com/?tools=fetch-actor-details,fairquery/website-contact-company-enricher"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

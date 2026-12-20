@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-tadween-tadween-165c26a6a0",
+  "source": "mcp-registry",
+  "key": "mcp:app.tadween/tadween",
+  "title": "MCP server app.tadween/tadween: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.tadween/tadween",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Tadween (tadween.app): social media scheduler with an AI agent. Schedule posts from any MCP client.",
+    "repository": "",
+    "website": "https://tadween.app",
+    "packages": [],
+    "remote_hosts": [
+      "studio.tadween.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T15:24:54.931462Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tadween.app",
+    "https://studio.tadween.app/mcp-oauth-dynamic"
+  ],
+  "discovered_at": "2026-12-20T12:34:55Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mertkayacs-reevesagents-d31f11edc8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mertkayacs/reevesagents",
+  "title": "MCP server io.github.mertkayacs/reevesagents: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mertkayacs/reevesagents",
+    "rule": "status-change",
+    "version": "2.8.0",
+    "status": "deprecated",
+    "description": "Spawn, read and steer AI coding CLIs (Claude Code, Codex, Kimi and more) in local tmux windows.",
+    "repository": "https://github.com/mertkayacs/reevesagents",
+    "website": "https://reevesagents.mertkayacs.com",
+    "packages": [
+      "npm:reevesagents"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T08:50:49.352219Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mertkayacs/reevesagents",
+    "https://reevesagents.mertkayacs.com"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

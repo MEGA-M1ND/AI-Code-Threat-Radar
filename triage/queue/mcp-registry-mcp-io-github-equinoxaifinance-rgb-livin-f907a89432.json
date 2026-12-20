@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-equinoxaifinance-rgb-livin-f907a89432",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.equinoxaifinance-rgb/living-stack",
+  "title": "MCP server io.github.equinoxaifinance-rgb/living-stack: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.equinoxaifinance-rgb/living-stack",
+    "rule": "status-change",
+    "version": "0.4.2",
+    "status": "deleted",
+    "description": "Save your coding agent's exact next step and load it after a restart. Free MCP server, no account.",
+    "repository": "https://github.com/equinoxaifinance-rgb/living-stack-community",
+    "website": "https://livingstack.steellantern.com",
+    "packages": [
+      "mcpb:https://github.com/equinoxaifinance-rgb/living-stack-community/releases/download/v0.4.1-beta.1/living-stack-community-0.4.1-beta.1.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-29T11:07:07.984412Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/equinoxaifinance-rgb/living-stack-community",
+    "https://livingstack.steellantern.com"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

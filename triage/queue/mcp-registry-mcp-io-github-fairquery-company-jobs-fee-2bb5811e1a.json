@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-fairquery-company-jobs-fee-2bb5811e1a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.fairquery/company-jobs-feed-mcp",
+  "title": "MCP server io.github.fairquery/company-jobs-feed-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.fairquery/company-jobs-feed-mcp",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deprecated",
+    "description": "Live jobs from company Greenhouse, Lever and Ashby boards with age, long-open and repost signals.",
+    "repository": "https://github.com/fairquery/company-jobs-feed",
+    "website": "https://getfairquery.com/posts/live-job-listings-api-greenhouse-lever-ashby/",
+    "packages": [
+      "npm:@fairquery/company-jobs-feed-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T22:42:11.563462Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/fairquery/company-jobs-feed",
+    "https://getfairquery.com/posts/live-job-listings-api-greenhouse-lever-ashby/"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

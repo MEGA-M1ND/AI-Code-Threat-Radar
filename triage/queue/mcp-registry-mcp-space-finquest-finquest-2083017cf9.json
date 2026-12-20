@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-space-finquest-finquest-2083017cf9",
+  "source": "mcp-registry",
+  "key": "mcp:space.finquest/finquest",
+  "title": "MCP server space.finquest/finquest: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "space.finquest/finquest",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Korean stocks & bonds: DART filings, segment trends, earnings drivers, dividends, prices, bonds.",
+    "repository": "",
+    "website": "https://mcp.finquest.space/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.finquest.space"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T05:14:07.861493Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.finquest.space/",
+    "https://mcp.finquest.space/public/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

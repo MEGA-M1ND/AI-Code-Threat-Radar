@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-d0gra-cvefeed-b690feccb7",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.d0gra/cvefeed",
+  "title": "MCP server io.github.d0gra/cvefeed: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.d0gra/cvefeed",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "CVEs merged from NVD, CISA KEV and GitHub, with exploit availability and AI-stack filters.",
+    "repository": "https://github.com/d0gra/CVEfeed",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "imphhoxdrcgmjnamstbi.supabase.co"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T18:34:16.54943Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/d0gra/CVEfeed",
+    "https://imphhoxdrcgmjnamstbi.supabase.co/functions/v1/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:57Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-me-miow-totalrevision-afd6741b31",
+  "source": "mcp-registry",
+  "key": "mcp:me.miow/totalrevision",
+  "title": "MCP server me.miow/totalrevision: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "me.miow/totalrevision",
+    "rule": "status-change",
+    "version": "4.0.0-20261219100446",
+    "status": "deleted",
+    "description": "total revision.",
+    "repository": "",
+    "website": "https://totalrevision.miow.me",
+    "packages": [],
+    "remote_hosts": [
+      "totalrevision.miow.me"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T10:04:46.884192Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://totalrevision.miow.me",
+    "https://totalrevision.miow.me/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:58Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-thaifishsashimicatalog-fish-mark-3fd9c867cf",
+  "source": "mcp-registry",
+  "key": "mcp:com.thaifishsashimicatalog/fish-market",
+  "title": "MCP server com.thaifishsashimicatalog/fish-market: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.thaifishsashimicatalog/fish-market",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deprecated",
+    "description": "Sashimi-grade flash-frozen fish from Thailand. Catalog, ordering, and on-chain traceability.",
+    "repository": "",
+    "website": "https://shop.gyotak.net",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gyotakuprotocol.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T03:55:00.713315Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://shop.gyotak.net",
+    "https://mcp.gyotakuprotocol.com/mcp"
+  ],
+  "discovered_at": "2026-12-20T12:34:56Z"
+}
