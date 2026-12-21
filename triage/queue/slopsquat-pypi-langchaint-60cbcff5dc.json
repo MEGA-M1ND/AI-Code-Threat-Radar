@@ -18,7 +18,7 @@
     "last_release": "2026-12-14T17:21:29.100054Z",
     "release_count": 73,
     "summary": "A provider-neutral Python client for LLM applications.",
-    "age_days": 155.9
+    "age_days": 157.0
   },
   "urls": [
     "https://pypi.org/project/langchaint/"

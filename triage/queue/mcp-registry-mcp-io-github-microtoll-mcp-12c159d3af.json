@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-microtoll-mcp-12c159d3af",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.microtoll/mcp",
+  "title": "MCP server io.github.microtoll/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.microtoll/mcp",
+    "rule": "status-change",
+    "version": "0.1.3",
+    "status": "deprecated",
+    "description": "Microtoll Engine in your coding tool: docs search and a scaffold for end-to-end-encrypted apps.",
+    "repository": "https://github.com/microtoll/engine",
+    "website": "https://microtoll.dev/for-agents.html",
+    "packages": [
+      "npm:@microtoll/mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-06T21:31:29.209783Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/microtoll/engine",
+    "https://microtoll.dev/for-agents.html"
+  ],
+  "discovered_at": "2026-12-21T15:44:00Z"
+}

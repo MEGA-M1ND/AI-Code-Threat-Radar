@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-plainrecordlabs-company-jobs-fee-b5bbe1ce4b",
+  "source": "mcp-registry",
+  "key": "mcp:com.plainrecordlabs/company-jobs-feed",
+  "title": "MCP server com.plainrecordlabs/company-jobs-feed: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.plainrecordlabs/company-jobs-feed",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Jobs by keyword. Workday is not read at the moment. Apify token needed. 0.0015 USD a job + start fee",
+    "repository": "",
+    "website": "https://apify.com/plainrecordlabs/company-jobs-feed",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-16T14:21:06.399268Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/plainrecordlabs/company-jobs-feed",
+    "https://mcp.apify.com/?tools=plainrecordlabs/company-jobs-feed"
+  ],
+  "discovered_at": "2026-12-21T15:43:55Z"
+}

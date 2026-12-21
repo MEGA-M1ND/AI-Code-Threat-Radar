@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-allgasnobrakes-agnb-8390cb24f5",
+  "source": "mcp-registry",
+  "key": "mcp:ai.allgasnobrakes/agnb",
+  "title": "MCP server ai.allgasnobrakes/agnb: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.allgasnobrakes/agnb",
+    "rule": "status-change",
+    "version": "2.34.1",
+    "status": "deprecated",
+    "description": "Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.",
+    "repository": "",
+    "website": "https://www.allgasnobrakes.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.allgasnobrakes.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T04:03:25.507579Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.allgasnobrakes.ai",
+    "https://mcp.allgasnobrakes.ai/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:54Z"
+}

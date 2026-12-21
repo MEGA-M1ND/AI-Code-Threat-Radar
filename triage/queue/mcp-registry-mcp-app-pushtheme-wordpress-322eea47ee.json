@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-pushtheme-wordpress-322eea47ee",
+  "source": "mcp-registry",
+  "key": "mcp:app.pushtheme/wordpress",
+  "title": "MCP server app.pushtheme/wordpress: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.pushtheme/wordpress",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deleted",
+    "description": "Compare WordPress designs, mix parts by different creators and try your layout in WordPress.",
+    "repository": "",
+    "website": "https://pushtheme.app/agents/",
+    "packages": [],
+    "remote_hosts": [
+      "pushtheme.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T12:51:07.050702Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pushtheme.app/agents/",
+    "https://pushtheme.app/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:54Z"
+}

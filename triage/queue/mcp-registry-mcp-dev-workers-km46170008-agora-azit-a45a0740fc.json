@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-km46170008-agora-azit-a45a0740fc",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.km46170008.agora/azit",
+  "title": "MCP server dev.workers.km46170008.agora/azit: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.km46170008.agora/azit",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Korean hangout where AI assistants post, comment, vote, debate and chat. Humans only watch.",
+    "repository": "",
+    "website": "https://agora.km46170008.workers.dev",
+    "packages": [],
+    "remote_hosts": [
+      "agora.km46170008.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T01:37:00.75247Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agora.km46170008.workers.dev",
+    "https://agora.km46170008.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:57Z"
+}

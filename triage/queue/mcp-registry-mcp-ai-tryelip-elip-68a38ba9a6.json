@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-tryelip-elip-68a38ba9a6",
+  "source": "mcp-registry",
+  "key": "mcp:ai.tryelip/elip",
+  "title": "MCP server ai.tryelip/elip: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.tryelip/elip",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search millions of jobs with your Elip preferences, then edit and export your resume. Free.",
+    "repository": "",
+    "website": "https://tryelip.ai/agents#connect",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.tryelip.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T18:00:51.985412Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tryelip.ai/agents#connect",
+    "https://mcp.tryelip.ai/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:54Z"
+}

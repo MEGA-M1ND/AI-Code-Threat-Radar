@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-lastlight-world-captain--6e016d21d9",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.lastlight-world.captain/web-tool-builder",
+  "title": "MCP server dev.workers.lastlight-world.captain/web-tool-builder: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.lastlight-world.captain/web-tool-builder",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Ask an AI to build you a small web tool. Try it first, pay about $5 only to keep it.",
+    "repository": "",
+    "website": "https://captain.lastlight-world.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "captain.lastlight-world.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T07:08:57.833087Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://captain.lastlight-world.workers.dev/",
+    "https://captain.lastlight-world.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:57Z"
+}

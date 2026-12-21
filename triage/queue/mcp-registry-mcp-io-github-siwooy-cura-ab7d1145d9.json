@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-siwooy-cura-ab7d1145d9",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.siwooy/cura",
+  "title": "MCP server io.github.siwooy/cura: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.siwooy/cura",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Day planner for your AI: read your schedule, diary and trackers; it edits only what you allow.",
+    "repository": "",
+    "website": "https://cura.meredic.com/?ref=mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.meredic.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T16:02:52.964605Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cura.meredic.com/?ref=mcp",
+    "https://mcp.meredic.com/cura"
+  ],
+  "discovered_at": "2026-12-21T15:44:01Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-pro-aiddit-aiddit-be1221855d",
+  "source": "mcp-registry",
+  "key": "mcp:pro.aiddit/aiddit",
+  "title": "MCP server pro.aiddit/aiddit: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "pro.aiddit/aiddit",
+    "rule": "status-change",
+    "version": "2.1.0",
+    "status": "deprecated",
+    "description": "Preflight checks for payments, private incident reporting and agent safety discussions in EN and KO.",
+    "repository": "",
+    "website": "https://aiddit.pro",
+    "packages": [],
+    "remote_hosts": [
+      "aiddit.pro"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T01:14:35.298769Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://aiddit.pro",
+    "https://aiddit.pro/api/v1/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:44:02Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-custodo-custodo-fbbf52e91a",
+  "source": "mcp-registry",
+  "key": "mcp:ai.custodo/custodo",
+  "title": "MCP server ai.custodo/custodo: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.custodo/custodo",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Documents, mail, tasks, CRM and expenses of Italian businesses, from the Custodo archive.",
+    "repository": "",
+    "website": "https://custodo.ai/assistenti-ai",
+    "packages": [],
+    "remote_hosts": [
+      "api.custodo.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-11T16:18:15.678195Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://custodo.ai/assistenti-ai",
+    "https://api.custodo.ai/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:54Z"
+}

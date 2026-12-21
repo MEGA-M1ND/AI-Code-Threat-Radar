@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-io-github-lalitkumarjangid-cresca-mc-e5ff9921fb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.lalitkumarjangid/cresca-mcp",
+  "title": "MCP server io.github.lalitkumarjangid/cresca-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.lalitkumarjangid/cresca-mcp",
+    "rule": "status-change",
+    "version": "0.4.2",
+    "status": "deprecated",
+    "description": "Send transactional email, check delivery, manage email templates and images from your AI assistant.",
+    "repository": "",
+    "website": "https://www.cresca.xyz/mcp",
+    "packages": [
+      "npm:@crescadotxyz/mcp"
+    ],
+    "remote_hosts": [
+      "mcp.cresca.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T14:42:05.954217Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.cresca.xyz/mcp",
+    "https://mcp.cresca.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:44:00Z"
+}

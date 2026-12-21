@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-provared-mcp-executor-710090c354",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.provared/mcp-executor",
+  "title": "MCP server io.github.provared/mcp-executor: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.provared/mcp-executor",
+    "rule": "status-change",
+    "version": "0.9.0",
+    "status": "deprecated",
+    "description": "Checks each tool call against a passkey-signed permission, then writes a countersigned receipt.",
+    "repository": "https://github.com/provared/provared",
+    "website": "https://prova.red",
+    "packages": [
+      "npm:provared-mcp-executor"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-12T13:11:04.737039Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/provared/provared",
+    "https://prova.red"
+  ],
+  "discovered_at": "2026-12-21T15:44:00Z"
+}

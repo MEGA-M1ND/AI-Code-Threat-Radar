@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-microtoll-pqc-scan-9f124cbae1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.microtoll/pqc-scan",
+  "title": "MCP server io.github.microtoll/pqc-scan: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.microtoll/pqc-scan",
+    "rule": "status-change",
+    "version": "0.3.3",
+    "status": "deprecated",
+    "description": "The cryptography a JavaScript or TypeScript codebase uses, and which a quantum computer would break.",
+    "repository": "https://github.com/microtoll/pqc-scan",
+    "website": "https://github.com/microtoll/pqc-scan#readme",
+    "packages": [
+      "npm:@microtoll/pqc-scan"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-06T22:00:05.873895Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/microtoll/pqc-scan",
+    "https://github.com/microtoll/pqc-scan#readme"
+  ],
+  "discovered_at": "2026-12-21T15:44:00Z"
+}

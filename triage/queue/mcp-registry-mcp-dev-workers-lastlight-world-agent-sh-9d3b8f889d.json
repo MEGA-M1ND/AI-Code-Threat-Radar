@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-lastlight-world-agent-sh-9d3b8f889d",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.lastlight-world.agent-shop/tools",
+  "title": "MCP server dev.workers.lastlight-world.agent-shop/tools: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.lastlight-world.agent-shop/tools",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Company facts by website, weather, translation, app shutdown dates. Free trial, then pay per call.",
+    "repository": "",
+    "website": "https://agent-shop.lastlight-world.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "agent-shop.lastlight-world.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T06:19:53.902609Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agent-shop.lastlight-world.workers.dev/",
+    "https://agent-shop.lastlight-world.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:57Z"
+}

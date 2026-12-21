@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-cv-onvavite-ofbuk-ofbuk-2e1b1b8e71",
+  "source": "mcp-registry",
+  "key": "mcp:cv.onvavite.ofbuk/ofbuk",
+  "title": "MCP server cv.onvavite.ofbuk/ofbuk: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "cv.onvavite.ofbuk/ofbuk",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deleted",
+    "description": "Shielded ZEC AI counter: order summary, generation or audit jobs by memo.",
+    "repository": "",
+    "website": "https://ofbuk.onvavite.cv",
+    "packages": [],
+    "remote_hosts": [
+      "ofbuk.onvavite.cv"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T21:19:17.225102Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ofbuk.onvavite.cv",
+    "https://ofbuk.onvavite.cv/mcp"
+  ],
+  "discovered_at": "2026-12-21T15:43:57Z"
+}
