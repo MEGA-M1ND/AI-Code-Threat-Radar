@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-loans-yacht-yacht-loans-a69c62126e",
+  "source": "mcp-registry",
+  "key": "mcp:loans.yacht/yacht-loans",
+  "title": "MCP server loans.yacht/yacht-loans: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "loans.yacht/yacht-loans",
+    "rule": "status-change",
+    "version": "1.2026.1101.1",
+    "status": "deleted",
+    "description": "Boat and yacht loan payments with balloon, tax and insurance; state boat tax; lender terms.",
+    "repository": "",
+    "website": "https://yacht.loans/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "yacht.loans"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T22:13:17.752672Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://yacht.loans/developers/",
+    "https://yacht.loans/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:45Z"
+}

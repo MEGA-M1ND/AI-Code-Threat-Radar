@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-agilegrowthlabs-agency-capacity-4e6dc4fd50",
+  "source": "mcp-registry",
+  "key": "mcp:com.agilegrowthlabs/agency-capacity",
+  "title": "MCP server com.agilegrowthlabs/agency-capacity: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.agilegrowthlabs/agency-capacity",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Capacity benchmarks, capacity math and Portable Delivery Intelligence for marketing agencies.",
+    "repository": "",
+    "website": "https://agilegrowthlabs.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "connect.agilegrowthlabs.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T02:38:44.156318Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agilegrowthlabs.com/mcp",
+    "https://connect.agilegrowthlabs.com/capacity"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

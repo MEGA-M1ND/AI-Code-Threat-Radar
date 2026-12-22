@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-xyz-topxai-api-models-4536e66699",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.topxai.api/models",
+  "title": "MCP server xyz.topxai.api/models: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.topxai.api/models",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Ask Claude, GPT, Grok, GLM, Kimi or DeepSeek from your client; token price plus a $0.001 call fee.",
+    "repository": "",
+    "website": "https://api.topxai.xyz/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.topxai.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-13T02:26:06.650343Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://api.topxai.xyz/mcp",
+    "https://api.topxai.xyz/mcp/models"
+  ],
+  "discovered_at": "2026-12-22T14:18:46Z"
+}

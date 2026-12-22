@@ -1,0 +1,37 @@
+{
+  "id": "mcp-registry-mcp-io-github-sendmux-sendmux-mcp-d0bb444b94",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Sendmux/sendmux-mcp",
+  "title": "MCP server io.github.Sendmux/sendmux-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Sendmux/sendmux-mcp",
+    "rule": "status-change",
+    "version": "2.2.0",
+    "status": "deprecated",
+    "description": "AI email inbox and sending tools with attachments, search, live events, and webhooks.",
+    "repository": "https://github.com/Sendmux/sendmux-sdk",
+    "website": "https://sendmux.ai/docs/guides/mcp",
+    "packages": [
+      "npm:sendmux-mcp",
+      "pypi:sendmux-mcp"
+    ],
+    "remote_hosts": [
+      "mcp.sendmux.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-02T04:31:42.633901Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Sendmux/sendmux-sdk",
+    "https://sendmux.ai/docs/guides/mcp",
+    "https://mcp.sendmux.ai/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:44Z"
+}

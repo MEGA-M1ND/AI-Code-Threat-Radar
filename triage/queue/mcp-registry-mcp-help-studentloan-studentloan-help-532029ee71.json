@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-help-studentloan-studentloan-help-532029ee71",
+  "source": "mcp-registry",
+  "key": "mcp:help.studentloan/studentloan-help",
+  "title": "MCP server help.studentloan/studentloan-help: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "help.studentloan/studentloan-help",
+    "rule": "status-change",
+    "version": "1.2026.1101.1",
+    "status": "deleted",
+    "description": "Federal student loan repayment estimates: RAP, IBR, Standard, Tiered Standard, PSLF, refinance.",
+    "repository": "",
+    "website": "https://studentloan.help/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "studentloan.help"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T22:13:02.208042Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://studentloan.help/developers/",
+    "https://studentloan.help/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:43Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-agentapihub-twitter-x-tweets-tren-a94875c28d",
+  "source": "mcp-registry",
+  "key": "mcp:ai.agentapihub/twitter-x-tweets-trending-topics-search-mcp",
+  "title": "MCP server ai.agentapihub/twitter-x-tweets-trending-topics-search-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.agentapihub/twitter-x-tweets-trending-topics-search-mcp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Service permanently discontinued (HTTP 410 Gone).",
+    "repository": "",
+    "website": "https://agentapihub.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.agentapihub.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T18:27:34.242148Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agentapihub.ai",
+    "https://mcp.agentapihub.ai/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:41Z"
+}

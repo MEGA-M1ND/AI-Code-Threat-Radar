@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-justiceua-france-company-c-9e29081e44",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.JusticeUA/france-company-check",
+  "title": "MCP server io.github.JusticeUA/france-company-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.JusticeUA/france-company-check",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deleted",
+    "description": "France company checks by SIREN: status, insolvency, LEI, sanctions, public contracts (DECP and TED).",
+    "repository": "",
+    "website": "https://apify.com/kyb-data/france-company-check",
+    "packages": [],
+    "remote_hosts": [
+      "kyb-data--france-company-check.apify.actor"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-14T01:11:30.050072Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/kyb-data/france-company-check",
+    "https://kyb-data--france-company-check.apify.actor/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:44Z"
+}

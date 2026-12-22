@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-agentapigate-twitter-x-tweets-tre-4ab8abf3b6",
+  "source": "mcp-registry",
+  "key": "mcp:ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
+  "title": "MCP server ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.agentapigate/twitter-x-tweets-trending-topics-search-mcp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Service permanently discontinued (HTTP 410 Gone).",
+    "repository": "",
+    "website": "https://agentapigate.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.agentapigate.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T18:27:22.705315Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agentapigate.ai",
+    "https://mcp.agentapigate.ai/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:41Z"
+}

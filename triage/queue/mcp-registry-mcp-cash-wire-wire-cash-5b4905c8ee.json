@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-cash-wire-wire-cash-5b4905c8ee",
+  "source": "mcp-registry",
+  "key": "mcp:cash.wire/wire-cash",
+  "title": "MCP server cash.wire/wire-cash: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "cash.wire/wire-cash",
+    "rule": "status-change",
+    "version": "1.2026.1101.1",
+    "status": "deleted",
+    "description": "US bank wire fees, cutoff times and the cheapest ways to send money to Mexico, India, Philippines.",
+    "repository": "",
+    "website": "https://wire.cash/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "wire.cash"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T22:13:10.562157Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://wire.cash/developers/",
+    "https://wire.cash/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

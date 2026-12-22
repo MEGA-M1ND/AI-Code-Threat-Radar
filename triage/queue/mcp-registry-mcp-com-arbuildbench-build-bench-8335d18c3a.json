@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-arbuildbench-build-bench-8335d18c3a",
+  "source": "mcp-registry",
+  "key": "mcp:com.arbuildbench/build-bench",
+  "title": "MCP server com.arbuildbench/build-bench: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.arbuildbench/build-bench",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Plan AR-15 builds: search parts, check fit, price a build, factory rifle upgrades, deer rules",
+    "repository": "",
+    "website": "https://arbuildbench.com/for-ai/",
+    "packages": [],
+    "remote_hosts": [
+      "arbuildbench.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T18:35:31.110221Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://arbuildbench.com/for-ai/",
+    "https://arbuildbench.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

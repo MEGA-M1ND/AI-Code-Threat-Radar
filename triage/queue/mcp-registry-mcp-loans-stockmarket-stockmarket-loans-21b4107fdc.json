@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-loans-stockmarket-stockmarket-loans-21b4107fdc",
+  "source": "mcp-registry",
+  "key": "mcp:loans.stockmarket/stockmarket-loans",
+  "title": "MCP server loans.stockmarket/stockmarket-loans: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "loans.stockmarket/stockmarket-loans",
+    "rule": "status-change",
+    "version": "1.2026.1101.1",
+    "status": "deleted",
+    "description": "Published US broker margin rates by tier, ranked at any balance, with borrowing-cost math.",
+    "repository": "",
+    "website": "https://stockmarket.loans/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "stockmarket.loans"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T22:12:44.314942Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://stockmarket.loans/developers/",
+    "https://stockmarket.loans/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:45Z"
+}

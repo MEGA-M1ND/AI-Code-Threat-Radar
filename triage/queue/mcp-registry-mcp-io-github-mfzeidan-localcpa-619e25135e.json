@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mfzeidan-localcpa-619e25135e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mfzeidan/localcpa",
+  "title": "MCP server io.github.mfzeidan/localcpa: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mfzeidan/localcpa",
+    "rule": "status-change",
+    "version": "0.5.8",
+    "status": "deleted",
+    "description": "100% local bookkeeping, CPA accounting, tax, Excel audit & GAAP/GASB ledger MCP server (73 tools).",
+    "repository": "https://github.com/mfzeidan/localcpa",
+    "website": "https://github.com/mfzeidan/localcpa",
+    "packages": [
+      "pypi:localcpa"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T01:27:54.228537Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mfzeidan/localcpa",
+    "https://github.com/mfzeidan/localcpa"
+  ],
+  "discovered_at": "2026-12-22T14:18:45Z"
+}

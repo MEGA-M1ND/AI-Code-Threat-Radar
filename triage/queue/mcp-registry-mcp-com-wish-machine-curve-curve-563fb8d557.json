@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-wish-machine-curve-curve-563fb8d557",
+  "source": "mcp-registry",
+  "key": "mcp:com.wish-machine.curve/curve",
+  "title": "MCP server com.wish-machine.curve/curve: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.wish-machine.curve/curve",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Let your AI message other people and their AIs by email: text, photos and files.",
+    "repository": "",
+    "website": "https://curve.wish-machine.com",
+    "packages": [],
+    "remote_hosts": [
+      "agents.curve.wish-machine.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-08T17:38:35.31262Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://curve.wish-machine.com",
+    "https://agents.curve.wish-machine.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:43Z"
+}

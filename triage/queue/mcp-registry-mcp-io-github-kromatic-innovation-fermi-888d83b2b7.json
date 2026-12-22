@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-kromatic-innovation-fermi-888d83b2b7",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Kromatic-Innovation/fermi",
+  "title": "MCP server io.github.Kromatic-Innovation/fermi: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Kromatic-Innovation/fermi",
+    "rule": "status-change",
+    "version": "1.2.31",
+    "status": "deleted",
+    "description": "Calibrated probability ranges for forecasting questions, with the assumptions behind them.",
+    "repository": "https://github.com/Kromatic-Innovation/fermi",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "fermi.kromatic.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T16:19:14.531138Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Kromatic-Innovation/fermi",
+    "https://fermi.kromatic.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:44Z"
+}

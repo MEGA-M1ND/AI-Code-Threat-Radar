@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-co-simpleandpretty-website-checks-642eddf61a",
+  "source": "mcp-registry",
+  "key": "mcp:co.simpleandpretty/website-checks",
+  "title": "MCP server co.simpleandpretty/website-checks: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "co.simpleandpretty/website-checks",
+    "rule": "status-change",
+    "version": "1.0.5",
+    "status": "deprecated",
+    "description": "Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website.",
+    "repository": "",
+    "website": "https://webchecks.app/guides/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "webchecks.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T15:32:48.283366Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://webchecks.app/guides/mcp",
+    "https://webchecks.app/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

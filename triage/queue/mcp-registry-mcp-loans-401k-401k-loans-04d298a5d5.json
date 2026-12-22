@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-loans-401k-401k-loans-04d298a5d5",
+  "source": "mcp-registry",
+  "key": "mcp:loans.401k/401k-loans",
+  "title": "MCP server loans.401k/401k-loans: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "loans.401k/401k-loans",
+    "rule": "status-change",
+    "version": "1.2026.1101.1",
+    "status": "deleted",
+    "description": "401(k) loan true cost, loan vs. withdrawal vs. personal loan vs. HELOC, early withdrawal tax.",
+    "repository": "",
+    "website": "https://401k.loans/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "401k.loans"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T22:10:27.712605Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://401k.loans/developers/",
+    "https://401k.loans/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:45Z"
+}

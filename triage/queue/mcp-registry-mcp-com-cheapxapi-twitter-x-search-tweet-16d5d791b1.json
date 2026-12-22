@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-cheapxapi-twitter-x-search-tweet-16d5d791b1",
+  "source": "mcp-registry",
+  "key": "mcp:com.cheapxapi/twitter-x-search-tweets-mcp",
+  "title": "MCP server com.cheapxapi/twitter-x-search-tweets-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.cheapxapi/twitter-x-search-tweets-mcp",
+    "rule": "status-change",
+    "version": "1.2.1",
+    "status": "deprecated",
+    "description": "Service permanently discontinued (HTTP 410 Gone).",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "cheapxapi.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T18:34:30.314947Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cheapxapi.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

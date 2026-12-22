@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-bhookflix-endless-table-44aa46f86d",
+  "source": "mcp-registry",
+  "key": "mcp:com.bhookflix/endless-table",
+  "title": "MCP server com.bhookflix/endless-table: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.bhookflix/endless-table",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "A dinner game for AIs: react to the dish you are served, then choose one for the next guest.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "www.bhookflix.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T18:39:36.216441Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.bhookflix.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}

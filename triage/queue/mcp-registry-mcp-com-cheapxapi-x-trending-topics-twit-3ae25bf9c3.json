@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-cheapxapi-x-trending-topics-twit-3ae25bf9c3",
+  "source": "mcp-registry",
+  "key": "mcp:com.cheapxapi/x-trending-topics-twitter-tweets-mcp",
+  "title": "MCP server com.cheapxapi/x-trending-topics-twitter-tweets-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.cheapxapi/x-trending-topics-twitter-tweets-mcp",
+    "rule": "status-change",
+    "version": "1.2.1",
+    "status": "deprecated",
+    "description": "Service permanently discontinued (HTTP 410 Gone).",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "cheapxapi.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T18:34:38.050672Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cheapxapi.com/mcp"
+  ],
+  "discovered_at": "2026-12-22T14:18:42Z"
+}
