@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-coiflags-coiflags-fd5974911e",
+  "source": "mcp-registry",
+  "key": "mcp:com.coiflags/coiflags",
+  "title": "MCP server com.coiflags/coiflags: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.coiflags/coiflags",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Track vendor certificates of insurance (ACORD 25): coverage gaps, expiry dates, requirements.",
+    "repository": "",
+    "website": "https://coiflags.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "coiflags.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T08:40:54.348606Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://coiflags.com/agents",
+    "https://coiflags.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

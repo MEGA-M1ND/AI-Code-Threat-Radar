@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-codes-moa-moa-5a59af3f5b",
+  "source": "mcp-registry",
+  "key": "mcp:codes.moa/moa",
+  "title": "MCP server codes.moa/moa: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "codes.moa/moa",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Your moa meeting notes and transcripts: decisions, to-dos, who said what, and the wiki.",
+    "repository": "",
+    "website": "https://moa.codes/connect",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.moa.codes"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T07:19:48.04156Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://moa.codes/connect",
+    "https://mcp.moa.codes"
+  ],
+  "discovered_at": "2026-12-23T13:59:37Z"
+}

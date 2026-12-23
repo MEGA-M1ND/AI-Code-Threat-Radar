@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-flight-mcp-flight-search-6f8b6bdf4b",
+  "source": "mcp-registry",
+  "key": "mcp:com.flight-mcp/flight-search",
+  "title": "MCP server com.flight-mcp/flight-search: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.flight-mcp/flight-search",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Search and compare flight offers through a cache-aware Streamable HTTP MCP server for AI agents.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "flight-mcp.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-25T11:55:51.486968Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://flight-mcp.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

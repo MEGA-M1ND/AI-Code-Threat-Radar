@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-im-starport-gps-jamming-monitor-8dd427b0ab",
+  "source": "mcp-registry",
+  "key": "mcp:im.starport/gps-jamming-monitor",
+  "title": "MCP server im.starport/gps-jamming-monitor: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "im.starport/gps-jamming-monitor",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Where aircraft report GPS (GNSS) jamming and spoofing, by region, from open ADS-B data",
+    "repository": "",
+    "website": "https://starport.im/data/api",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T06:17:33.829836Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://starport.im/data/api",
+    "https://mcp.apify.com/?tools=starport/gps-jamming-spoofing-monitor"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

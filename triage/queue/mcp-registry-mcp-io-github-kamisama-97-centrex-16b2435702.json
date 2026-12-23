@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-kamisama-97-centrex-16b2435702",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.KamiSama-97/centrex",
+  "title": "MCP server io.github.KamiSama-97/centrex: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.KamiSama-97/centrex",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deprecated",
+    "description": "MCP server for Genesys Cloud™: Claude, Copilot and other AI assistants read and safely change an org",
+    "repository": "https://github.com/KamiSama-97/centrex-docs",
+    "website": "https://goateddev.com/centrex/",
+    "packages": [
+      "npm:centrex"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T14:49:40.394124Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/KamiSama-97/centrex-docs",
+    "https://goateddev.com/centrex/"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

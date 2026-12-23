@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-ozanmutlu-gitlab-docs-74c03c0ca3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ozanmutlu/gitlab-docs",
+  "title": "MCP server io.github.ozanmutlu/gitlab-docs: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ozanmutlu/gitlab-docs",
+    "rule": "status-change",
+    "version": "1.1.21",
+    "status": "deleted",
+    "description": "Search and browse 2,900+ official GitLab documentation pages via MCP",
+    "repository": "https://github.com/ozanmutlu/Gitlab-Docs-MCP",
+    "website": "",
+    "packages": [
+      "npm:gitlab-docs-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T12:21:08.448038Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ozanmutlu/Gitlab-Docs-MCP"
+  ],
+  "discovered_at": "2026-12-23T13:59:42Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-hazcomrelay-hazcomrelay-3c307aef86",
+  "source": "mcp-registry",
+  "key": "mcp:com.hazcomrelay/hazcomrelay",
+  "title": "MCP server com.hazcomrelay/hazcomrelay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.hazcomrelay/hazcomrelay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "OSHA HazCom SDS binder: GHS lookup by CAS, SDS PDFs read into phone cards, QR shop-floor station.",
+    "repository": "",
+    "website": "https://hazcomrelay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "hazcomrelay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T08:43:30.72506Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hazcomrelay.com/agents",
+    "https://hazcomrelay.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

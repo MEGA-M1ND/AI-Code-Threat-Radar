@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-withicarus-icarus-311b21472e",
+  "source": "mcp-registry",
+  "key": "mcp:com.withicarus/icarus",
+  "title": "MCP server com.withicarus/icarus: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.withicarus/icarus",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deprecated",
+    "description": "Make any photo or video you can describe, right from Claude.",
+    "repository": "",
+    "website": "https://withicarus.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "withicarus.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-27T15:40:57.305387Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://withicarus.com/mcp",
+    "https://withicarus.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

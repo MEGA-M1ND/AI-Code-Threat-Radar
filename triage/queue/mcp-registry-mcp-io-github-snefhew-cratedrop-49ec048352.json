@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-snefhew-cratedrop-49ec048352",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.snefhew/cratedrop",
+  "title": "MCP server io.github.snefhew/cratedrop: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.snefhew/cratedrop",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Dig random Discogs records by genre, style, decade and country, each with a link that plays it.",
+    "repository": "",
+    "website": "https://www.cratedrop.app",
+    "packages": [],
+    "remote_hosts": [
+      "www.cratedrop.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-02T03:05:16.387325Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.cratedrop.app",
+    "https://www.cratedrop.app/api/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:43Z"
+}

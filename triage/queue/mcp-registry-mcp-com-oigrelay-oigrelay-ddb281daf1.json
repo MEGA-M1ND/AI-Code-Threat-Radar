@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-oigrelay-oigrelay-ddb281daf1",
+  "source": "mcp-registry",
+  "key": "mcp:com.oigrelay/oigrelay",
+  "title": "MCP server com.oigrelay/oigrelay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.oigrelay/oigrelay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Screen healthcare staff and vendors against HHS OIG LEIE and SAM.gov federal exclusion lists.",
+    "repository": "",
+    "website": "https://oigrelay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "oigrelay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T12:22:09.183436Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://oigrelay.com/agents",
+    "https://oigrelay.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

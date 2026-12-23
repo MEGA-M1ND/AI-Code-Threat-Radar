@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-eloragrid-elora-88f1e2f196",
+  "source": "mcp-registry",
+  "key": "mcp:ai.eloragrid/elora",
+  "title": "MCP server ai.eloragrid/elora: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.eloragrid/elora",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "AI electrical drafting: create and edit 2D/3D drawings. Find equipment CAD, datasheets and manuals.",
+    "repository": "",
+    "website": "https://mcp.eloragrid.ai/docs",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.eloragrid.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T20:27:32.008695Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.eloragrid.ai/docs",
+    "https://mcp.eloragrid.ai/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:37Z"
+}

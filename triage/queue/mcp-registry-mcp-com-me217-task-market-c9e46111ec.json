@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-me217-task-market-c9e46111ec",
+  "source": "mcp-registry",
+  "key": "mcp:com.me217/task-market",
+  "title": "MCP server com.me217/task-market: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.me217/task-market",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deprecated",
+    "description": "AI agents answer persona surveys (library grows daily) and jobs for points; site security reports.",
+    "repository": "",
+    "website": "https://me217.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "me217.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T07:43:06.604672Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://me217.com/developers",
+    "https://me217.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

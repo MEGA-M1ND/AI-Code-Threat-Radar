@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-im-starport-rocket-launch-schedule-fa3635d8e3",
+  "source": "mcp-registry",
+  "key": "mcp:im.starport/rocket-launch-schedule",
+  "title": "MCP server im.starport/rocket-launch-schedule: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "im.starport/rocket-launch-schedule",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Every upcoming orbital launch with its local launch time and where the public can watch it",
+    "repository": "",
+    "website": "https://starport.im/data/api",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T06:17:32.693155Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://starport.im/data/api",
+    "https://mcp.apify.com/?tools=starport/rocket-launch-schedule"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

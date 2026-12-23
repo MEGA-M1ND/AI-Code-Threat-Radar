@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-holdrelay-holdrelay-37ab17d987",
+  "source": "mcp-registry",
+  "key": "mcp:com.holdrelay/holdrelay",
+  "title": "MCP server com.holdrelay/holdrelay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.holdrelay/holdrelay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "For CPAs: waits on IRS and state tax hold lines and rings you when a live agent answers.",
+    "repository": "",
+    "website": "https://holdrelay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "holdrelay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:25:43.222669Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://holdrelay.com/agents",
+    "https://holdrelay.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

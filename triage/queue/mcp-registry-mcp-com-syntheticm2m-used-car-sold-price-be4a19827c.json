@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-syntheticm2m-used-car-sold-price-be4a19827c",
+  "source": "mcp-registry",
+  "key": "mcp:com.syntheticm2m.used-car-sold-prices/soldboard",
+  "title": "MCP server com.syntheticm2m.used-car-sold-prices/soldboard: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.syntheticm2m.used-car-sold-prices/soldboard",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Real used-car sold prices and used-car loan rates by credit score band. Read-only, no sign-in.",
+    "repository": "",
+    "website": "https://used-car-sold-prices.syntheticm2m.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "used-car-sold-prices.syntheticm2m.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-24T16:52:41.366788Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://used-car-sold-prices.syntheticm2m.com/agents",
+    "https://used-car-sold-prices.syntheticm2m.com/agent/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

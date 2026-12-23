@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-everytranscript-mcp-601db46656",
+  "source": "mcp-registry",
+  "key": "mcp:com.everytranscript/mcp",
+  "title": "MCP server com.everytranscript/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.everytranscript/mcp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Video transcripts from 16 platforms, including Douyin, Kuaishou, Bilibili and Xiaohongshu.",
+    "repository": "",
+    "website": "https://everytranscript.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "everytranscript.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T08:16:57.229474Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://everytranscript.com/mcp",
+    "https://everytranscript.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

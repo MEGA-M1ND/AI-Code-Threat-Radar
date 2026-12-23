@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-chaserelay-chaserelay-7e70ee80b9",
+  "source": "mcp-registry",
+  "key": "mcp:com.chaserelay/chaserelay",
+  "title": "MCP server com.chaserelay/chaserelay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.chaserelay/chaserelay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Xero invoice payment reminders by SMS from your own Twilio number, with dry-run previews.",
+    "repository": "",
+    "website": "https://chaserelay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "chaserelay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:23:57.678331Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://chaserelay.com/agents",
+    "https://chaserelay.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

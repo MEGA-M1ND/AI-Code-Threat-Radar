@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-dutydiff-dutydiff-8ea8e9a69d",
+  "source": "mcp-registry",
+  "key": "mcp:com.dutydiff/dutydiff",
+  "title": "MCP server com.dutydiff/dutydiff: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.dutydiff/dutydiff",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "US HTS duty lookup: stacked duty by origin (Section 301, IEEPA, 232) and rate-change alerts.",
+    "repository": "",
+    "website": "https://dutydiff.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "dutydiff.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:24:32.51906Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dutydiff.com/agents",
+    "https://dutydiff.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

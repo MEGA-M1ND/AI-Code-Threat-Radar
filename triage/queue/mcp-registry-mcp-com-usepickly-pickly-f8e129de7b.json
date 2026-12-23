@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-usepickly-pickly-f8e129de7b",
+  "source": "mcp-registry",
+  "key": "mcp:com.usepickly/pickly",
+  "title": "MCP server com.usepickly/pickly: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.usepickly/pickly",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Make group polls from a chat and check who's winning. Voters need no account.",
+    "repository": "",
+    "website": "https://usepickly.com/claude",
+    "packages": [],
+    "remote_hosts": [
+      "usepickly.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T18:32:03.312378Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://usepickly.com/claude",
+    "https://usepickly.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

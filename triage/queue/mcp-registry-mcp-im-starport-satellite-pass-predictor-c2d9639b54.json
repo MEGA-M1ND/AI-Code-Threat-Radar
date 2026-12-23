@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-im-starport-satellite-pass-predictor-c2d9639b54",
+  "source": "mcp-registry",
+  "key": "mcp:im.starport/satellite-pass-predictor",
+  "title": "MCP server im.starport/satellite-pass-predictor: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "im.starport/satellite-pass-predictor",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "When the ISS, Starlink and 16,000 satellites can be seen from a place, with predicted brightness",
+    "repository": "",
+    "website": "https://starport.im/data/api",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T06:17:32.151275Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://starport.im/data/api",
+    "https://mcp.apify.com/?tools=starport/satellite-pass-predictor"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

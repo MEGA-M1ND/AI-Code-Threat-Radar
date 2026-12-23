@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-im-starport-satellite-outage-tracker-993fadec50",
+  "source": "mcp-registry",
+  "key": "mcp:im.starport/satellite-outage-tracker",
+  "title": "MCP server im.starport/satellite-outage-tracker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "im.starport/satellite-outage-tracker",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Sourced record of satellite service outages, government cut-offs, jamming and spoofing since 2014",
+    "repository": "",
+    "website": "https://starport.im/data/api",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T06:17:34.339262Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://starport.im/data/api",
+    "https://mcp.apify.com/?tools=starport/satellite-outage-tracker"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-turbonotify-turbo-notify-d72716c0b7",
+  "source": "mcp-registry",
+  "key": "mcp:com.turbonotify/turbo-notify",
+  "title": "MCP server com.turbonotify/turbo-notify: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.turbonotify/turbo-notify",
+    "rule": "status-change",
+    "version": "1.5.14",
+    "status": "deleted",
+    "description": "Your AI agent answers customers, sends reminders and reads groups on your own WhatsApp number.",
+    "repository": "https://github.com/turbo-notify/agent-skills",
+    "website": "https://docs.turbonotify.com/en/agents/mcp-server/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.turbonotify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T22:27:20.056512Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turbo-notify/agent-skills",
+    "https://docs.turbonotify.com/en/agents/mcp-server/",
+    "https://mcp.turbonotify.com"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

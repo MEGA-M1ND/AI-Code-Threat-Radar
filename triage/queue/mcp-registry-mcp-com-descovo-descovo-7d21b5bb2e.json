@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-descovo-descovo-7d21b5bb2e",
+  "source": "mcp-registry",
+  "key": "mcp:com.descovo/descovo",
+  "title": "MCP server com.descovo/descovo: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.descovo/descovo",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "B2B contact data for AI agents: search 700M+ people, reveal work emails. Pay per record.",
+    "repository": "",
+    "website": "https://descovo.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.descovo.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-29T21:02:30.79313Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://descovo.com",
+    "https://mcp.descovo.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:38Z"
+}

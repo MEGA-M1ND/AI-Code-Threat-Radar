@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-standbybrief-standbybrief-117768f41a",
+  "source": "mcp-registry",
+  "key": "mcp:com.standbybrief/standbybrief",
+  "title": "MCP server com.standbybrief/standbybrief: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.standbybrief/standbybrief",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Nursing homes CMS cited under generator, sprinkler or fire-alarm rules, near a ZIP.",
+    "repository": "",
+    "website": "https://standbybrief.com/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "standbybrief.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T06:19:55.182943Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://standbybrief.com/docs/mcp",
+    "https://standbybrief.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

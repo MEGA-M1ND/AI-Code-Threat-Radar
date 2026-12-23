@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-musama000-rental-listings-67b643e373",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.musama000/rental-listings",
+  "title": "MCP server io.github.musama000/rental-listings: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.musama000/rental-listings",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Zumper rental listings by city with rent, beds, baths, amenities and pet policy.",
+    "repository": "https://github.com/musama000/talcoe-mcp-servers",
+    "website": "https://apify.com/talcoe/zumper-rentals",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T01:25:57.195571Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/musama000/talcoe-mcp-servers",
+    "https://apify.com/talcoe/zumper-rentals",
+    "https://mcp.apify.com/?tools=talcoe/zumper-rentals"
+  ],
+  "discovered_at": "2026-12-23T13:59:42Z"
+}

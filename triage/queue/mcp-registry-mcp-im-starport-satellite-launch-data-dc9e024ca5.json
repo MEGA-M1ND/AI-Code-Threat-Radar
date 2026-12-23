@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-im-starport-satellite-launch-data-dc9e024ca5",
+  "source": "mcp-registry",
+  "key": "mcp:im.starport/satellite-launch-data",
+  "title": "MCP server im.starport/satellite-launch-data: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "im.starport/satellite-launch-data",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Satellite passes, launch schedule, satellite coverage, GPS jamming and outage record, pay per result",
+    "repository": "",
+    "website": "https://starport.im/data/api",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T06:17:31.628983Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://starport.im/data/api",
+    "https://mcp.apify.com/?tools=starport/satellite-pass-predictor,starport/rocket-launch-schedule,starport/satellite-internet-coverage-checker,starport/gps-jamming-spoofing-monitor,starport/satellite-outage-tracker"
+  ],
+  "discovered_at": "2026-12-23T13:59:40Z"
+}

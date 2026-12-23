@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-thomhartog-tailwind-kompas-273774f412",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.thomhartog/tailwind-kompass",
+  "title": "MCP server io.github.thomhartog/tailwind-kompass: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.thomhartog/tailwind-kompass",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Find Strava segments with a tailwind near any place, from the live 72h wind forecast.",
+    "repository": "",
+    "website": "https://tailwindkompass.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "api.tailwindkompass.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T15:37:07.652625Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tailwindkompass.com/developers",
+    "https://api.tailwindkompass.com/functions/v1/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:43Z"
+}

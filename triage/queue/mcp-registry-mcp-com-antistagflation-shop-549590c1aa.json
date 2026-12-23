@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-antistagflation-shop-549590c1aa",
+  "source": "mcp-registry",
+  "key": "mcp:com.antistagflation/shop",
+  "title": "MCP server com.antistagflation/shop: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.antistagflation/shop",
+    "rule": "status-change",
+    "version": "1.0.7",
+    "status": "deprecated",
+    "description": "Warehouse-pack groceries & essentials in many languages, free US shipping, via your AI assistant.",
+    "repository": "",
+    "website": "https://antistagflation.com/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.antistagflation.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-23T02:45:01.664134Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://antistagflation.com/",
+    "https://mcp.antistagflation.com/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:37Z"
+}

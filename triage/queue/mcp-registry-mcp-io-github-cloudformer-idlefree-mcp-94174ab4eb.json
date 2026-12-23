@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-cloudformer-idlefree-mcp-94174ab4eb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.cloudformer/idlefree-mcp",
+  "title": "MCP server io.github.cloudformer/idlefree-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.cloudformer/idlefree-mcp",
+    "rule": "status-change",
+    "version": "0.2.1",
+    "status": "deleted",
+    "description": "Read-only checks of AWS, Cloudflare and GitHub for agents; PyPI name check and register.",
+    "repository": "https://github.com/cloudformer/idlefree-mcp",
+    "website": "",
+    "packages": [
+      "pypi:idlefree-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-14T03:02:35.739568Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/cloudformer/idlefree-mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:41Z"
+}

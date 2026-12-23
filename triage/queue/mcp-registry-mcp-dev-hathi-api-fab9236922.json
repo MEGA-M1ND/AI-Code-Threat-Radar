@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-hathi-api-fab9236922",
+  "source": "mcp-registry",
+  "key": "mcp:dev.hathi/api",
+  "title": "MCP server dev.hathi/api: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.hathi/api",
+    "rule": "status-change",
+    "version": "0.4.2",
+    "status": "deleted",
+    "description": "YouTube, TikTok, Reels & X transcripts plus Greenhouse, Lever, Ashby & SmartRecruiters ATS signals.",
+    "repository": "",
+    "website": "https://hathi.dev/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "api.hathi.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T06:57:15.369426Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hathi.dev/mcp/",
+    "https://api.hathi.dev/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:39Z"
+}

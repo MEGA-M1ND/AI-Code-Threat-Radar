@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-ahmed0105275975-hue-quicki-791be34245",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ahmed0105275975-hue/quickinbox",
+  "title": "MCP server io.github.ahmed0105275975-hue/quickinbox: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ahmed0105275975-hue/quickinbox",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Email & SMS testing for AI agents: create test inboxes, read emails, SMS and OTP codes.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "quickinbox.net"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-05T19:24:41.286925Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://quickinbox.net/mcp"
+  ],
+  "discovered_at": "2026-12-23T13:59:41Z"
+}
