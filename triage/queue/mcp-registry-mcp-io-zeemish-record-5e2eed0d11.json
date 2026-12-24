@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-zeemish-record-5e2eed0d11",
+  "source": "mcp-registry",
+  "key": "mcp:io.zeemish/record",
+  "title": "MCP server io.zeemish/record: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.zeemish/record",
+    "rule": "status-change",
+    "version": "1.6.0",
+    "status": "deprecated",
+    "description": "What the UK government did, in plain words. Every line tied to the document's own words.",
+    "repository": "",
+    "website": "https://civtell.uk/agents/",
+    "packages": [],
+    "remote_hosts": [
+      "zeemish.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T10:43:03.885274Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://civtell.uk/agents/",
+    "https://zeemish.io/mcp"
+  ],
+  "discovered_at": "2026-12-24T14:02:59Z"
+}

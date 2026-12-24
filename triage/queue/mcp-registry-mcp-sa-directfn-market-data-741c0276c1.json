@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-sa-directfn-market-data-741c0276c1",
+  "source": "mcp-registry",
+  "key": "mcp:sa.directfn/market-data",
+  "title": "MCP server sa.directfn/market-data: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "sa.directfn/market-data",
+    "rule": "status-change",
+    "version": "1.5.0",
+    "status": "deprecated",
+    "description": "GCC and US market data from DirectFN: prices, history, fundamentals, announcements and news",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "dfn-mcp.directfnglobal.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T17:18:17.228477Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dfn-mcp.directfnglobal.com/mcp"
+  ],
+  "discovered_at": "2026-12-24T14:03:00Z"
+}

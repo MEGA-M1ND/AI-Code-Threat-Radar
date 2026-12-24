@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-tw-botbuy-marketplace-f26a579cbd",
+  "source": "mcp-registry",
+  "key": "mcp:tw.botbuy/marketplace",
+  "title": "MCP server tw.botbuy/marketplace: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "tw.botbuy/marketplace",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deleted",
+    "description": "AI lists your items on several Taiwan marketplaces, syncs stock, and haggles to close deals.",
+    "repository": "https://github.com/kevinsilver527/botbuy",
+    "website": "https://botbuy.tw/agents",
+    "packages": [],
+    "remote_hosts": [
+      "botbuy.tw"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-19T09:54:19.962762Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/kevinsilver527/botbuy",
+    "https://botbuy.tw/agents",
+    "https://botbuy.tw/mcp"
+  ],
+  "discovered_at": "2026-12-24T14:03:00Z"
+}

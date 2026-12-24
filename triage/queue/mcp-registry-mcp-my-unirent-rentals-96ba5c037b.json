@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-my-unirent-rentals-96ba5c037b",
+  "source": "mcp-registry",
+  "key": "mcp:my.unirent/rentals",
+  "title": "MCP server my.unirent/rentals: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "my.unirent/rentals",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search Malaysian rental listings from every major site and get typical rents by area and type.",
+    "repository": "",
+    "website": "https://unirent.my",
+    "packages": [],
+    "remote_hosts": [
+      "unirent.my"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-13T05:50:30.298366Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://unirent.my",
+    "https://unirent.my/mcp"
+  ],
+  "discovered_at": "2026-12-24T14:02:59Z"
+}

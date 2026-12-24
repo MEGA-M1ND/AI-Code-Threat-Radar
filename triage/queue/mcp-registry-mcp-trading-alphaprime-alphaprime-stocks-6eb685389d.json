@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-trading-alphaprime-alphaprime-stocks-6eb685389d",
+  "source": "mcp-registry",
+  "key": "mcp:trading.alphaprime/alphaprime-stocks",
+  "title": "MCP server trading.alphaprime/alphaprime-stocks: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "trading.alphaprime/alphaprime-stocks",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Taiwan stock picks, style comparisons, lookups, trading costs and plain-word idea backtests.",
+    "repository": "",
+    "website": "https://alphaprime.trading/en/stocks/",
+    "packages": [],
+    "remote_hosts": [
+      "alphaprime.trading"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T21:37:09.662482Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://alphaprime.trading/en/stocks/",
+    "https://alphaprime.trading/stocks/mcp"
+  ],
+  "discovered_at": "2026-12-24T14:03:00Z"
+}
