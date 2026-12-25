@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-de-echtbrief-briefe-3503b1d864",
+  "source": "mcp-registry",
+  "key": "mcp:de.echtbrief/briefe",
+  "title": "MCP server de.echtbrief/briefe: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "de.echtbrief/briefe",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Send real pen-written letters by post in Germany from your AI agent, with preview and approval.",
+    "repository": "",
+    "website": "https://echtbrief.de/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "portal.echtbrief.de"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T21:43:45.973806Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://echtbrief.de/mcp",
+    "https://portal.echtbrief.de/mcp/connector"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

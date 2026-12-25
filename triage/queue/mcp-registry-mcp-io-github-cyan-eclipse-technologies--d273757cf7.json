@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-cyan-eclipse-technologies--d273757cf7",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/herald",
+  "title": "MCP server io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/herald: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/herald",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deleted",
+    "description": "Signed Agent Cards, policy-gated delegation, certification before hire.",
+    "repository": "https://github.com/CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-herald-mcp",
+    "website": "https://eclipsebazaar.com",
+    "packages": [
+      "pypi:eclipse-herald"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-27T13:21:09.782219Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-herald-mcp",
+    "https://eclipsebazaar.com"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

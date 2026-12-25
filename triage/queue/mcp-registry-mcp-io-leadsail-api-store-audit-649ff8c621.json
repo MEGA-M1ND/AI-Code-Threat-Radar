@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-leadsail-api-store-audit-649ff8c621",
+  "source": "mcp-registry",
+  "key": "mcp:io.leadsail.api/store-audit",
+  "title": "MCP server io.leadsail.api/store-audit: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.leadsail.api/store-audit",
+    "rule": "status-change",
+    "version": "0.2.1",
+    "status": "deleted",
+    "description": "Find buyers at the moment they complain about a competitor. Verified contacts with evidence links.",
+    "repository": "https://github.com/LeadSail/leadsail-io",
+    "website": "https://www.leadsail.io/app/radar",
+    "packages": [],
+    "remote_hosts": [
+      "api.leadsail.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-23T09:53:03.7414Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/LeadSail/leadsail-io",
+    "https://www.leadsail.io/app/radar",
+    "https://api.leadsail.io/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-crimmerdnb-forecourt-7886a98b13",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.crimmerdnb/forecourt",
+  "title": "MCP server io.github.crimmerdnb/forecourt: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.crimmerdnb/forecourt",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "UK used car, van and motorbike values, depreciation, running costs and MOT reliability.",
+    "repository": "",
+    "website": "https://forecourt.site",
+    "packages": [],
+    "remote_hosts": [
+      "usedcarstats.co"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-18T20:25:57.926397Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://forecourt.site",
+    "https://usedcarstats.co/api/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

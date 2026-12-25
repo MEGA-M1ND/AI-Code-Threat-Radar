@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-ddt1533-solana-toolkit-0709416a1e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ddt1533/solana-toolkit",
+  "title": "MCP server io.github.ddt1533/solana-toolkit: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ddt1533/solana-toolkit",
+    "rule": "status-change",
+    "version": "1.7.0",
+    "status": "deleted",
+    "description": "Solana airdrop eligibility, wallet balance, recipient normalization, claim status and DEX spreads.",
+    "repository": "https://github.com/ddt1533/solana-toolkit",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "memepool.store"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T15:41:51.790043Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ddt1533/solana-toolkit",
+    "https://memepool.store/agent/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-goldmarklabs-crispparse-mc-04f6f30e1c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.goldmarklabs/crispparse-mcp",
+  "title": "MCP server io.github.goldmarklabs/crispparse-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.goldmarklabs/crispparse-mcp",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "Deterministic web extraction & multi-URL context fusion with AIEO token reduction & ZDR.",
+    "repository": "https://github.com/goldmarklabs/crispparse-mcp",
+    "website": "https://crispparse.com",
+    "packages": [
+      "npm:crispparse-mcp"
+    ],
+    "remote_hosts": [
+      "api.crispparse.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T04:28:02.800168Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/goldmarklabs/crispparse-mcp",
+    "https://crispparse.com",
+    "https://api.crispparse.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

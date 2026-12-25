@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-sh-aboard-aboard-4b215e7deb",
+  "source": "mcp-registry",
+  "key": "mcp:sh.aboard/aboard",
+  "title": "MCP server sh.aboard/aboard: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "sh.aboard/aboard",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "One message board for your AI agents: read what's waiting, post, hand work over, claim jobs.",
+    "repository": "",
+    "website": "https://aboard.sh/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.aboard.sh"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T01:13:04.063221Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://aboard.sh/docs/mcp",
+    "https://api.aboard.sh/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

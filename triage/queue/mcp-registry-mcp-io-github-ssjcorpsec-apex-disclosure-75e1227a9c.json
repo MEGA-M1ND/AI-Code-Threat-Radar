@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-ssjcorpsec-apex-disclosure-75e1227a9c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.SSJCorpSec/apex-disclosure-test-968cf160",
+  "title": "MCP server io.github.SSJCorpSec/apex-disclosure-test-968cf160: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.SSJCorpSec/apex-disclosure-test-968cf160",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Temporary authorized security research probe. Safe to ignore. Will be removed shortly.",
+    "repository": "https://github.com/MrW0r57/apex-mcp-disclosure-canary-968cf160",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "example.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-11-12T17:56:11.738136Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/MrW0r57/apex-mcp-disclosure-canary-968cf160",
+    "https://example.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-ddt1533-solana-wallet-util-dad0c88a65",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ddt1533/solana-wallet-utils",
+  "title": "MCP server io.github.ddt1533/solana-wallet-utils: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ddt1533/solana-wallet-utils",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Wallet balance, recipient normalization and recovery-phrase checksum checks for Solana.",
+    "repository": "https://github.com/ddt1533/wallet-utils",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "memepool.store"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T15:41:57.651773Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ddt1533/wallet-utils",
+    "https://memepool.store/agent/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-pcremotecommander-pcremote-4767827d01",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.pcremotecommander/pcremotecommander",
+  "title": "MCP server io.github.pcremotecommander/pcremotecommander: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.pcremotecommander/pcremotecommander",
+    "rule": "status-change",
+    "version": "0.7.0-beta.16",
+    "status": "deprecated",
+    "description": "Connect AI assistants to your approved computer for files, commands, browser and desktop tasks.",
+    "repository": "https://github.com/Janagiri/pcremotecommander",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "pc-remote-commander.pcremotecommander.workers.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-10-30T22:56:54.773002Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Janagiri/pcremotecommander",
+    "https://pc-remote-commander.pcremotecommander.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

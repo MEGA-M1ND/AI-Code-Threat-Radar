@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-dongyoun-hyperseven-cad-mc-21bedd2247",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.dongyoun/hyperseven-cad-mcp",
+  "title": "MCP server io.github.dongyoun/hyperseven-cad-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.dongyoun/hyperseven-cad-mcp",
+    "rule": "status-change",
+    "version": "0.1.5",
+    "status": "deprecated",
+    "description": "Architecture CAD and BIM for macOS, Windows, Linux: model buildings, save IFC, DWG and drawings.",
+    "repository": "https://github.com/dongyoun/hyperseven-cad-mcp",
+    "website": "https://hypersevenlabs.com/en/cad",
+    "packages": [
+      "mcpb:https://github.com/dongyoun/hyperseven-cad-mcp/releases/download/v0.1.5/hyperseven-cad-mcp.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T15:09:57.572521Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/dongyoun/hyperseven-cad-mcp",
+    "https://hypersevenlabs.com/en/cad"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

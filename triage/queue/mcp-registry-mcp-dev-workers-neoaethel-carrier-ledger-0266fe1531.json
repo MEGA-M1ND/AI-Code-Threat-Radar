@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-neoaethel-carrier-ledger-0266fe1531",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.neoaethel.carrier-ledger/carrier-ledger",
+  "title": "MCP server dev.workers.neoaethel.carrier-ledger/carrier-ledger: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.neoaethel.carrier-ledger/carrier-ledger",
+    "rule": "status-change",
+    "version": "1.3.1",
+    "status": "deleted",
+    "description": "Check U.S. trucking carriers and freight brokers in FMCSA records: authority, insurance, notices.",
+    "repository": "https://github.com/equinoxaifinance-rgb/carrier-ledger-docs",
+    "website": "https://carrierledger.steellantern.com",
+    "packages": [],
+    "remote_hosts": [
+      "carrierledger.steellantern.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-31T04:51:05.082204Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/equinoxaifinance-rgb/carrier-ledger-docs",
+    "https://carrierledger.steellantern.com",
+    "https://carrierledger.steellantern.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

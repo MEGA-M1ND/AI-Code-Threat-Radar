@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-adityaarsharma-audit-sitewalk-c6f33e4548",
+  "source": "mcp-registry",
+  "key": "mcp:com.adityaarsharma.audit/sitewalk",
+  "title": "MCP server com.adityaarsharma.audit/sitewalk: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.adityaarsharma.audit/sitewalk",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Technical SEO audits from ChatGPT: health score, ranked fixes, CSV and PDF reports.",
+    "repository": "",
+    "website": "https://sitewalkseo.com",
+    "packages": [],
+    "remote_hosts": [
+      "audit.adityaarsharma.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T04:39:16.117592Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://sitewalkseo.com",
+    "https://audit.adityaarsharma.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:42Z"
+}

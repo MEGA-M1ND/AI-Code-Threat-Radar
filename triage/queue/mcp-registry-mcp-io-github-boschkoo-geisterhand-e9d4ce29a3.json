@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-boschkoo-geisterhand-e9d4ce29a3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Boschkoo/geisterhand",
+  "title": "MCP server io.github.Boschkoo/geisterhand: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Boschkoo/geisterhand",
+    "rule": "status-change",
+    "version": "0.13.6",
+    "status": "deprecated",
+    "description": "Gives your AI its own hidden Windows desktop, so it can work while you keep using your PC.",
+    "repository": "https://github.com/Boschkoo/geisterhand",
+    "website": "https://geisterhand.tech",
+    "packages": [
+      "mcpb:https://github.com/Boschkoo/geisterhand/releases/download/v0.13.6/geisterhand-0.13.6.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T13:11:35.201062Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Boschkoo/geisterhand",
+    "https://geisterhand.tech"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-nexforgeai-mint-cutout-cutout-75265100d2",
+  "source": "mcp-registry",
+  "key": "mcp:com.nexforgeai.mint-cutout/cutout",
+  "title": "MCP server com.nexforgeai.mint-cutout/cutout: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.nexforgeai.mint-cutout/cutout",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Background removal (remove.bg-compatible) and text to speech (OpenAI TTS-compatible). Free tier.",
+    "repository": "",
+    "website": "https://mint-cutout.nexforgeai.com",
+    "packages": [],
+    "remote_hosts": [
+      "mint-cutout.nexforgeai.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T19:08:13.26475Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mint-cutout.nexforgeai.com",
+    "https://mint-cutout.nexforgeai.com/mcp",
+    "https://mint-cutout.nexforgeai.com/mcp-oauth"
+  ],
+  "discovered_at": "2026-12-25T13:59:43Z"
+}

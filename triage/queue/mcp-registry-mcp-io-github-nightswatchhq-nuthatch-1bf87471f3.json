@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-nightswatchhq-nuthatch-1bf87471f3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nightswatchhq/nuthatch",
+  "title": "MCP server io.github.nightswatchhq/nuthatch: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nightswatchhq/nuthatch",
+    "rule": "status-change",
+    "version": "4.0.0",
+    "status": "deprecated",
+    "description": "Query an EVM contract's indexed history with SQL, via a local nuthatch nest and nuthatch dev.",
+    "repository": "https://github.com/nightswatchhq/nuthatch",
+    "website": "https://www.nuthatch-indexer.com",
+    "packages": [
+      "oci:ghcr.io/nightswatchhq/nuthatch:4.0.0"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-01T11:03:28.659317Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/nightswatchhq/nuthatch",
+    "https://www.nuthatch-indexer.com"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

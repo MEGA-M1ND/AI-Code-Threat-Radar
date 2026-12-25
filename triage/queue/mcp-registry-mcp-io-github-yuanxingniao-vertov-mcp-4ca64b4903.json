@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-yuanxingniao-vertov-mcp-4ca64b4903",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.yuanxingniao/vertov-mcp",
+  "title": "MCP server io.github.yuanxingniao/vertov-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.yuanxingniao/vertov-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Real-time AI video model API pricing (Wan 3, Seedance, Kling, MiniMax, Grok) — 26 providers.",
+    "repository": "https://github.com/yuanxingniao/vertov-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "video-model-price-radar.pages.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T08:54:48.469676Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/yuanxingniao/vertov-mcp",
+    "https://video-model-price-radar.pages.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-perpgap-perp-gap-api-per-e27b0faa64",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.perpgap.perp-gap-api/perp-gap",
+  "title": "MCP server dev.workers.perpgap.perp-gap-api/perp-gap: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.perpgap.perp-gap-api/perp-gap",
+    "rule": "status-change",
+    "version": "1.5.0",
+    "status": "deleted",
+    "description": "Stock perps & tokenized stocks: trade.xyz, Aster, Lighter, OKX, xStocks, Ondo; quotes, funding. x402",
+    "repository": "",
+    "website": "https://perp-gap-api.perpgap.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "perp-gap-api.perpgap.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-29T15:47:24.149146Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://perp-gap-api.perpgap.workers.dev/",
+    "https://perp-gap-api.perpgap.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

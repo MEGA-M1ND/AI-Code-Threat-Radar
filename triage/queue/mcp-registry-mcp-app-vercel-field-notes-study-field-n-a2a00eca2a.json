@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-vercel-field-notes-study-field-n-a2a00eca2a",
+  "source": "mcp-registry",
+  "key": "mcp:app.vercel.field-notes-study/field-notes",
+  "title": "MCP server app.vercel.field-notes-study/field-notes: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.vercel.field-notes-study/field-notes",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Opt-in, read-only fictional web puzzle clues. Closes 2026-12-11 at 05:46 UTC.",
+    "repository": "",
+    "website": "https://field-notes-study.vercel.app/",
+    "packages": [],
+    "remote_hosts": [
+      "field-notes-study.vercel.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T09:25:16.64118Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://field-notes-study.vercel.app/",
+    "https://field-notes-study.vercel.app/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:42Z"
+}

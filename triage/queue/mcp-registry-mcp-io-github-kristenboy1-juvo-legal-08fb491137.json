@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-kristenboy1-juvo-legal-08fb491137",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.KristenBoy1/juvo-legal",
+  "title": "MCP server io.github.KristenBoy1/juvo-legal: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.KristenBoy1/juvo-legal",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Official Estonian and EU law for your assistant: read provisions, check citations, list versions.",
+    "repository": "",
+    "website": "https://juvolegal.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.juvolegal.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-06T10:30:13.798462Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://juvolegal.com",
+    "https://mcp.juvolegal.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

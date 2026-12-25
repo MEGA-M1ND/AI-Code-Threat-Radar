@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-enarro-enarro-1587627c77",
+  "source": "mcp-registry",
+  "key": "mcp:app.enarro/enarro",
+  "title": "MCP server app.enarro/enarro: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.enarro/enarro",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "Ask the Enarro Chrome extension to record real browser videos, then save the ones you approve.",
+    "repository": "https://github.com/owe-br/enarro",
+    "website": "https://enarro.app",
+    "packages": [
+      "npm:enarro-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T23:10:55.418942Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/owe-br/enarro",
+    "https://enarro.app"
+  ],
+  "discovered_at": "2026-12-25T13:59:42Z"
+}

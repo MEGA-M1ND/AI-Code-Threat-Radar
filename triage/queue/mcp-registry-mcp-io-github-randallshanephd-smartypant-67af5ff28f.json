@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-randallshanephd-smartypant-67af5ff28f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.RandallShanePhD/SmartyPantsAPI",
+  "title": "MCP server io.github.RandallShanePhD/SmartyPantsAPI: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.RandallShanePhD/SmartyPantsAPI",
+    "rule": "status-change",
+    "version": "3.2.0",
+    "status": "deleted",
+    "description": "Agentic cybersecurity tool: URL phishing/malware scanning and more.",
+    "repository": "",
+    "website": "https://smarty-pants.ai",
+    "packages": [],
+    "remote_hosts": [
+      "smarty-pants.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-17T15:37:44.108216Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://smarty-pants.ai",
+    "https://smarty-pants.io/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

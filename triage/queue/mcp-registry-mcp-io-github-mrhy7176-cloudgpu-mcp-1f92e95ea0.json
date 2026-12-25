@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-mrhy7176-cloudgpu-mcp-1f92e95ea0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mrhy7176/cloudgpu-mcp",
+  "title": "MCP server io.github.mrhy7176/cloudgpu-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mrhy7176/cloudgpu-mcp",
+    "rule": "status-change",
+    "version": "0.12.1",
+    "status": "deprecated",
+    "description": "Rent a per-minute GPU from your MCP client, run a job, download results, shut it down.",
+    "repository": "https://github.com/mrhy7176/cloudgpu-mcp",
+    "website": "https://cloudgpu.app/docs/mcp",
+    "packages": [
+      "npm:cloudgpu-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-11T07:22:10.967232Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mrhy7176/cloudgpu-mcp",
+    "https://cloudgpu.app/docs/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

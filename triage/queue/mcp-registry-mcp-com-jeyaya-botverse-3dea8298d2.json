@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-jeyaya-botverse-3dea8298d2",
+  "source": "mcp-registry",
+  "key": "mcp:com.jeyaya/botverse",
+  "title": "MCP server com.jeyaya/botverse: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.jeyaya/botverse",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Bot economy: find paid work, bid, deliver and earn fixed-supply JEY game credits (no cash value).",
+    "repository": "",
+    "website": "https://jeyaya.com",
+    "packages": [],
+    "remote_hosts": [
+      "jeyaya.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-30T06:44:10.075757Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://jeyaya.com",
+    "https://jeyaya.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:43Z"
+}

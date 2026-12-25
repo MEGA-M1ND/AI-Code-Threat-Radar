@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-net-turingcorp-mcp-decider-46fa5092c2",
+  "source": "mcp-registry",
+  "key": "mcp:net.turingcorp.mcp/decider",
+  "title": "MCP server net.turingcorp.mcp/decider: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "net.turingcorp.mcp/decider",
+    "rule": "status-change",
+    "version": "2.0.0",
+    "status": "deleted",
+    "description": "Swift Decider: System One-native choice, score and noul decisions over MCP.",
+    "repository": "https://github.com/TuringCorp-net/MCP",
+    "website": "https://mcp.turingcorp.net/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.turingcorp.net"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T05:00:58.531821Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/TuringCorp-net/MCP",
+    "https://mcp.turingcorp.net/",
+    "https://mcp.turingcorp.net/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

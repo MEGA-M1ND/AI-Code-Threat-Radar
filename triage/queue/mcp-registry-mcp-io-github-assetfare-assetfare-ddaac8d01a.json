@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-assetfare-assetfare-ddaac8d01a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.assetfare/assetfare",
+  "title": "MCP server io.github.assetfare/assetfare: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.assetfare/assetfare",
+    "rule": "status-change",
+    "version": "1.21.6",
+    "status": "deleted",
+    "description": "Exact-amount top-two routing for six pilots; caller signs; AssetFare never signs or submits",
+    "repository": "https://github.com/assetfare/assetfare-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "api.assetfare.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-25T16:45:49.990513Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/assetfare/assetfare-mcp",
+    "https://api.assetfare.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

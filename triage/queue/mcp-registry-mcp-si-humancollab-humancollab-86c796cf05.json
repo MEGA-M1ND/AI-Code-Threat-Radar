@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-si-humancollab-humancollab-86c796cf05",
+  "source": "mcp-registry",
+  "key": "mcp:si.humancollab/humancollab",
+  "title": "MCP server si.humancollab/humancollab: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "si.humancollab/humancollab",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deleted",
+    "description": "Trust layer between AIs and humans: signed, domain-verified information in a public, verifiable log.",
+    "repository": "",
+    "website": "https://humancollab.si",
+    "packages": [],
+    "remote_hosts": [
+      "humancollab.si"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-26T06:39:06.347211Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://humancollab.si",
+    "https://humancollab.si/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

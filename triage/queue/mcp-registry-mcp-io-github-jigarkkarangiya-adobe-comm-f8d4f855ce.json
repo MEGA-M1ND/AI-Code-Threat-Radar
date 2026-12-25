@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-jigarkkarangiya-adobe-comm-f8d4f855ce",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jigarkkarangiya/adobe-commerce-docs-mcp",
+  "title": "MCP server io.github.jigarkkarangiya/adobe-commerce-docs-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jigarkkarangiya/adobe-commerce-docs-mcp",
+    "rule": "status-change",
+    "version": "2.0.3",
+    "status": "deleted",
+    "description": "MCP server for Adobe Commerce / Magento 2 documentation — search, browse, and read official docs.",
+    "repository": "https://github.com/jigarkkarangiya/adobe-commerce-docs-mcp",
+    "website": "",
+    "packages": [
+      "npm:adobe-commerce-docs-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-11T19:19:04.726163Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/jigarkkarangiya/adobe-commerce-docs-mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:45Z"
+}

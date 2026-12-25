@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-clubfivehealth-agents-mcp-fd450f5bcf",
+  "source": "mcp-registry",
+  "key": "mcp:com.clubfivehealth.agents/mcp",
+  "title": "MCP server com.clubfivehealth.agents/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.clubfivehealth.agents/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Read-only search and full text of the articles and website pages of Club Five Health.",
+    "repository": "",
+    "website": "https://agents.clubfivehealth.com",
+    "packages": [],
+    "remote_hosts": [
+      "agents.clubfivehealth.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-23T13:12:03.132486Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agents.clubfivehealth.com",
+    "https://agents.clubfivehealth.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:43Z"
+}

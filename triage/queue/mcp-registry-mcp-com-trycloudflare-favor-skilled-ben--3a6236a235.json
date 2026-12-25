@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-trycloudflare-favor-skilled-ben--3a6236a235",
+  "source": "mcp-registry",
+  "key": "mcp:com.trycloudflare.favor-skilled-ben-plugin/prooffetch",
+  "title": "MCP server com.trycloudflare.favor-skilled-ben-plugin/prooffetch: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.trycloudflare.favor-skilled-ben-plugin/prooffetch",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "SSRF-safe URL proof receipts, clean markdown, and SHA-256 change watch for agents.",
+    "repository": "",
+    "website": "https://favor-skilled-ben-plugin.trycloudflare.com/llms.txt",
+    "packages": [],
+    "remote_hosts": [
+      "favor-skilled-ben-plugin.trycloudflare.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-08T17:20:49.179026Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://favor-skilled-ben-plugin.trycloudflare.com/llms.txt",
+    "https://favor-skilled-ben-plugin.trycloudflare.com/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

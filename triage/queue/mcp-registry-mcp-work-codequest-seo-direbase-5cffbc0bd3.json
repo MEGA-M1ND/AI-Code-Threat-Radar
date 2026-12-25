@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-work-codequest-seo-direbase-5cffbc0bd3",
+  "source": "mcp-registry",
+  "key": "mcp:work.codequest.seo/direbase",
+  "title": "MCP server work.codequest.seo/direbase: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "work.codequest.seo/direbase",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Diagnose a public URL for SEO and AIO (AI search readiness) and get fix code for the issues.",
+    "repository": "",
+    "website": "https://seo.codequest.work/en/api-guide",
+    "packages": [],
+    "remote_hosts": [
+      "codequest-seo-api.misty-night-a30e.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T01:06:04.026417Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://seo.codequest.work/en/api-guide",
+    "https://codequest-seo-api.misty-night-a30e.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:46Z"
+}

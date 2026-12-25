@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-zhiyuanv-aigccheck-839eeaebcc",
+  "source": "mcp-registry",
+  "key": "mcp:com.zhiyuanv/aigccheck",
+  "title": "MCP server com.zhiyuanv/aigccheck: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.zhiyuanv/aigccheck",
+    "rule": "status-change",
+    "version": "0.1.5",
+    "status": "deleted",
+    "description": "AIGC check and AI detector for Chinese papers: score paragraphs locally, see why, rewrite.",
+    "repository": "https://github.com/gifts1912/aigc-check-ai-detector-aigccheck",
+    "website": "https://zhiyuanv.com/aigccheck.html",
+    "packages": [
+      "npm:aigc-check-ai-detector-aigccheck-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T14:56:06.840185Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/gifts1912/aigc-check-ai-detector-aigccheck",
+    "https://zhiyuanv.com/aigccheck.html"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}

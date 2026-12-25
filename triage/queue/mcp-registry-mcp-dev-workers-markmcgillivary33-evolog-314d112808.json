@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-dev-workers-markmcgillivary33-evolog-314d112808",
+  "source": "mcp-registry",
+  "key": "mcp:dev.workers.markmcgillivary33.evologikai-agent-tools/contractor",
+  "title": "MCP server dev.workers.markmcgillivary33.evologikai-agent-tools/contractor: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.workers.markmcgillivary33.evologikai-agent-tools/contractor",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Preview of five contractor tools for quotes, invoices, change orders, margins and crew capacity.",
+    "repository": "",
+    "website": "https://evologikai-agent-tools.markmcgillivary33.workers.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "evologikai-agent-tools.markmcgillivary33.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-13T23:16:35.163213Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://evologikai-agent-tools.markmcgillivary33.workers.dev/",
+    "https://evologikai-agent-tools.markmcgillivary33.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-25T13:59:44Z"
+}
