@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-stuartsingleton-heliograph-d84c376d00",
+  "source": "mcp-registry",
+  "key": "mcp:com.stuartsingleton/heliograph",
+  "title": "MCP server com.stuartsingleton/heliograph: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.stuartsingleton/heliograph",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deleted",
+    "description": "Lightroom white balance from the sun: capture time and place in, Kelvin and an .xmp preset out.",
+    "repository": "",
+    "website": "https://stuartsingleton.com/heliograph",
+    "packages": [],
+    "remote_hosts": [
+      "stuartsingleton.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T02:46:50.73107Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://stuartsingleton.com/heliograph",
+    "https://stuartsingleton.com/mcp/heliograph"
+  ],
+  "discovered_at": "2026-12-26T13:24:27Z"
+}

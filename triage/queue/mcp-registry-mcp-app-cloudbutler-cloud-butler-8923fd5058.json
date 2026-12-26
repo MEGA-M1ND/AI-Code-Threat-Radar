@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-cloudbutler-cloud-butler-8923fd5058",
+  "source": "mcp-registry",
+  "key": "mcp:app.cloudbutler/cloud-butler",
+  "title": "MCP server app.cloudbutler/cloud-butler: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.cloudbutler/cloud-butler",
+    "rule": "status-change",
+    "version": "1.0.6",
+    "status": "deprecated",
+    "description": "A butler for your AI agent: iCloud Calendar, Mail and Contacts, and your Mac.",
+    "repository": "",
+    "website": "https://cloudbutler.ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.cloudbutler.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T00:31:07.91702Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cloudbutler.ai",
+    "https://mcp.cloudbutler.ai/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:25Z"
+}

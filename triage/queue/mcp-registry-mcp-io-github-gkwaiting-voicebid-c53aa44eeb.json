@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-gkwaiting-voicebid-c53aa44eeb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.gkwaiting/voicebid",
+  "title": "MCP server io.github.gkwaiting/voicebid: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.gkwaiting/voicebid",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Estimate interior painting, lawn mowing and pressure washing jobs in USD using your own rates.",
+    "repository": "",
+    "website": "https://www.harborsum.com/tools",
+    "packages": [],
+    "remote_hosts": [
+      "www.harborsum.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T14:06:50.657535Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.harborsum.com/tools",
+    "https://www.harborsum.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:28Z"
+}

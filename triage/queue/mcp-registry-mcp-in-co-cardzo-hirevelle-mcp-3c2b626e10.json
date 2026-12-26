@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-in-co-cardzo-hirevelle-mcp-3c2b626e10",
+  "source": "mcp-registry",
+  "key": "mcp:in.co.cardzo.hirevelle/mcp",
+  "title": "MCP server in.co.cardzo.hirevelle/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "in.co.cardzo.hirevelle/mcp",
+    "rule": "status-change",
+    "version": "1.2.2",
+    "status": "deprecated",
+    "description": "Check LinkedIn profiles and CVs for buzzwords, AI phrases and missing results; match to a job ad.",
+    "repository": "https://github.com/chittychat-studio/hirevelle-mcp",
+    "website": "https://hirevelle.cardzo.co.in/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.hirevelle.cardzo.co.in"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-13T19:18:02.014338Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/chittychat-studio/hirevelle-mcp",
+    "https://hirevelle.cardzo.co.in/",
+    "https://mcp.hirevelle.cardzo.co.in/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:27Z"
+}

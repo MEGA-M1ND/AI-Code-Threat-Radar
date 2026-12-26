@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-ab2dridi-akko-mcp-trino-2bd8c38da3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ab2dridi/akko-mcp-trino",
+  "title": "MCP server io.github.ab2dridi/akko-mcp-trino: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ab2dridi/akko-mcp-trino",
+    "rule": "status-change",
+    "version": "0.9.0",
+    "status": "deprecated",
+    "description": "Read-only MCP server for Trino: queries run as the verified user, and Trino's own policies decide.",
+    "repository": "https://github.com/AKKO-p/akko-mcp-trino",
+    "website": "https://akko-ai.com/docs/akko-mcp-trino/",
+    "packages": [
+      "pypi:akko-mcp-trino"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-11-30T10:26:46.007937Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/AKKO-p/akko-mcp-trino",
+    "https://akko-ai.com/docs/akko-mcp-trino/"
+  ],
+  "discovered_at": "2026-12-26T13:24:28Z"
+}

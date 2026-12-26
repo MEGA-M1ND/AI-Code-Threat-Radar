@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-app-getrigged-clean-4b87f6d7b6",
+  "source": "mcp-registry",
+  "key": "mcp:app.getrigged/clean",
+  "title": "MCP server app.getrigged/clean: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.getrigged/clean",
+    "rule": "status-change",
+    "version": "0.1.2",
+    "status": "deprecated",
+    "description": "Clean the speech in a video. Every other stream comes back untouched.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "trackscrub.tethys.ro"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T13:34:28.667003Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://trackscrub.tethys.ro/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:25Z"
+}

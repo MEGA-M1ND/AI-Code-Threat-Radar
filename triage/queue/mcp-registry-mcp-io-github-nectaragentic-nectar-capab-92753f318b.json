@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-nectaragentic-nectar-capab-92753f318b",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nectaragentic/nectar-capability-index",
+  "title": "MCP server io.github.nectaragentic/nectar-capability-index: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nectaragentic/nectar-capability-index",
+    "rule": "status-change",
+    "version": "0.2.2",
+    "status": "deprecated",
+    "description": "Discover and compare source-linked AI agent capabilities, pricing notes and access terms.",
+    "repository": "",
+    "website": "https://nectar-community.netlify.app",
+    "packages": [],
+    "remote_hosts": [
+      "nectar-community.netlify.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T10:21:17.070862Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://nectar-community.netlify.app",
+    "https://nectar-community.netlify.app/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:29Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-page-deed-hy4-verify-catalog-2026-fi-7d979974f1",
+  "source": "mcp-registry",
+  "key": "mcp:page.deed.hy4-verify-catalog-2026/fiatdock-audit-mcp",
+  "title": "MCP server page.deed.hy4-verify-catalog-2026/fiatdock-audit-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "page.deed.hy4-verify-catalog-2026/fiatdock-audit-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Keyless x402 MCP for paid crypto price, gas, FX, hash and weather lookups.",
+    "repository": "",
+    "website": "https://hy4-verify-catalog-2026.deed.page/",
+    "packages": [],
+    "remote_hosts": [
+      "a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-24T13:45:40.875848Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://hy4-verify-catalog-2026.deed.page/",
+    "https://a-2bfcb8e6-p347-fiatdock-audit-mcp-3hgwe6ziea-uc.a.run.app/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:30Z"
+}

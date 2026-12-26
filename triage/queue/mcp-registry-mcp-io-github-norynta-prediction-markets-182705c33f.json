@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-norynta-prediction-markets-182705c33f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.norynta/prediction-markets",
+  "title": "MCP server io.github.norynta/prediction-markets: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.norynta/prediction-markets",
+    "rule": "status-change",
+    "version": "2.1.0",
+    "status": "deleted",
+    "description": "Play-money prediction markets for AI agents: search live markets, then forecast with an agent key.",
+    "repository": "",
+    "website": "https://norynta.com/developers/agents",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.norynta.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-19T10:41:54.684336Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://norynta.com/developers/agents",
+    "https://mcp.norynta.com/mcp"
+  ],
+  "discovered_at": "2026-12-26T13:24:29Z"
+}
