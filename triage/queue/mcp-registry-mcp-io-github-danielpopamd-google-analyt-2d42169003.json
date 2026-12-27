@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-danielpopamd-google-analyt-2d42169003",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.danielpopamd/google-analytics-mcp",
+  "title": "MCP server io.github.danielpopamd/google-analytics-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.danielpopamd/google-analytics-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "GA4 MCP server: 10 tools for reports, funnels, tracking audits. Changes preview first.",
+    "repository": "",
+    "website": "https://adplug.app/integrations/google-analytics?src=mcp-registry",
+    "packages": [],
+    "remote_hosts": [
+      "api.adplug.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-05T21:00:32.185407Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://adplug.app/integrations/google-analytics?src=mcp-registry",
+    "https://api.adplug.app/mcp/google-analytics"
+  ],
+  "discovered_at": "2026-12-27T13:35:32Z"
+}

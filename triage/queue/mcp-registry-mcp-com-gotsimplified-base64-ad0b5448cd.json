@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-base64-ad0b5448cd",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/base64",
+  "title": "MCP server com.gotsimplified/base64: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/base64",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Encode text to Base64 or decode Base64 back to plain text.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/base64",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.108498Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/base64",
+    "https://mcp.gotsimplified.com/base64"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

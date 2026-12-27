@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-bardo-ttrpg-bardo-4db825360a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.bardo-ttrpg/bardo",
+  "title": "MCP server io.github.bardo-ttrpg/bardo: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.bardo-ttrpg/bardo",
+    "rule": "status-change",
+    "version": "1.3.1",
+    "status": "deleted",
+    "description": "Free and Open Source (MIT) local MCP server that lets your AI chat app run a fair tabletop RPG.",
+    "repository": "https://github.com/bardo-ttrpg/bardo-cli",
+    "website": "https://bardo.gg",
+    "packages": [
+      "npm:@bardo-ttrpg/mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T05:11:09.470871Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/bardo-ttrpg/bardo-cli",
+    "https://bardo.gg"
+  ],
+  "discovered_at": "2026-12-27T13:35:32Z"
+}

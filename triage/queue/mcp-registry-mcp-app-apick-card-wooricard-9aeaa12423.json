@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-apick-card-wooricard-9aeaa12423",
+  "source": "mcp-registry",
+  "key": "mcp:app.apick/card-wooricard",
+  "title": "MCP server app.apick/card-wooricard: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.apick/card-wooricard",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Woori Card corporate card list, usage history and billing lookups with user consent",
+    "repository": "https://github.com/lead788/apick-mcp-servers",
+    "website": "https://apick.app/dev_guide/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "apick.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T12:36:06.850773Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lead788/apick-mcp-servers",
+    "https://apick.app/dev_guide/mcp",
+    "https://apick.app/mcp/card-wooricard"
+  ],
+  "discovered_at": "2026-12-27T13:35:28Z"
+}

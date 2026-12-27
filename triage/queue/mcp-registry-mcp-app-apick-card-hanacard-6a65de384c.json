@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-app-apick-card-hanacard-6a65de384c",
+  "source": "mcp-registry",
+  "key": "mcp:app.apick/card-hanacard",
+  "title": "MCP server app.apick/card-hanacard: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.apick/card-hanacard",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Hana Card corporate card list, usage history and billing lookups with user consent",
+    "repository": "https://github.com/lead788/apick-mcp-servers",
+    "website": "https://apick.app/dev_guide/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "apick.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T12:36:00.670488Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lead788/apick-mcp-servers",
+    "https://apick.app/dev_guide/mcp",
+    "https://apick.app/mcp/card-hanacard"
+  ],
+  "discovered_at": "2026-12-27T13:35:28Z"
+}

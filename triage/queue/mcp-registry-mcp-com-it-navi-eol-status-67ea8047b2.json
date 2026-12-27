@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-it-navi-eol-status-67ea8047b2",
+  "source": "mcp-registry",
+  "key": "mcp:com.it-navi/eol-status",
+  "title": "MCP server com.it-navi/eol-status: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.it-navi/eol-status",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "End-of-life dates, CVEs and SaaS/cloud incident status, with Japanese services. Read-only.",
+    "repository": "",
+    "website": "https://eolmanager.it-navi.com/mcp/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.it-navi.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T12:28:48.224762Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://eolmanager.it-navi.com/mcp/",
+    "https://mcp.it-navi.com/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

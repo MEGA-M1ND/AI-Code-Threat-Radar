@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-app-bannerproof-bannerproof-b5a4233b43",
+  "source": "mcp-registry",
+  "key": "mcp:app.bannerproof/bannerproof",
+  "title": "MCP server app.bannerproof/bannerproof: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.bannerproof/bannerproof",
+    "rule": "status-change",
+    "version": "1.1.1",
+    "status": "deleted",
+    "description": "EU cookie-consent audit: trackers before consent, Reject all, Consent Mode v2, TCF; evidence + fixes",
+    "repository": "https://github.com/bannerproof/bannerproof",
+    "website": "https://bannerproof.app/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.bannerproof.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-30T12:27:34.864901Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/bannerproof/bannerproof",
+    "https://bannerproof.app/mcp",
+    "https://api.bannerproof.app/mcp",
+    "https://api.bannerproof.app/mcp/free"
+  ],
+  "discovered_at": "2026-12-27T13:35:28Z"
+}

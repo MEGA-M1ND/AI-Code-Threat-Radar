@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-danielpopamd-meta-ads-mcp-3b48749b5a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.danielpopamd/meta-ads-mcp",
+  "title": "MCP server io.github.danielpopamd/meta-ads-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.danielpopamd/meta-ads-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Meta Ads MCP server: 10 tools for Facebook and Instagram reports, ads, Ad Library. Ads start paused.",
+    "repository": "",
+    "website": "https://adplug.app/integrations/meta-ads?src=mcp-registry",
+    "packages": [],
+    "remote_hosts": [
+      "api.adplug.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-03T21:23:29.267805Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://adplug.app/integrations/meta-ads?src=mcp-registry",
+    "https://api.adplug.app/mcp/meta-ads"
+  ],
+  "discovered_at": "2026-12-27T13:35:32Z"
+}

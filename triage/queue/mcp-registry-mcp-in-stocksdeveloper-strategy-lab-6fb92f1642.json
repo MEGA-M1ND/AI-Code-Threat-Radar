@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-in-stocksdeveloper-strategy-lab-6fb92f1642",
+  "source": "mcp-registry",
+  "key": "mcp:in.stocksdeveloper/strategy-lab",
+  "title": "MCP server in.stocksdeveloper/strategy-lab: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "in.stocksdeveloper/strategy-lab",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Backtest your own trading idea on past Indian market data: stocks intraday, index futures, options.",
+    "repository": "",
+    "website": "https://stocksdeveloper.in/free-strategy-backtesting/",
+    "packages": [],
+    "remote_hosts": [
+      "lab.stocksdeveloper.in"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T08:44:29.434832Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://stocksdeveloper.in/free-strategy-backtesting/",
+    "https://lab.stocksdeveloper.in/mcp",
+    "https://lab.stocksdeveloper.in/c/{connector_key}"
+  ],
+  "discovered_at": "2026-12-27T13:35:30Z"
+}

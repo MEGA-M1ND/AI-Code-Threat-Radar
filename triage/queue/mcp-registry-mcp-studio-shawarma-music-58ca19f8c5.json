@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-studio-shawarma-music-58ca19f8c5",
+  "source": "mcp-registry",
+  "key": "mcp:studio.shawarma/music",
+  "title": "MCP server studio.shawarma/music: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "studio.shawarma/music",
+    "rule": "status-change",
+    "version": "1.66.0",
+    "status": "deleted",
+    "description": "Make instrumental tracks and change one part at a time. Arabic sounds too: oud, ney, darbuka, riq.",
+    "repository": "",
+    "website": "https://shawarma.studio/developers",
+    "packages": [],
+    "remote_hosts": [
+      "shawarma.studio"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-23T20:23:31.541073Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://shawarma.studio/developers",
+    "https://shawarma.studio/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:34Z"
+}

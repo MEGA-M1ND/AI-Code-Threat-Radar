@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-lazynext-ai-slop-checker-48fcf82973",
+  "source": "mcp-registry",
+  "key": "mcp:com.lazynext/ai-slop-checker",
+  "title": "MCP server com.lazynext/ai-slop-checker: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.lazynext/ai-slop-checker",
+    "rule": "status-change",
+    "version": "1.5.0",
+    "status": "deprecated",
+    "description": "Detect AI slop in text, HTML, pages, and project folders. Free, no API key.",
+    "repository": "https://github.com/lazynextai/Autonomous-AI-Company-OS",
+    "website": "https://slop-checker.lazynext.com",
+    "packages": [],
+    "remote_hosts": [
+      "slop-checker.lazynext.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T23:05:38.241304Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/lazynextai/Autonomous-AI-Company-OS",
+    "https://slop-checker.lazynext.com",
+    "https://slop-checker.lazynext.com/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

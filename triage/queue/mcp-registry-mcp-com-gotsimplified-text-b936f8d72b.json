@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-text-b936f8d72b",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/text",
+  "title": "MCP server com.gotsimplified/text: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/text",
+    "rule": "status-change",
+    "version": "0.1.5",
+    "status": "deleted",
+    "description": "Count characters, words and paragraphs, and estimate reading time.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/textanalytics",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-20T18:35:31.779785Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/textanalytics",
+    "https://mcp.gotsimplified.com/textanalytics"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

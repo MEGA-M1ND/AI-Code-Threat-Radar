@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-cert-checker-1662bce67f",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/cert-checker",
+  "title": "MCP server com.gotsimplified/cert-checker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/cert-checker",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Check a website's TLS certificate and how many days until it expires.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/certificatechecker",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:21.977318Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/certificatechecker",
+    "https://mcp.gotsimplified.com/certificatechecker"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

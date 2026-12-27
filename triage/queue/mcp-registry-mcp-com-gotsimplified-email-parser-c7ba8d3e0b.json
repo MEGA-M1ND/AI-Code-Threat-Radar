@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-email-parser-c7ba8d3e0b",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/email-parser",
+  "title": "MCP server com.gotsimplified/email-parser: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/email-parser",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Clean up an email: strip signatures and quoted replies, and summarize what is left.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/emailparser",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.381366Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/emailparser",
+    "https://mcp.gotsimplified.com/emailparser"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

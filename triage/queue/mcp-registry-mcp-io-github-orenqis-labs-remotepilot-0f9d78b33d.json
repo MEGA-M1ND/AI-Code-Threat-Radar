@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-orenqis-labs-remotepilot-0f9d78b33d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ORENQIS-LABS/remotepilot",
+  "title": "MCP server io.github.ORENQIS-LABS/remotepilot: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ORENQIS-LABS/remotepilot",
+    "rule": "status-change",
+    "version": "0.3.2",
+    "status": "deleted",
+    "description": "MCP server for terminal commands, file operations, and process management",
+    "repository": "https://github.com/ORENQIS-LABS/RemotePilot",
+    "website": "",
+    "packages": [
+      "npm:remotepilot"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T03:26:04.192637Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ORENQIS-LABS/RemotePilot"
+  ],
+  "discovered_at": "2026-12-27T13:35:31Z"
+}

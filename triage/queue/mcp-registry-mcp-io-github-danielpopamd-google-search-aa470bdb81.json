@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-danielpopamd-google-search-aa470bdb81",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.danielpopamd/google-search-console-mcp",
+  "title": "MCP server io.github.danielpopamd/google-search-console-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.danielpopamd/google-search-console-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Search Console MCP server: 8 tools for queries, traffic drops, indexing. Writes preview first.",
+    "repository": "",
+    "website": "https://adplug.app/integrations/google-search-console?src=mcp-registry",
+    "packages": [],
+    "remote_hosts": [
+      "api.adplug.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-21T18:59:10.686118Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://adplug.app/integrations/google-search-console?src=mcp-registry",
+    "https://api.adplug.app/mcp/google-search-console"
+  ],
+  "discovered_at": "2026-12-27T13:35:32Z"
+}

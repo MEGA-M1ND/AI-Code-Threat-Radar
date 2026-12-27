@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-markdown-to-html-2bb717b622",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/markdown-to-html",
+  "title": "MCP server com.gotsimplified/markdown-to-html: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/markdown-to-html",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Convert Markdown to safe HTML.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/markdowntohtml",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.790115Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/markdowntohtml",
+    "https://mcp.gotsimplified.com/markdowntohtml"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

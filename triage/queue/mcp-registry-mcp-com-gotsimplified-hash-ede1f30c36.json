@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-hash-ede1f30c36",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/hash",
+  "title": "MCP server com.gotsimplified/hash: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/hash",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Compute MD5, SHA-256 or SHA-512 hashes of text.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/hashgenerator",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.511706Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/hashgenerator",
+    "https://mcp.gotsimplified.com/hashgenerator"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

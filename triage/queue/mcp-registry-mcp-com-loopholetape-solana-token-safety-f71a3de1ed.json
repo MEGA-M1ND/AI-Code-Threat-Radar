@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-loopholetape-solana-token-safety-f71a3de1ed",
+  "source": "mcp-registry",
+  "key": "mcp:com.loopholetape/solana-token-safety",
+  "title": "MCP server com.loopholetape/solana-token-safety: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.loopholetape/solana-token-safety",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Solana token safety and pump.fun rug checks: free for any mint, paid depth in USDC on Solana or Base",
+    "repository": "https://github.com/gosadu/loophole-tape",
+    "website": "https://api.loopholetape.com",
+    "packages": [
+      "mcpb:https://github.com/gosadu/loophole-tape/releases/download/mcp-v0.2.0/loopholetape-mcp-0.2.0.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-30T18:08:28.403912Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/gosadu/loophole-tape",
+    "https://api.loopholetape.com"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

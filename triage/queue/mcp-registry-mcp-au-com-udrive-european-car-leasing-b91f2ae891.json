@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-au-com-udrive-european-car-leasing-b91f2ae891",
+  "source": "mcp-registry",
+  "key": "mcp:au.com.udrive/european-car-leasing",
+  "title": "MCP server au.com.udrive/european-car-leasing: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "au.com.udrive/european-car-leasing",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "UDrive specialises in European car leasing. Search vehicles and get AUD lease quotes.",
+    "repository": "",
+    "website": "https://www.udrive.com.au/developers/european-car-leasing-mcp.html",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.udrive.com.au"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T01:25:44.936896Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.udrive.com.au/developers/european-car-leasing-mcp.html",
+    "https://mcp.udrive.com.au/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:28Z"
+}

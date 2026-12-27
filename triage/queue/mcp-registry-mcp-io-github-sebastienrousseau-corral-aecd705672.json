@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-sebastienrousseau-corral-aecd705672",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sebastienrousseau/corral",
+  "title": "MCP server io.github.sebastienrousseau/corral: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sebastienrousseau/corral",
+    "rule": "status-change",
+    "version": "0.0.36",
+    "status": "deprecated",
+    "description": "Search code and symbols across every clone in your Corral workspace. Zero network calls.",
+    "repository": "https://github.com/sebastienrousseau/corral",
+    "website": "https://doc.corrallib.com",
+    "packages": [
+      "oci:ghcr.io/sebastienrousseau/corral:0.0.36"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-05T20:13:32.254278Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sebastienrousseau/corral",
+    "https://doc.corrallib.com"
+  ],
+  "discovered_at": "2026-12-27T13:35:33Z"
+}

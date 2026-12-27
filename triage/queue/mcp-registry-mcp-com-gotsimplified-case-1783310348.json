@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-case-1783310348",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/case",
+  "title": "MCP server com.gotsimplified/case: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/case",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Convert text between camelCase, snake_case, kebab-case and PascalCase.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/caseconverter",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.252679Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/caseconverter",
+    "https://mcp.gotsimplified.com/caseconverter"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

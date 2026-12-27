@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-at-lucando-text-to-speech-5a24d87711",
+  "source": "mcp-registry",
+  "key": "mcp:at.lucando/text-to-speech",
+  "title": "MCP server at.lucando/text-to-speech: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "at.lucando/text-to-speech",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "German text-to-speech: 13 natural voices, MP3/WAV download links, processed in Austria.",
+    "repository": "",
+    "website": "https://lucando.at/ki-agenten/",
+    "packages": [],
+    "remote_hosts": [
+      "lucando.at"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T07:54:53.953827Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://lucando.at/ki-agenten/",
+    "https://lucando.at/stimme/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:28Z"
+}

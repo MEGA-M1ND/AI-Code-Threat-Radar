@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-danielpopamd-linkedin-ads--8d03b1e5e0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.danielpopamd/linkedin-ads-mcp",
+  "title": "MCP server io.github.danielpopamd/linkedin-ads-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.danielpopamd/linkedin-ads-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "LinkedIn Ads MCP server: 10 tools for campaigns, creatives, audiences, lead forms. Writes preview.",
+    "repository": "https://github.com/danielpopamd/linkedin-ads-mcp",
+    "website": "https://adplug.app/integrations/linkedin-ads?src=mcp-registry",
+    "packages": [],
+    "remote_hosts": [
+      "api.adplug.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-16T21:41:24.964299Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/danielpopamd/linkedin-ads-mcp",
+    "https://adplug.app/integrations/linkedin-ads?src=mcp-registry",
+    "https://api.adplug.app/mcp/linkedin-ads"
+  ],
+  "discovered_at": "2026-12-27T13:35:32Z"
+}

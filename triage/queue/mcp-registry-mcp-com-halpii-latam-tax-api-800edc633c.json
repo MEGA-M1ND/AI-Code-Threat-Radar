@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-halpii-latam-tax-api-800edc633c",
+  "source": "mcp-registry",
+  "key": "mcp:com.halpii/latam-tax-api",
+  "title": "MCP server com.halpii/latam-tax-api: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.halpii/latam-tax-api",
+    "rule": "status-change",
+    "version": "0.7.0",
+    "status": "deleted",
+    "description": "Tax IDs in 135 countries: official registry check in 51 (Peru, Brazil, Chile, EU VIES, UK, Japan).",
+    "repository": "",
+    "website": "https://taxid.halpii.com",
+    "packages": [],
+    "remote_hosts": [
+      "taxid.halpii.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T12:40:21.893284Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://taxid.halpii.com",
+    "https://taxid.halpii.com/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

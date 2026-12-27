@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-lorem-d6af095540",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/lorem",
+  "title": "MCP server com.gotsimplified/lorem: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/lorem",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Generate placeholder Lorem Ipsum text.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/loremipsum",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.655656Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/loremipsum",
+    "https://mcp.gotsimplified.com/loremipsum"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

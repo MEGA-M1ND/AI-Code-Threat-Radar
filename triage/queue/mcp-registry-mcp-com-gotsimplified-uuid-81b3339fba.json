@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-uuid-81b3339fba",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/uuid",
+  "title": "MCP server com.gotsimplified/uuid: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/uuid",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Generate UUIDs (v4, v7) and sortable ULIDs.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/uuid",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:21.841431Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/uuid",
+    "https://mcp.gotsimplified.com/uuid"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}

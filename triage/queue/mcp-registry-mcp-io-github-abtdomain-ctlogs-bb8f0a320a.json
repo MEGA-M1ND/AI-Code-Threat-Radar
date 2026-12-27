@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-abtdomain-ctlogs-bb8f0a320a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ABTdomain/ctlogs",
+  "title": "MCP server io.github.ABTdomain/ctlogs: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ABTdomain/ctlogs",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Search live TLS certificates by exact hostname or SHA-256 fingerprint: issuer, names and validity.",
+    "repository": "https://github.com/ABTdomain/ctlogs-mcp",
+    "website": "https://ctlogs.io/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.ctlogs.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T00:18:07.648054Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ABTdomain/ctlogs-mcp",
+    "https://ctlogs.io/mcp",
+    "https://mcp.ctlogs.io/mcp"
+  ],
+  "discovered_at": "2026-12-27T13:35:30Z"
+}

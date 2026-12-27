@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-gotsimplified-slug-3f8980bec5",
+  "source": "mcp-registry",
+  "key": "mcp:com.gotsimplified/slug",
+  "title": "MCP server com.gotsimplified/slug: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.gotsimplified/slug",
+    "rule": "status-change",
+    "version": "0.1.4",
+    "status": "deleted",
+    "description": "Turn text into a clean, URL-friendly slug.",
+    "repository": "",
+    "website": "https://gotsimplified.com/apps/sluggenerator",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.gotsimplified.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-02T21:26:22.931832Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gotsimplified.com/apps/sluggenerator",
+    "https://mcp.gotsimplified.com/sluggenerator"
+  ],
+  "discovered_at": "2026-12-27T13:35:29Z"
+}
