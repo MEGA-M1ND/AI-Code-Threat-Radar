@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-b2narae-personal-color-376dbc5f81",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.b2narae/personal-color",
+  "title": "MCP server io.github.b2narae/personal-color: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.b2narae/personal-color",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deleted",
+    "description": "Personal color palettes as named HEX colors per season, photo tips, and member photo analysis.",
+    "repository": "",
+    "website": "https://your-personal-color.com/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "api.your-personal-color.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T00:28:54.761123Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://your-personal-color.com/developers/",
+    "https://api.your-personal-color.com/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:26Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-islei-askopendata-7bf9335106",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.islei/askopendata",
+  "title": "MCP server io.github.islei/askopendata: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.islei/askopendata",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Explore public open data from CKAN portals: ask questions, get explanations, analysis and charts.",
+    "repository": "https://github.com/islei/AskOpenData",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/islei/AskOpenData/releases/download/v0.1.0/AskOpenData.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T11:09:44.963246Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/islei/AskOpenData"
+  ],
+  "discovered_at": "2026-12-28T16:55:27Z"
+}

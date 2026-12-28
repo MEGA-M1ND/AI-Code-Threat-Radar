@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-paradedb-mcp-0e664674b3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.paradedb/mcp",
+  "title": "MCP server io.github.paradedb/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.paradedb/mcp",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Search and read ParadeDB documentation, tutorials, and examples.",
+    "repository": "https://github.com/paradedb/website",
+    "website": "https://www.paradedb.com/",
+    "packages": [],
+    "remote_hosts": [
+      "www.paradedb.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T00:57:48.903281Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/paradedb/website",
+    "https://www.paradedb.com/",
+    "https://www.paradedb.com/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:28Z"
+}

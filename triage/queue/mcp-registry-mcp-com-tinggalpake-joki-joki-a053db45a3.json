@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-tinggalpake-joki-joki-a053db45a3",
+  "source": "mcp-registry",
+  "key": "mcp:com.tinggalpake.joki/joki",
+  "title": "MCP server com.tinggalpake.joki/joki: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.tinggalpake.joki/joki",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Mobile Legends rank boosting in Indonesia: live prices, packages, orders, order status.",
+    "repository": "",
+    "website": "https://joki.tinggalpake.com/",
+    "packages": [],
+    "remote_hosts": [
+      "joki.tinggalpake.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T06:15:11.814401Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://joki.tinggalpake.com/",
+    "https://joki.tinggalpake.com/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:24Z"
+}

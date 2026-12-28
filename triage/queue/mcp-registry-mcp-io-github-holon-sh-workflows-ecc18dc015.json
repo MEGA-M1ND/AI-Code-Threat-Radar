@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-io-github-holon-sh-workflows-ecc18dc015",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.holon-sh/workflows",
+  "title": "MCP server io.github.holon-sh/workflows: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.holon-sh/workflows",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "Runs Open Workflow Specification workflows of app tool calls, and shows each call.",
+    "repository": "",
+    "website": "",
+    "packages": [
+      "oci:docker.io/holonlabs/workflows@sha256:3296d7199ed8d80b675e5067af1ab41efc3dcae3d04ef85412bddc727a90bc15"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T19:13:32.572723Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [],
+  "discovered_at": "2026-12-28T16:55:27Z"
+}

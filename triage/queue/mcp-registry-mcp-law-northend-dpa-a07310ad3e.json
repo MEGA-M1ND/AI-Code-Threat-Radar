@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-law-northend-dpa-a07310ad3e",
+  "source": "mcp-registry",
+  "key": "mcp:law.northend/dpa",
+  "title": "MCP server law.northend/dpa: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "law.northend/dpa",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Data processing agreement, $350 flat fee, reviewed and released by a lawyer.",
+    "repository": "",
+    "website": "https://northend.law/agents",
+    "packages": [],
+    "remote_hosts": [
+      "northend.law"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-06T18:07:51.448841Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://northend.law/agents",
+    "https://northend.law/api/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:29Z"
+}

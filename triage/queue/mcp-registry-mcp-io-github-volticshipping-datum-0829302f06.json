@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-volticshipping-datum-0829302f06",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.VolticShipping/datum",
+  "title": "MCP server io.github.VolticShipping/datum: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.VolticShipping/datum",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Text-to-CAD AI mechanical engineer: generate checked STEP and STL parts from plain language.",
+    "repository": "",
+    "website": "https://datum-cad.com/",
+    "packages": [],
+    "remote_hosts": [
+      "datum-cad.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T10:02:56.715896Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://datum-cad.com/",
+    "https://datum-cad.com/agent/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:26Z"
+}

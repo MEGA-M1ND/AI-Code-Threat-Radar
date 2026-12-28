@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-5himq-pagefetch-mcp-bd643dc826",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.5himq/pagefetch-mcp",
+  "title": "MCP server io.github.5himq/pagefetch-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.5himq/pagefetch-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Fetch web pages as clean text for AI agents, paid per request with x402 USDC on Base.",
+    "repository": "https://github.com/5himq/pagefetch-mcp",
+    "website": "",
+    "packages": [
+      "oci:ghcr.io/5himq/pagefetch-mcp:1.0.0"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T10:08:49.160413Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/5himq/pagefetch-mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:25Z"
+}

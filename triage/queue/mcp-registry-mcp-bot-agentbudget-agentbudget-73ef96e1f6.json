@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-bot-agentbudget-agentbudget-73ef96e1f6",
+  "source": "mcp-registry",
+  "key": "mcp:bot.agentbudget/agentbudget",
+  "title": "MCP server bot.agentbudget/agentbudget: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "bot.agentbudget/agentbudget",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Budget alternatives in local currency, shown with their differences - never the same product.",
+    "repository": "",
+    "website": "https://agentbudget.bot",
+    "packages": [],
+    "remote_hosts": [
+      "agentbudget.bot"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T11:20:20.852115Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agentbudget.bot",
+    "https://agentbudget.bot/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:23Z"
+}

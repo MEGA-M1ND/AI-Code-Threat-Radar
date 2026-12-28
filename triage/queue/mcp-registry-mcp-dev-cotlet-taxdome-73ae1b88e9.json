@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-dev-cotlet-taxdome-73ae1b88e9",
+  "source": "mcp-registry",
+  "key": "mcp:dev.cotlet/taxdome",
+  "title": "MCP server dev.cotlet/taxdome: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.cotlet/taxdome",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "TaxDome accounting practice management MCP server: create job, request documents, send invoice.",
+    "repository": "",
+    "website": "https://cotlet.dev/integrations/taxdome-api-mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "cotlet.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-10T15:33:07.104558Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cotlet.dev/integrations/taxdome-api-mcp-server",
+    "https://cotlet.dev/mcp/v1/taxdome/connect",
+    "https://cotlet.dev/mcp/v1/taxdome"
+  ],
+  "discovered_at": "2026-12-28T16:55:25Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-quriobot-quriobot-mcp-10af009ed6",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.quriobot/quriobot-mcp",
+  "title": "MCP server io.github.quriobot/quriobot-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.quriobot/quriobot-mcp",
+    "rule": "status-change",
+    "version": "0.1.5",
+    "status": "deprecated",
+    "description": "Your Quriobot account for AI agents: live chats, bots, responses, contacts, with your own API key.",
+    "repository": "https://github.com/quriobot/quriobot-mcp",
+    "website": "https://quriobot.com",
+    "packages": [
+      "npm:@quriobot/mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-29T03:05:57.025876Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/quriobot/quriobot-mcp",
+    "https://quriobot.com"
+  ],
+  "discovered_at": "2026-12-28T16:55:28Z"
+}

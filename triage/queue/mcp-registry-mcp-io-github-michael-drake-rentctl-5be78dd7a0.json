@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-michael-drake-rentctl-5be78dd7a0",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Michael-Drake/rentctl",
+  "title": "MCP server io.github.Michael-Drake/rentctl: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Michael-Drake/rentctl",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Leased dev environments — every server dies when its AI session ends.",
+    "repository": "https://github.com/Michael-Drake/rentctl",
+    "website": "",
+    "packages": [
+      "pypi:rentctl"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-30T00:11:12.094023Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Michael-Drake/rentctl"
+  ],
+  "discovered_at": "2026-12-28T16:55:26Z"
+}

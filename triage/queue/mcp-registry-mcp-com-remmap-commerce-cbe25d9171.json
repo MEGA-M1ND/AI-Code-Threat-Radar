@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-remmap-commerce-cbe25d9171",
+  "source": "mcp-registry",
+  "key": "mcp:com.remmap/commerce",
+  "title": "MCP server com.remmap/commerce: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.remmap/commerce",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Read-only discovery of verified online stores worldwide: markets, currencies and languages.",
+    "repository": "",
+    "website": "https://commerce.remmap.com",
+    "packages": [],
+    "remote_hosts": [
+      "commerce.remmap.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T01:50:58.297175Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://commerce.remmap.com",
+    "https://commerce.remmap.com/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:24Z"
+}

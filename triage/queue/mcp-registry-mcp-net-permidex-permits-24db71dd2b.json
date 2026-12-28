@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-net-permidex-permits-24db71dd2b",
+  "source": "mcp-registry",
+  "key": "mcp:net.permidex/permits",
+  "title": "MCP server net.permidex/permits: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "net.permidex/permits",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "US building permits with freshness grades: search, history, contractors. Free counts and samples.",
+    "repository": "",
+    "website": "https://permidex.net",
+    "packages": [],
+    "remote_hosts": [
+      "permidex.net"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T18:35:58.600015Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://permidex.net",
+    "https://permidex.net/api/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:29Z"
+}

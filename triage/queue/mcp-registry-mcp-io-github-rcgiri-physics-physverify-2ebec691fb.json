@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-rcgiri-physics-physverify-2ebec691fb",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.rcgiri-physics/physverify",
+  "title": "MCP server io.github.rcgiri-physics/physverify: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.rcgiri-physics/physverify",
+    "rule": "status-change",
+    "version": "0.9.1",
+    "status": "deleted",
+    "description": "Runs physverify code-verification checks and judges suspected defects. Runs code: trusted only.",
+    "repository": "https://github.com/rcgiri-physics/physverify",
+    "website": "",
+    "packages": [
+      "pypi:physverify"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T12:33:33.024177Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/rcgiri-physics/physverify"
+  ],
+  "discovered_at": "2026-12-28T16:55:28Z"
+}

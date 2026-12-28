@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-towardthegood-concede-1723438091",
+  "source": "mcp-registry",
+  "key": "mcp:com.towardthegood/concede",
+  "title": "MCP server com.towardthegood/concede: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.towardthegood/concede",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Write a step-by-step argument and get a link to send. Lean checks the steps prove the claim.",
+    "repository": "",
+    "website": "https://towardthegood.com/concede/new",
+    "packages": [],
+    "remote_hosts": [
+      "towardthegood.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T16:36:10.176185Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://towardthegood.com/concede/new",
+    "https://towardthegood.com/concede/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:24Z"
+}

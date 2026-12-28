@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-a-lafon-postgres-dba-mcp-b1b8880fc8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.a-lafon/postgres-dba-mcp",
+  "title": "MCP server io.github.a-lafon/postgres-dba-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.a-lafon/postgres-dba-mcp",
+    "rule": "status-change",
+    "version": "0.4.3",
+    "status": "deleted",
+    "description": "Bounded, read-only PostgreSQL access for AI assistants: ten DBA tools, compact CSV output",
+    "repository": "https://github.com/a-lafon/postgres-dba-mcp",
+    "website": "",
+    "packages": [
+      "oci:ghcr.io/a-lafon/postgres-dba-mcp:0.4.3"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T11:55:02.877561Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/a-lafon/postgres-dba-mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:26Z"
+}

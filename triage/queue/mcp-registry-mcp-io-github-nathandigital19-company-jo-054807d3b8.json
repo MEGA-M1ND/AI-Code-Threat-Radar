@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-nathandigital19-company-jo-054807d3b8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nathandigital19/company-jobs-api",
+  "title": "MCP server io.github.nathandigital19/company-jobs-api: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nathandigital19/company-jobs-api",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Search open jobs across thousands of company career sites, or list jobs at named companies.",
+    "repository": "https://github.com/nathandigital19/ats-public-jobs",
+    "website": "https://apify.com/nathandigital19/ats-public-jobs",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-11T09:29:25.759254Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/nathandigital19/ats-public-jobs",
+    "https://apify.com/nathandigital19/ats-public-jobs",
+    "https://mcp.apify.com?tools=nathandigital19/ats-public-jobs"
+  ],
+  "discovered_at": "2026-12-28T16:55:27Z"
+}

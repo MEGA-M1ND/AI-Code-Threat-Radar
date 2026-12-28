@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-mrmps-smry-public-reader-74ca15f36e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.mrmps/smry-public-reader",
+  "title": "MCP server io.github.mrmps/smry-public-reader: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.mrmps/smry-public-reader",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Read and search exact public source URLs with stable paragraph citations.",
+    "repository": "https://github.com/mrmps/homebrew-smry",
+    "website": "https://r.smry.ai/developers",
+    "packages": [],
+    "remote_hosts": [
+      "r.smry.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-29T20:06:19.065339Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/mrmps/homebrew-smry",
+    "https://r.smry.ai/developers",
+    "https://r.smry.ai/mcp"
+  ],
+  "discovered_at": "2026-12-28T16:55:27Z"
+}
