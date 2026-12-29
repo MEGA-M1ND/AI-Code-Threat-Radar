@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-hosting-946853b4e9",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-hosting",
+  "title": "MCP server io.github.chiaballs/dockyard-hosting: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-hosting",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of web hosting and cloud infrastructure providers with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-hosting",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T02:26:58.692595Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-hosting",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-hosting/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

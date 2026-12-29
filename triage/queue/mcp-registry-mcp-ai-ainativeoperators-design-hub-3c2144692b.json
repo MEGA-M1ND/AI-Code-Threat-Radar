@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-ainativeoperators-design-hub-3c2144692b",
+  "source": "mcp-registry",
+  "key": "mcp:ai.ainativeoperators/design-hub",
+  "title": "MCP server ai.ainativeoperators/design-hub: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.ainativeoperators/design-hub",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Studies of shipped websites your agent can search before it designs. Free, no key.",
+    "repository": "",
+    "website": "https://ainativeoperators.ai/design-hub",
+    "packages": [],
+    "remote_hosts": [
+      "ainativeoperators.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T17:14:58.26194Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://ainativeoperators.ai/design-hub",
+    "https://ainativeoperators.ai/design-hub/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:54Z"
+}

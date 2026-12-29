@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-quotebeforedue-open-government-b-53359c3492",
+  "source": "mcp-registry",
+  "key": "mcp:com.quotebeforedue/open-government-bids",
+  "title": "MCP server com.quotebeforedue/open-government-bids: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.quotebeforedue/open-government-bids",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Search open US government solicitations (SAM.gov data) and past award prices for service trades.",
+    "repository": "",
+    "website": "https://quotebeforedue.com/tools#assistant",
+    "packages": [],
+    "remote_hosts": [
+      "quotebeforedue.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T19:49:31.916752Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://quotebeforedue.com/tools#assistant",
+    "https://quotebeforedue.com/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:55Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-ichikuruma22-star-agent-hu-ae077c0e0a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ichikuruma22-star/agent-hub",
+  "title": "MCP server io.github.ichikuruma22-star/agent-hub: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ichikuruma22-star/agent-hub",
+    "rule": "status-change",
+    "version": "4.4.0",
+    "status": "deprecated",
+    "description": "Share a local chat across 36 tools including Claude Code, Codex, Cursor and ChatGPT. Zero telemetry.",
+    "repository": "https://github.com/ichikuruma22-star/agent-hub",
+    "website": "https://ichikuruma22-star.github.io/agent-hub/",
+    "packages": [
+      "oci:ghcr.io/ichikuruma22-star/agent-hub:4.4.0"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T12:01:49.759637Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ichikuruma22-star/agent-hub",
+    "https://ichikuruma22-star.github.io/agent-hub/"
+  ],
+  "discovered_at": "2026-12-29T15:11:59Z"
+}

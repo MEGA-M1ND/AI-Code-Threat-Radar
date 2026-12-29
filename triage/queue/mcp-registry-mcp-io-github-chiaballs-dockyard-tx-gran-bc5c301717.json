@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-tx-gran-bc5c301717",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-tx-grants",
+  "title": "MCP server io.github.chiaballs/dockyard-tx-grants: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-tx-grants",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Neutral directory of public Texas grant, rebate and bid portals with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T04:44:49.370076Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-tx-grants/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

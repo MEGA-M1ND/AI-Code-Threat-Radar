@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-etredal-lumen-gaming-d4e88915a5",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.etredal/lumen-gaming",
+  "title": "MCP server io.github.etredal/lumen-gaming: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.etredal/lumen-gaming",
+    "rule": "status-change",
+    "version": "0.5.1",
+    "status": "deprecated",
+    "description": "Publish browser games (three.js or any static web game) to the Lumen Gaming store.",
+    "repository": "",
+    "website": "https://lumen.lumen-gaming.workers.dev/llms.txt",
+    "packages": [
+      "npm:lumen-gaming"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-10T07:53:11.149439Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://lumen.lumen-gaming.workers.dev/llms.txt"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

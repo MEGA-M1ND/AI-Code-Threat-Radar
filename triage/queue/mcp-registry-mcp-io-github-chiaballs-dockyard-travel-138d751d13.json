@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-travel-138d751d13",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-travel",
+  "title": "MCP server io.github.chiaballs/dockyard-travel: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-travel",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of travel eSIMs, tours, flights, transfers and stays with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-travel",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T02:26:57.934337Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-travel",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-travel/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

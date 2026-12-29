@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-alshhbaa-store-e08be0bcd1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Alshhbaa/store",
+  "title": "MCP server io.github.Alshhbaa/store: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Alshhbaa/store",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Luxury chandeliers and lighting catalog MCP server for shop.alshhbaa.com",
+    "repository": "https://github.com/Alshhbaa/alshhbaa-agent-kit",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "shop.alshhbaa.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-18T16:01:28.11739Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Alshhbaa/alshhbaa-agent-kit",
+    "https://shop.alshhbaa.com/.well-known/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:56Z"
+}

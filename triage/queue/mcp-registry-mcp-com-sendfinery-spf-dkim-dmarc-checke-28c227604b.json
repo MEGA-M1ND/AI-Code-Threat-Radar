@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-sendfinery-spf-dkim-dmarc-checke-28c227604b",
+  "source": "mcp-registry",
+  "key": "mcp:com.sendfinery/spf-dkim-dmarc-checker",
+  "title": "MCP server com.sendfinery/spf-dkim-dmarc-checker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.sendfinery/spf-dkim-dmarc-checker",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and read email headers. Web, API, MCP.",
+    "repository": "https://github.com/sendfinery-com/sendfinery",
+    "website": "https://sendfinery.com",
+    "packages": [],
+    "remote_hosts": [
+      "api.sendfinery.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T16:49:56.70613Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sendfinery-com/sendfinery",
+    "https://sendfinery.com",
+    "https://api.sendfinery.com/mcp/"
+  ],
+  "discovered_at": "2026-12-29T15:11:56Z"
+}

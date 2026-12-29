@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-3d-prin-e7a7f2ef21",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-3d-printing",
+  "title": "MCP server io.github.chiaballs/dockyard-3d-printing: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-3d-printing",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of FDM/resin 3D printer, multi-color system and filament makers with human handoffs.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T04:49:23.835589Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-3d-printing/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

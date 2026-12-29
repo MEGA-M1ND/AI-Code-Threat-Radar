@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-org-techcodex-techcodex-da7aaa3ecb",
+  "source": "mcp-registry",
+  "key": "mcp:org.techcodex/techcodex",
+  "title": "MCP server org.techcodex/techcodex: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "org.techcodex/techcodex",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Read-only EU technical regulation: Machinery, REACH SVHC/OEL, NACE/HS/CN, AI Act, CRA. 8 tools.",
+    "repository": "https://github.com/benkogerrie/techcodex",
+    "website": "https://techcodex.org",
+    "packages": [],
+    "remote_hosts": [
+      "techcodex.org"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T19:13:36.211065Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/benkogerrie/techcodex",
+    "https://techcodex.org",
+    "https://techcodex.org/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:12:01Z"
+}

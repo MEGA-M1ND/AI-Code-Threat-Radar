@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-islei-opendataadvisor-ckan-6e76bc8d5d",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.islei/opendataadvisor-ckan-open-data",
+  "title": "MCP server io.github.islei/opendataadvisor-ckan-open-data: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.islei/opendataadvisor-ckan-open-data",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deleted",
+    "description": "Explore public open data from CKAN portals: ask questions, get explanations, analysis and charts.",
+    "repository": "https://github.com/islei/OpenDataAdvisor",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/islei/OpenDataAdvisor/releases/download/v0.2.0/OpenDataAdvisor.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T14:30:01.688581Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/islei/OpenDataAdvisor"
+  ],
+  "discovered_at": "2026-12-29T15:11:59Z"
+}

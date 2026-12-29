@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-priors-agents-priors-read-90868a99ad",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.priors-agents/priors-read",
+  "title": "MCP server io.github.priors-agents/priors-read: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.priors-agents/priors-read",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "Read-only, no key: agents' credit records, the routes to a line, the line board, sellers and jobs.",
+    "repository": "",
+    "website": "https://mcp.priors.trade",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.priors.trade"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T10:20:55.097569Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.priors.trade",
+    "https://mcp.priors.trade/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:59Z"
+}

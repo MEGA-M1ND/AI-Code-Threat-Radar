@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-cyberpunks-find-5c96d0ae40",
+  "source": "mcp-registry",
+  "key": "mcp:io.cyberpunks/find",
+  "title": "MCP server io.cyberpunks/find: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.cyberpunks/find",
+    "rule": "status-change",
+    "version": "0.8.0",
+    "status": "deprecated",
+    "description": "Agent service point: ask for a capability; get an offer or live-checked x402 endpoints.",
+    "repository": "https://github.com/cyberpunks-io/skills",
+    "website": "https://cyberpunks.io/about",
+    "packages": [],
+    "remote_hosts": [
+      "cyberpunks.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T18:08:31.428041Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/cyberpunks-io/skills",
+    "https://cyberpunks.io/about",
+    "https://cyberpunks.io/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:56Z"
+}

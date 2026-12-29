@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-ai-infr-47198b0bbd",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-ai-infra",
+  "title": "MCP server io.github.chiaballs/dockyard-ai-infra: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-ai-infra",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of AI compute, sandbox, inference and agent infrastructure with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T03:38:06.510231Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-ai-infra/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

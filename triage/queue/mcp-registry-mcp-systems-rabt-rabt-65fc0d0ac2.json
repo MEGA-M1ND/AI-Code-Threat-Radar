@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-systems-rabt-rabt-65fc0d0ac2",
+  "source": "mcp-registry",
+  "key": "mcp:systems.rabt/rabt",
+  "title": "MCP server systems.rabt/rabt: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "systems.rabt/rabt",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Answer customers on WhatsApp, Instagram, X, TikTok, email, calls and web chat from Rabt.",
+    "repository": "https://github.com/rabt-systems/rabt-mcp",
+    "website": "https://rabt.systems/en/developers",
+    "packages": [],
+    "remote_hosts": [
+      "api.rabt.systems"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T19:26:00.172228Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/rabt-systems/rabt-mcp",
+    "https://rabt.systems/en/developers",
+    "https://api.rabt.systems/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:12:01Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-goldenman-catalog-37bfc22094",
+  "source": "mcp-registry",
+  "key": "mcp:com.goldenman/catalog",
+  "title": "MCP server com.goldenman/catalog: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.goldenman/catalog",
+    "rule": "status-change",
+    "version": "2.3.3",
+    "status": "deleted",
+    "description": "Search oilfield equipment, parts, technical tables and manuals from Goldenman Petroleum.",
+    "repository": "",
+    "website": "https://goldenman.com/ai/",
+    "packages": [],
+    "remote_hosts": [
+      "goldenman.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T08:44:06.279302Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://goldenman.com/ai/",
+    "https://goldenman.com/mcp/"
+  ],
+  "discovered_at": "2026-12-29T15:11:55Z"
+}

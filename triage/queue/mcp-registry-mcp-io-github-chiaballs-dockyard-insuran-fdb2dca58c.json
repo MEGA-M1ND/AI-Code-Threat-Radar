@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-insuran-fdb2dca58c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-insurance",
+  "title": "MCP server io.github.chiaballs/dockyard-insurance: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-insurance",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Neutral, unlicensed directory of insurance providers and marketplaces; no advice.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-insurance",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T04:47:36.332791Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-insurance",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-insurance/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-arbromagency-sato-phantom--33402ddd23",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Arbromagency-Sato/phantom-mcp-server",
+  "title": "MCP server io.github.Arbromagency-Sato/phantom-mcp-server: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Arbromagency-Sato/phantom-mcp-server",
+    "rule": "status-change",
+    "version": "0.5.5",
+    "status": "deleted",
+    "description": "PHANTOM ID MCP payment server: agent-to-agent USDC payments on Base.",
+    "repository": "https://github.com/Arbromagency-Sato/idphantom-mcp-server",
+    "website": "https://pay.idphantom.com",
+    "packages": [
+      "npm:@phantomid/mcp-server"
+    ],
+    "remote_hosts": [
+      "pay.idphantom.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T00:25:41.812872Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Arbromagency-Sato/idphantom-mcp-server",
+    "https://pay.idphantom.com",
+    "https://pay.idphantom.com/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:56Z"
+}

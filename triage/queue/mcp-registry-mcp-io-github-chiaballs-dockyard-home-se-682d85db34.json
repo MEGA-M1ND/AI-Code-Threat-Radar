@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-home-se-682d85db34",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-home-services",
+  "title": "MCP server io.github.chiaballs/dockyard-home-services: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-home-services",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of home services marketplaces with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-home-services",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T04:47:35.716592Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-home-services",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-home-services/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

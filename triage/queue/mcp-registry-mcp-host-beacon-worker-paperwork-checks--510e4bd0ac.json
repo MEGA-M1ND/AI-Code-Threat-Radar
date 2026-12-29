@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-host-beacon-worker-paperwork-checks--510e4bd0ac",
+  "source": "mcp-registry",
+  "key": "mcp:host.beacon.worker.paperwork-checks/w2-osha-835-checks",
+  "title": "MCP server host.beacon.worker.paperwork-checks/w2-osha-835-checks: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "host.beacon.worker.paperwork-checks/w2-osha-835-checks",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Free filing checks: US W-2, 1099, OSHA; Canada T4A; Singapore, Colombia, Morocco, South Africa.",
+    "repository": "",
+    "website": "https://attachment-autosave.agenturl.dev/assistants.html",
+    "packages": [],
+    "remote_hosts": [
+      "paperwork-checks.worker.beacon.host"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-29T00:52:47.239641Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://attachment-autosave.agenturl.dev/assistants.html",
+    "https://paperwork-checks.worker.beacon.host/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:56Z"
+}

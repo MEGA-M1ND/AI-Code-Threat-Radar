@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-b2b-saa-5d5461cb93",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-b2b-saas",
+  "title": "MCP server io.github.chiaballs/dockyard-b2b-saas: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-b2b-saas",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Directory of B2B commerce, HR, payroll and accounting software with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T04:47:34.985114Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-b2b-saas/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-chiaballs-dockyard-hardwar-dbe4240fe1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.chiaballs/dockyard-hardware",
+  "title": "MCP server io.github.chiaballs/dockyard-hardware: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.chiaballs/dockyard-hardware",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Directory of computer, GPU, storage, memory and PC parts retailers with human handoff links.",
+    "repository": "",
+    "website": "https://dockyard.dockyard-hub.workers.dev/dockyard-hardware",
+    "packages": [],
+    "remote_hosts": [
+      "dockyard.dockyard-hub.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-23T17:54:22.856136Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-hardware",
+    "https://dockyard.dockyard-hub.workers.dev/dockyard-hardware/mcp"
+  ],
+  "discovered_at": "2026-12-29T15:11:58Z"
+}
