@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-grantdiff-grantdiff-61d07a5d10",
+  "source": "mcp-registry",
+  "key": "mcp:com.grantdiff/grantdiff",
+  "title": "MCP server com.grantdiff/grantdiff: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.grantdiff/grantdiff",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Search IRS 990-PF private foundation grants by funder or grantee, with payout-gap alerts.",
+    "repository": "",
+    "website": "https://grantdiff.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "grantdiff.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:25:07.592417Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://grantdiff.com/agents",
+    "https://grantdiff.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

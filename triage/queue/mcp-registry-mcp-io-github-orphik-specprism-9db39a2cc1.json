@@ -1,0 +1,36 @@
+{
+  "id": "mcp-registry-mcp-io-github-orphik-specprism-9db39a2cc1",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.orphik/specprism",
+  "title": "MCP server io.github.orphik/specprism: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.orphik/specprism",
+    "rule": "status-change",
+    "version": "3.2.9",
+    "status": "deleted",
+    "description": "100% free MIT 3-tool MCP server: Pre-Prompt Guardrails, invariants.yaml & adversarial PR gate.",
+    "repository": "https://github.com/orphik/specprism",
+    "website": "https://spec-prism.app",
+    "packages": [
+      "npm:specprism"
+    ],
+    "remote_hosts": [
+      "spec-prism.app"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T04:49:07.37603Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/orphik/specprism",
+    "https://spec-prism.app",
+    "https://spec-prism.app/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:27Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "mcp-registry-mcp-com-fallscitylabs-heiti-ba45736f0c",
+  "source": "mcp-registry",
+  "key": "mcp:com.fallscitylabs/heiti",
+  "title": "MCP server com.fallscitylabs/heiti: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.fallscitylabs/heiti",
+    "rule": "status-change",
+    "version": "0.6.0",
+    "status": "deprecated",
+    "description": "Your AI agent reads your recorded meetings: transcripts, who spoke, people and tasks. Runs locally.",
+    "repository": "",
+    "website": "https://fallscitylabs.com/heiti/mcp/?src=mcp",
+    "packages": [],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-28T06:20:04.939336Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fallscitylabs.com/heiti/mcp/?src=mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

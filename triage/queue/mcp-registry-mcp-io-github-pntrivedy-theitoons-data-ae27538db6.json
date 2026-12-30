@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-pntrivedy-theitoons-data-ae27538db6",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.pntrivedy/theitoons-data",
+  "title": "MCP server io.github.pntrivedy/theitoons-data: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.pntrivedy/theitoons-data",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Instagram, YouTube, Maps, Search and web scrape data tools for AI agents, pay per call.",
+    "repository": "https://github.com/pntrivedy/theitoons-data-mcp",
+    "website": "https://app.theitoons.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "app.theitoons.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T20:26:54.842337Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/pntrivedy/theitoons-data-mcp",
+    "https://app.theitoons.com/developers",
+    "https://app.theitoons.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:28Z"
+}

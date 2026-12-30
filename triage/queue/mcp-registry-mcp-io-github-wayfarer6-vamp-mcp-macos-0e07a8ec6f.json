@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-wayfarer6-vamp-mcp-macos-0e07a8ec6f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.wayfarer6/vamp-mcp-macos",
+  "title": "MCP server io.github.wayfarer6/vamp-mcp-macos: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.wayfarer6/vamp-mcp-macos",
+    "rule": "status-change",
+    "version": "0.3.38",
+    "status": "deleted",
+    "description": "Manage local UTM VMs, SSH hosts and reviewed workflows on Apple Silicon.",
+    "repository": "https://github.com/wayfarer6/vamp-mcp",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/wayfarer6/vamp-mcp/releases/download/v0.3.38/vamp-mcp-0.3.38-darwin-arm64.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-26T02:57:05.306628Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/wayfarer6/vamp-mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:28Z"
+}

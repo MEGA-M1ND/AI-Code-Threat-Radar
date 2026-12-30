@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-planfilings-planfilings-27b69e16e6",
+  "source": "mcp-registry",
+  "key": "mcp:com.planfilings/planfilings",
+  "title": "MCP server com.planfilings/planfilings: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.planfilings/planfilings",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Form 5500 data for 401(k) and health plans: broker commissions, vendor fees, filing alerts.",
+    "repository": "",
+    "website": "https://planfilings.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "planfilings.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:26:18.230362Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://planfilings.com/agents",
+    "https://planfilings.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

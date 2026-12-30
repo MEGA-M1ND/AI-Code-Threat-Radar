@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-sang0424-crowdians-343f06096a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Sang0424/crowdians",
+  "title": "MCP server io.github.Sang0424/crowdians: status change",
+  "why": "the registry moved this server from deprecated to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Sang0424/crowdians",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Save decisions from AI conversations as drafts for review and search approved documents.",
+    "repository": "",
+    "website": "https://crowdians.com/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.crowdians.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T12:32:33.686866Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://crowdians.com/docs/mcp",
+    "https://mcp.crowdians.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:26Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-useshallmatrix-shallmatrix-8be943a85e",
+  "source": "mcp-registry",
+  "key": "mcp:com.useshallmatrix/shallmatrix",
+  "title": "MCP server com.useshallmatrix/shallmatrix: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.useshallmatrix/shallmatrix",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Turn a federal RFP or SAM.gov notice into a page-cited compliance matrix of every shall/must.",
+    "repository": "",
+    "website": "https://useshallmatrix.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "useshallmatrix.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:28:03.101332Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://useshallmatrix.com/agents",
+    "https://useshallmatrix.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:25Z"
+}

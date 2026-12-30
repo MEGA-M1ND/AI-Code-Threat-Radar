@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-dmarcrelay-dmarcrelay-8993edc7a8",
+  "source": "mcp-registry",
+  "key": "mcp:com.dmarcrelay/dmarcrelay",
+  "title": "MCP server com.dmarcrelay/dmarcrelay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.dmarcrelay/dmarcrelay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Audit DMARC and recursive SPF lookups, read DMARC reports and get spoof and DNS drift alerts.",
+    "repository": "",
+    "website": "https://dmarcrelay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "dmarcrelay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T04:22:08.397896Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dmarcrelay.com/agents",
+    "https://dmarcrelay.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

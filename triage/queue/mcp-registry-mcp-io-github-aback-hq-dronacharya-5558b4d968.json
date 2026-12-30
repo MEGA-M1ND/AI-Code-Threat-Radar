@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-aback-hq-dronacharya-5558b4d968",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.aback-hq/dronacharya",
+  "title": "MCP server io.github.aback-hq/dronacharya: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.aback-hq/dronacharya",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search open jobs, internships, JEE past papers and company interview guides. No key needed.",
+    "repository": "",
+    "website": "https://dronacharya.ai/connect",
+    "packages": [],
+    "remote_hosts": [
+      "dronacharya.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-22T14:36:15.835894Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://dronacharya.ai/connect",
+    "https://dronacharya.ai/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:26Z"
+}

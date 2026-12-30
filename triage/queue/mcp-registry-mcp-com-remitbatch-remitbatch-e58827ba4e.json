@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-remitbatch-remitbatch-e58827ba4e",
+  "source": "mcp-registry",
+  "key": "mcp:com.remitbatch/remitbatch",
+  "title": "MCP server com.remitbatch/remitbatch: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.remitbatch/remitbatch",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Match customer remittances to open Xero invoices to the cent and stage a Xero batch payment.",
+    "repository": "",
+    "website": "https://remitbatch.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "remitbatch.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:26:52.999208Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://remitbatch.com/agents",
+    "https://remitbatch.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

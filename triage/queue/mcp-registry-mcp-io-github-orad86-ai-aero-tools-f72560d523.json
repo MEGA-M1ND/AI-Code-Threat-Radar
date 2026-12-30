@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-orad86-ai-aero-tools-f72560d523",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.orad86/ai-aero-tools",
+  "title": "MCP server io.github.orad86/ai-aero-tools: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.orad86/ai-aero-tools",
+    "rule": "status-change",
+    "version": "3.1.31",
+    "status": "deprecated",
+    "description": "Aviation tools for AI agents: weather, NOTAMs, routing, airports, flight planning and maps.",
+    "repository": "https://github.com/orad86/ai-aero-tools",
+    "website": "https://github.com/orad86/ai-aero-tools#readme",
+    "packages": [
+      "npm:ai-aero-tools",
+      "oci:ghcr.io/orad86/ai-aero-tools:3.1.31"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T08:45:19.891249Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/orad86/ai-aero-tools",
+    "https://github.com/orad86/ai-aero-tools#readme"
+  ],
+  "discovered_at": "2026-12-30T14:30:27Z"
+}

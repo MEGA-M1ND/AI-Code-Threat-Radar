@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-kr-aljal-basics-korea-travel-3a01ad6720",
+  "source": "mcp-registry",
+  "key": "mcp:kr.aljal.basics/korea-travel",
+  "title": "MCP server kr.aljal.basics/korea-travel: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "kr.aljal.basics/korea-travel",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Moved to Korea in Hand: https://koreainhand.com/mcp (com.koreainhand/korea-travel)",
+    "repository": "",
+    "website": "https://koreainhand.com",
+    "packages": [],
+    "remote_hosts": [
+      "basics.aljal.kr"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T10:29:04.004764Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://koreainhand.com",
+    "https://basics.aljal.kr/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:28Z"
+}

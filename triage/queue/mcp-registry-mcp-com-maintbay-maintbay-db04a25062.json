@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-maintbay-maintbay-db04a25062",
+  "source": "mcp-registry",
+  "key": "mcp:com.maintbay/maintbay",
+  "title": "MCP server com.maintbay/maintbay: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.maintbay/maintbay",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Equipment upkeep for small sites: overdue checks, work orders and repair costs per machine.",
+    "repository": "",
+    "website": "https://maintbay.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "maintbay.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T12:27:04.389229Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://maintbay.com/agents",
+    "https://maintbay.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

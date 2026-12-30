@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-zerosettle-mcp-47018b236b",
+  "source": "mcp-registry",
+  "key": "mcp:io.zerosettle/mcp",
+  "title": "MCP server io.zerosettle/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.zerosettle/mcp",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Read-only revenue, subscriptions, customers, and experiments tools for ZeroSettle accounts.",
+    "repository": "https://github.com/zerosettle/zerosettle-mcp",
+    "website": "https://docs.zerosettle.io/ai/overview",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.zerosettle.io"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-19T21:10:57.978942Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/zerosettle/zerosettle-mcp",
+    "https://docs.zerosettle.io/ai/overview",
+    "https://mcp.zerosettle.io/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:28Z"
+}

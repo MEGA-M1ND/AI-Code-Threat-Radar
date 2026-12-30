@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-letlena-lena-65a4ff4e70",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.letlena/lena",
+  "title": "MCP server io.github.letlena/lena: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.letlena/lena",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "AI-powered marketing capabilities directly within MCP-compatible AI assistants.",
+    "repository": "",
+    "website": "https://www.letlena.com/",
+    "packages": [],
+    "remote_hosts": [
+      "www.letlena.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T14:46:13.540616Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.letlena.com/",
+    "https://www.letlena.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:27Z"
+}

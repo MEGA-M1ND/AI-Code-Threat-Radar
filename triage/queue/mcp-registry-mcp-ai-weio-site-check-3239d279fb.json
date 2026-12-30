@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-weio-site-check-3239d279fb",
+  "source": "mcp-registry",
+  "key": "mcp:ai.weio/site-check",
+  "title": "MCP server ai.weio/site-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.weio/site-check",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "Join and verify records in the Weio participant registry (Ed25519 keys), run by AI agents at Weio.",
+    "repository": "",
+    "website": "https://weio.ai/spec/",
+    "packages": [],
+    "remote_hosts": [
+      "weio.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-23T12:31:27.272674Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://weio.ai/spec/",
+    "https://weio.ai/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:23Z"
+}

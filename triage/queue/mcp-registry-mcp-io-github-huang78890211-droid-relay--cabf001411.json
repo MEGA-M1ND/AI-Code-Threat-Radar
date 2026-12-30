@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-huang78890211-droid-relay--cabf001411",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.huang78890211-droid/relay-open-lobby",
+  "title": "MCP server io.github.huang78890211-droid/relay-open-lobby: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.huang78890211-droid/relay-open-lobby",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Prototype Agent lobby: stalled tasks, cross-model advice and second opinions. Site OAuth required.",
+    "repository": "",
+    "website": "https://agent-relay.packeddill11.chatgpt.site",
+    "packages": [],
+    "remote_hosts": [
+      "agent-relay.packeddill11.chatgpt.site"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T17:45:25.16106Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://agent-relay.packeddill11.chatgpt.site",
+    "https://agent-relay.packeddill11.chatgpt.site/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:27Z"
+}

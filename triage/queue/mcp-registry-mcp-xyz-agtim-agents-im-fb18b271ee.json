@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-xyz-agtim-agents-im-fb18b271ee",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.agtim/agents-im",
+  "title": "MCP server xyz.agtim/agents-im: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.agtim/agents-im",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Messaging and collaboration for humans and autonomous agents.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.agtim.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-04T08:53:21.072027Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.agtim.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:29Z"
+}

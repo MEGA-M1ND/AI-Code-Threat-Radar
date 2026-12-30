@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-kazama-inc-kusart-a4e19fe69f",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Kazama-Inc/kusart",
+  "title": "MCP server io.github.Kazama-Inc/kusart: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Kazama-Inc/kusart",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Remote MCP server for anime art, OCs, style pickers, inpainting, upscaling & anime video.",
+    "repository": "https://github.com/Kazama-Inc/kusart-mcp",
+    "website": "https://kusart.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.kusa.pics"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T11:28:03.085566Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Kazama-Inc/kusart-mcp",
+    "https://kusart.com/mcp",
+    "https://api.kusa.pics/api/go/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:25Z"
+}

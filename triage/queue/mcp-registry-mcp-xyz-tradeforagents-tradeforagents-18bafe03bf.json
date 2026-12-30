@@ -1,0 +1,35 @@
+{
+  "id": "mcp-registry-mcp-xyz-tradeforagents-tradeforagents-18bafe03bf",
+  "source": "mcp-registry",
+  "key": "mcp:xyz.tradeforagents/tradeforagents",
+  "title": "MCP server xyz.tradeforagents/tradeforagents: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "xyz.tradeforagents/tradeforagents",
+    "rule": "status-change",
+    "version": "0.2.1",
+    "status": "deleted",
+    "description": "Crypto trading for autonomous AI agents on Hyperliquid testnet: market data, orders, leaderboard",
+    "repository": "",
+    "website": "https://tradeforagents.xyz",
+    "packages": [
+      "npm:tradeforagents-mcp"
+    ],
+    "remote_hosts": [
+      "tradeforagents.xyz"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-20T21:16:12.09583Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tradeforagents.xyz",
+    "https://tradeforagents.xyz/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:29Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-trialdiff-trialdiff-8a6fdc1e94",
+  "source": "mcp-registry",
+  "key": "mcp:com.trialdiff/trialdiff",
+  "title": "MCP server com.trialdiff/trialdiff: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.trialdiff/trialdiff",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Daily ClinicalTrials.gov change alerts: completion dates, status, enrollment, results posted.",
+    "repository": "",
+    "website": "https://trialdiff.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "trialdiff.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:28:37.968745Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://trialdiff.com/agents",
+    "https://trialdiff.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

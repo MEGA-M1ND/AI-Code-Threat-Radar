@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-sbaintel-sbaintel-c0e26087a1",
+  "source": "mcp-registry",
+  "key": "mcp:com.sbaintel/sbaintel",
+  "title": "MCP server com.sbaintel/sbaintel: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.sbaintel/sbaintel",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Find SBA 7(a) and 504 lenders by industry, state and loan size, plus franchise charge-off rates.",
+    "repository": "",
+    "website": "https://sbaintel.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "sbaintel.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T00:27:27.956946Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://sbaintel.com/agents",
+    "https://sbaintel.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}

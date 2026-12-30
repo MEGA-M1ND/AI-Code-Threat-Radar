@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-parfill-parfill-58b6c3503a",
+  "source": "mcp-registry",
+  "key": "mcp:com.parfill/parfill",
+  "title": "MCP server com.parfill/parfill: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.parfill/parfill",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Shopify reorder points, days of cover, purchase orders and landed cost per unit.",
+    "repository": "",
+    "website": "https://parfill.com/agents",
+    "packages": [],
+    "remote_hosts": [
+      "parfill.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-23T10:02:43.853369Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://parfill.com/agents",
+    "https://parfill.com/mcp"
+  ],
+  "discovered_at": "2026-12-30T14:30:24Z"
+}
