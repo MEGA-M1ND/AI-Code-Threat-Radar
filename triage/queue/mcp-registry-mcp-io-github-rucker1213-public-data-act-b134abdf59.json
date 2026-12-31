@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-rucker1213-public-data-act-b134abdf59",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.rucker1213/public-data-actors",
+  "title": "MCP server io.github.rucker1213/public-data-actors: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.rucker1213/public-data-actors",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "SEC Form D, Form 144, 13D/13G, OSHA inspections and EPA ECHO data via Apify's official MCP server.",
+    "repository": "",
+    "website": "https://apify.com/rucker1213",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T02:07:26.846823Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/rucker1213",
+    "https://mcp.apify.com/?tools=rucker1213/sec-form-d-funding-leads,rucker1213/sec-form-144-insider-sales,rucker1213/sec-schedule-13d-13g-activist-stakes,rucker1213/osha-inspections-violations,rucker1213/epa-echo-facility-enforcement"
+  ],
+  "discovered_at": "2026-12-31T14:42:30Z"
+}

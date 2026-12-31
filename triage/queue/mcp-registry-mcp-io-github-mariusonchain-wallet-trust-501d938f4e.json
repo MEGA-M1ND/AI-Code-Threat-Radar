@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-mariusonchain-wallet-trust-501d938f4e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.MariusOnChain/wallet-trust-score",
+  "title": "MCP server io.github.MariusOnChain/wallet-trust-score: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.MariusOnChain/wallet-trust-score",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Pre-payment wallet and contract safety check for phishing, drainers and sanctions.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "wallet-trust-score.mariusonchain.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T09:27:20.039066Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://wallet-trust-score.mariusonchain.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:28Z"
+}

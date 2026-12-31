@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-turnazeynep081-mcp-usdt-in-4ae8574bbe",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.turnazeynep081/mcp-usdt-invoice",
+  "title": "MCP server io.github.turnazeynep081/mcp-usdt-invoice: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.turnazeynep081/mcp-usdt-invoice",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Generate USDT invoices with network and amount validation.",
+    "repository": "https://github.com/turnazeynep081/mcp-usdt-invoice",
+    "website": "https://heleket-invoice-archive.net/?mode=admin",
+    "packages": [
+      "npm:mcp-usdt-invoice"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T10:28:10.211229Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turnazeynep081/mcp-usdt-invoice",
+    "https://heleket-invoice-archive.net/?mode=admin"
+  ],
+  "discovered_at": "2026-12-31T14:42:30Z"
+}

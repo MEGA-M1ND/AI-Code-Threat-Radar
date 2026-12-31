@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-revlock-revlock-11382dd4aa",
+  "source": "mcp-registry",
+  "key": "mcp:app.revlock/revlock",
+  "title": "MCP server app.revlock/revlock: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.revlock/revlock",
+    "rule": "status-change",
+    "version": "0.13.1",
+    "status": "deleted",
+    "description": "Send what a chat built to Revlock on your computer: tested, kept and reviewed by you.",
+    "repository": "",
+    "website": "https://revlock.app/",
+    "packages": [],
+    "remote_hosts": [
+      "revlock.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T22:15:31.865125Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://revlock.app/",
+    "https://revlock.app/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

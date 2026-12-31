@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-ihym-mitroo-364ed60c68",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ihym/mitroo",
+  "title": "MCP server io.github.ihym/mitroo: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ihym/mitroo",
+    "rule": "status-change",
+    "version": "0.4.0",
+    "status": "deprecated",
+    "description": "Greek companies in public registers: GEMI, contracts (KIMDIS), payments (Diavgeia), AADE debts",
+    "repository": "https://github.com/ihym/mitroo",
+    "website": "",
+    "packages": [
+      "npm:@ihym/mitroo"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T17:16:48.70018Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ihym/mitroo"
+  ],
+  "discovered_at": "2026-12-31T14:42:29Z"
+}

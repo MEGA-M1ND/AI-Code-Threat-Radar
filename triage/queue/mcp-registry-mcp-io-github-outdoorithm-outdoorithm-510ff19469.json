@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-outdoorithm-outdoorithm-510ff19469",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.outdoorithm/outdoorithm",
+  "title": "MCP server io.github.outdoorithm/outdoorithm: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.outdoorithm/outdoorithm",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deleted",
+    "description": "Campground search, live availability, weather, safety, and gear for 10,000+ US campgrounds.",
+    "repository": "https://github.com/outdoorithm/website",
+    "website": "https://outdoorithm.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.outdoorithm.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-27T17:49:30.096343Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/outdoorithm/website",
+    "https://outdoorithm.com",
+    "https://mcp.outdoorithm.com/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:30Z"
+}

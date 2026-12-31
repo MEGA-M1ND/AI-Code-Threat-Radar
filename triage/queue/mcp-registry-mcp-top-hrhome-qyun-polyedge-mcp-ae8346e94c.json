@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-top-hrhome-qyun-polyedge-mcp-ae8346e94c",
+  "source": "mcp-registry",
+  "key": "mcp:top.hrhome.qyun/polyedge-mcp",
+  "title": "MCP server top.hrhome.qyun/polyedge-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "top.hrhome.qyun/polyedge-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "5 institutional fair-value anchors & Contract-Lawyer AI settlement rule-trap scanner for Polymarket.",
+    "repository": "",
+    "website": "https://qyun.hrhome.top",
+    "packages": [],
+    "remote_hosts": [
+      "qyun.hrhome.top"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-17T13:09:20.396925Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://qyun.hrhome.top",
+    "https://qyun.hrhome.top/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:31Z"
+}

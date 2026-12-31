@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-com-alrebro-alrebro-9c9c6193df",
+  "source": "mcp-registry",
+  "key": "mcp:com.alrebro/alrebro",
+  "title": "MCP server com.alrebro/alrebro: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.alrebro/alrebro",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Reddit marketing without the ban. Find buyer threads, check rules, draft replies.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "alrebro.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-15T05:36:34.643064Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://alrebro.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-netlify-rowlark-career-site-jobs-d6ffa42bd6",
+  "source": "mcp-registry",
+  "key": "mcp:app.netlify.rowlark/career-site-jobs",
+  "title": "MCP server app.netlify.rowlark/career-site-jobs: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.netlify.rowlark/career-site-jobs",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Search 1.1M jobs on 37,000+ career sites, or find companies hiring, with email and phone.",
+    "repository": "",
+    "website": "https://rowlark.netlify.app/job-search-mcp.html",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T01:17:23.530682Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://rowlark.netlify.app/job-search-mcp.html",
+    "https://mcp.apify.com/?tools=rowlark/career-page-jobs-scraper"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

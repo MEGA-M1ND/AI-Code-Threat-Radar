@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-spacemushroom-canadian-imp-2965ffd369",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.SpaceMushroom/canadian-importers-by-hs-code",
+  "title": "MCP server io.github.SpaceMushroom/canadian-importers-by-hs-code: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.SpaceMushroom/canadian-importers-by-hs-code",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Find companies importing a product into Canada by HS code or product word. Official 2024 data.",
+    "repository": "",
+    "website": "https://apify.com/space_engineer/canadian-importers-by-hs-code",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T15:45:04.480193Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://apify.com/space_engineer/canadian-importers-by-hs-code",
+    "https://mcp.apify.com/?tools=space_engineer/canadian-importers-by-hs-code"
+  ],
+  "discovered_at": "2026-12-31T14:42:28Z"
+}

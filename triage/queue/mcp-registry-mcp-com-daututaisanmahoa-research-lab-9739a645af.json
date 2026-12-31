@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-daututaisanmahoa-research-lab-9739a645af",
+  "source": "mcp-registry",
+  "key": "mcp:com.daututaisanmahoa/research-lab",
+  "title": "MCP server com.daututaisanmahoa/research-lab: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.daututaisanmahoa/research-lab",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Daily crypto market data (Vietnamese): market cap, stablecoins, open interest, funding, Fear&Greed",
+    "repository": "",
+    "website": "https://daututaisanmahoa.com/du-lieu/api",
+    "packages": [],
+    "remote_hosts": [
+      "daututaisanmahoa.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-09T15:44:28.738218Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://daututaisanmahoa.com/du-lieu/api",
+    "https://daututaisanmahoa.com/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

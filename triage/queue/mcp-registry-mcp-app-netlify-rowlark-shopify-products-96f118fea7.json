@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-netlify-rowlark-shopify-products-96f118fea7",
+  "source": "mcp-registry",
+  "key": "mcp:app.netlify.rowlark/shopify-products",
+  "title": "MCP server app.netlify.rowlark/shopify-products: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.netlify.rowlark/shopify-products",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Products and stock from any Shopify or WooCommerce store, compared, tracked or ready to import.",
+    "repository": "",
+    "website": "https://rowlark.netlify.app/shopify-products-scraper.html",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T03:23:53.582785Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://rowlark.netlify.app/shopify-products-scraper.html",
+    "https://mcp.apify.com/?tools=rowlark/shopify-woocommerce-products-scraper"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "slopsquat-pypi-langchain-cove-e41cd718a3",
+  "source": "slopsquat",
+  "key": "pypi:langchain-cove",
+  "title": "langchain-cove (pypi) resembles langchain-core",
+  "why": "1 character edit from langchain-core",
+  "suggested_category": "slopsquat-package",
+  "confidence": "high",
+  "evidence": {
+    "registry": "pypi",
+    "name": "langchain-cove",
+    "target": "langchain-core",
+    "rule": "edit",
+    "distance": 1,
+    "created": "2026-12-30T22:27:46.608691Z",
+    "last_release": "2026-12-30T22:27:47.765671Z",
+    "release_count": 1,
+    "summary": "Run LangChain Deep Agents in a Cove VM",
+    "author": "",
+    "home_page": "https://pypi.org/project/langchain-cove/",
+    "age_days": 0.7
+  },
+  "urls": [
+    "https://pypi.org/project/langchain-cove/"
+  ],
+  "discovered_at": "2026-12-31T14:42:41Z"
+}

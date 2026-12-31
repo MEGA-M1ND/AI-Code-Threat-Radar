@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-teaad6-changelog-api-23ac9af155",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.TeaAD6/changelog-api",
+  "title": "MCP server io.github.TeaAD6/changelog-api: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.TeaAD6/changelog-api",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Store, search and publish release notes from AI tools.",
+    "repository": "https://github.com/TeaAD6/changelog-api",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "changelog-api.adelateasestak.workers.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T18:00:22.429109Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/TeaAD6/changelog-api",
+    "https://changelog-api.adelateasestak.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:28Z"
+}

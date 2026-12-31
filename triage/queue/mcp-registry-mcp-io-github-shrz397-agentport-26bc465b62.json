@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-shrz397-agentport-26bc465b62",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.shrz397/agentport",
+  "title": "MCP server io.github.shrz397/agentport: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.shrz397/agentport",
+    "rule": "status-change",
+    "version": "0.3.1",
+    "status": "deprecated",
+    "description": "MCP gateway to 800+ verified servers: open search, free-key call_tool, metered archive credits.",
+    "repository": "https://github.com/shrz397/agentport",
+    "website": "https://agentport.online",
+    "packages": [],
+    "remote_hosts": [
+      "gateway.agentport.online"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T02:48:02.149329Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/shrz397/agentport",
+    "https://agentport.online",
+    "https://gateway.agentport.online/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:30Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-netlify-rowlark-audio-video-to-t-f9dbabb00e",
+  "source": "mcp-registry",
+  "key": "mcp:app.netlify.rowlark/audio-video-to-text",
+  "title": "MCP server app.netlify.rowlark/audio-video-to-text: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.netlify.rowlark/audio-video-to-text",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Transcribe audio and video in 25 languages to text, Word or SRT, or burn captions into a video.",
+    "repository": "",
+    "website": "https://rowlark.netlify.app/audio-to-text.html",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T03:23:53.5334Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://rowlark.netlify.app/audio-to-text.html",
+    "https://mcp.apify.com/?tools=rowlark/audio-video-to-text"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

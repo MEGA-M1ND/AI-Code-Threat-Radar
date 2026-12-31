@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-getagentidentity-agent-identity-05149a79d8",
+  "source": "mcp-registry",
+  "key": "mcp:com.getagentidentity/agent-identity",
+  "title": "MCP server com.getagentidentity/agent-identity: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.getagentidentity/agent-identity",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "Discover dedicated AI agent phone numbers, plans and secure external agent onboarding.",
+    "repository": "",
+    "website": "https://getagentidentity.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.getagentidentity.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T14:45:57.267203Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://getagentidentity.com/developers",
+    "https://mcp.getagentidentity.com/api/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:26Z"
+}

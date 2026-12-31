@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-pruviq-verdicts-6429e5f08a",
+  "source": "mcp-registry",
+  "key": "mcp:com.pruviq/verdicts",
+  "title": "MCP server com.pruviq/verdicts: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.pruviq/verdicts",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Read-only crypto strategy backtest & verification verdicts. No trading tools; every result is cited.",
+    "repository": "",
+    "website": "https://pruviq.com/methodology/",
+    "packages": [],
+    "remote_hosts": [
+      "pruviq.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-01T23:22:27.346169Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pruviq.com/methodology/",
+    "https://pruviq.com/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:26Z"
+}

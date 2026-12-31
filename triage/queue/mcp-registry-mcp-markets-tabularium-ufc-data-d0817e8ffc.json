@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-markets-tabularium-ufc-data-d0817e8ffc",
+  "source": "mcp-registry",
+  "key": "mcp:markets.tabularium/ufc-data",
+  "title": "MCP server markets.tabularium/ufc-data: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "markets.tabularium/ufc-data",
+    "rule": "status-change",
+    "version": "1.4.0",
+    "status": "deprecated",
+    "description": "Sports odds, Kalshi and Polymarket trades, injuries, results in SQL: NFL, NBA, NHL, college, UFC.",
+    "repository": "",
+    "website": "https://tabularium.markets/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.tabularium.markets"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-29T00:28:13.721609Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tabularium.markets/mcp",
+    "https://api.tabularium.markets/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:31Z"
+}

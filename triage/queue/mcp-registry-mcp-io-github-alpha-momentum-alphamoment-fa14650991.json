@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-alpha-momentum-alphamoment-fa14650991",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Alpha-Momentum/alphamomentum",
+  "title": "MCP server io.github.Alpha-Momentum/alphamomentum: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Alpha-Momentum/alphamomentum",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "US market data for AI agents: fundamentals, prices, filings, ownership and macro.",
+    "repository": "https://github.com/Alpha-Momentum/alphamomentum-mcp",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.alphamomentum.ai"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-25T16:42:22.298503Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Alpha-Momentum/alphamomentum-mcp",
+    "https://mcp.alphamomentum.ai/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:27Z"
+}

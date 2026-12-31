@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-su-mi-ka-vm-hands-daa45b0320",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.su-mi-ka/vm-hands",
+  "title": "MCP server io.github.su-mi-ka/vm-hands: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.su-mi-ka/vm-hands",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "A virtual machine with its own screen: computer-use actions, a Firefox, and bash, over MCP.",
+    "repository": "https://github.com/su-mi-ka/vm-hands",
+    "website": "",
+    "packages": [
+      "oci:ghcr.io/su-mi-ka/vm-hands:0.1.0"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-29T19:26:04.913996Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/su-mi-ka/vm-hands"
+  ],
+  "discovered_at": "2026-12-31T14:42:30Z"
+}

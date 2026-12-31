@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-netlify-rowlark-pdf-image-to-tex-d6b1360935",
+  "source": "mcp-registry",
+  "key": "mcp:app.netlify.rowlark/pdf-image-to-text",
+  "title": "MCP server app.netlify.rowlark/pdf-image-to-text: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.netlify.rowlark/pdf-image-to-text",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Read PDFs and scans as text, Word and tables, or pull invoices and chosen details into Excel.",
+    "repository": "",
+    "website": "https://rowlark.netlify.app/pdf-to-text.html",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T03:23:53.447138Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://rowlark.netlify.app/pdf-to-text.html",
+    "https://mcp.apify.com/?tools=rowlark/pdf-image-to-text"
+  ],
+  "discovered_at": "2026-12-31T14:42:25Z"
+}

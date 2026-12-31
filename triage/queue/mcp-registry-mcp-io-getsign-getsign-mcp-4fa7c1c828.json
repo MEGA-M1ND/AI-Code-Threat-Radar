@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-getsign-getsign-mcp-4fa7c1c828",
+  "source": "mcp-registry",
+  "key": "mcp:io.getsign/getsign-mcp",
+  "title": "MCP server io.getsign/getsign-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.getsign/getsign-mcp",
+    "rule": "status-change",
+    "version": "1.9.1",
+    "status": "deleted",
+    "description": "Send, track, and complete e-signature workflows on monday.com boards.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "board-mcp.getsign.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-11T03:17:02.207841Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://board-mcp.getsign.io/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:27Z"
+}

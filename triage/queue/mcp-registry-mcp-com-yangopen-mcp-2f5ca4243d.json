@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-yangopen-mcp-2f5ca4243d",
+  "source": "mcp-registry",
+  "key": "mcp:com.yangopen/mcp",
+  "title": "MCP server com.yangopen/mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.yangopen/mcp",
+    "rule": "status-change",
+    "version": "1.7.2",
+    "status": "deleted",
+    "description": "Vietnamese text to speech, photo and PDF tools, QR codes. Free, daily limits. Older accounts only.",
+    "repository": "",
+    "website": "https://yangopen.com/guides/claude-mcp-connector/",
+    "packages": [],
+    "remote_hosts": [
+      "yangopen.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-15T13:56:48.242392Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://yangopen.com/guides/claude-mcp-connector/",
+    "https://yangopen.com/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:27Z"
+}

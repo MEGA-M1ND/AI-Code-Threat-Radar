@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-watchbreaker-vintage-omega-e2ff6e2f28",
+  "source": "mcp-registry",
+  "key": "mcp:com.watchbreaker/vintage-omega",
+  "title": "MCP server com.watchbreaker/vintage-omega: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.watchbreaker/vintage-omega",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Vintage Omega watches: date by serial, case references, crystals, part numbers, lift angles.",
+    "repository": "",
+    "website": "https://watchbreaker.com/omega-lookup-for-ai",
+    "packages": [],
+    "remote_hosts": [
+      "watchbreaker.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-29T21:52:58.986667Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://watchbreaker.com/omega-lookup-for-ai",
+    "https://watchbreaker.com/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:27Z"
+}

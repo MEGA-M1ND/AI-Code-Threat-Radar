@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-mariusonchain-approval-gua-8c95f28244",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.MariusOnChain/approval-guard",
+  "title": "MCP server io.github.MariusOnChain/approval-guard: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.MariusOnChain/approval-guard",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Lists open token approvals and flags risky spenders with a clear verdict.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "approval-guard.mariusonchain.workers.dev"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T12:06:52.798876Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://approval-guard.mariusonchain.workers.dev/mcp"
+  ],
+  "discovered_at": "2026-12-31T14:42:28Z"
+}

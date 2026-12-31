@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-goedelsoup-yidam-9d34be33ad",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.goedelsoup/yidam",
+  "title": "MCP server io.github.goedelsoup/yidam: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.goedelsoup/yidam",
+    "rule": "status-change",
+    "version": "0.38.0",
+    "status": "deprecated",
+    "description": "Search, read and walk the graph of a git-backed yidam knowledge corpus over stdio.",
+    "repository": "https://github.com/goedelsoup/yidam",
+    "website": "https://yidam.goedelsoup.io/docs/mcp-server/",
+    "packages": [
+      "cargo:yidam"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-30T15:56:24.939212Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/goedelsoup/yidam",
+    "https://yidam.goedelsoup.io/docs/mcp-server/"
+  ],
+  "discovered_at": "2026-12-31T14:42:29Z"
+}
