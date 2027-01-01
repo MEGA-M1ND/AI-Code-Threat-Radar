@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-blacklabelbots-operator-site-mcp-76b71fb60e",
+  "source": "mcp-registry",
+  "key": "mcp:com.blacklabelbots/operator-site-mcp",
+  "title": "MCP server com.blacklabelbots/operator-site-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.blacklabelbots/operator-site-mcp",
+    "rule": "status-change",
+    "version": "2026.09.15",
+    "status": "deprecated",
+    "description": "Search and read public Black Label Operator pages with source URLs.",
+    "repository": "",
+    "website": "https://operator.blacklabelbots.com/connect",
+    "packages": [],
+    "remote_hosts": [
+      "operator.blacklabelbots.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-17T07:06:59.735818Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://operator.blacklabelbots.com/connect",
+    "https://operator.blacklabelbots.com/agent/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

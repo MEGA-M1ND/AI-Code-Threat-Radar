@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-signetloom-b2b-website-con-f2b4c471d4",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.signetloom/b2b-website-contact-tech-enricher",
+  "title": "MCP server io.github.signetloom/b2b-website-contact-tech-enricher: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.signetloom/b2b-website-contact-tech-enricher",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Enrich company websites with public business contacts and tech stack. Pay per result.",
+    "repository": "https://github.com/signetloom/signetloom-skills",
+    "website": "https://apify.com/polynobi/b2b-website-contact-tech-enricher",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.apify.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-29T13:02:49.585324Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/signetloom/signetloom-skills",
+    "https://apify.com/polynobi/b2b-website-contact-tech-enricher",
+    "https://mcp.apify.com?tools=polynobi/b2b-website-contact-tech-enricher"
+  ],
+  "discovered_at": "2027-01-01T15:07:24Z"
+}

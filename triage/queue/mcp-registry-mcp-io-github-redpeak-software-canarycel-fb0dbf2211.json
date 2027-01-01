@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-redpeak-software-canarycel-fb0dbf2211",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.redpeak-software/canarycell-action",
+  "title": "MCP server io.github.redpeak-software/canarycell-action: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.redpeak-software/canarycell-action",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deprecated",
+    "description": "Offline Skill Guard & security scanner for SKILL.md files and MCP servers over read-only stdio.",
+    "repository": "https://github.com/redpeak-software/canarycell-action",
+    "website": "https://github.com/redpeak-software/canarycell-action",
+    "packages": [
+      "pypi:canarycell"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T23:05:33.906324Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/redpeak-software/canarycell-action",
+    "https://github.com/redpeak-software/canarycell-action"
+  ],
+  "discovered_at": "2027-01-01T15:07:24Z"
+}

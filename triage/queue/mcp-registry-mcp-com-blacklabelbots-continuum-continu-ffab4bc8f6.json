@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-blacklabelbots-continuum-continu-ffab4bc8f6",
+  "source": "mcp-registry",
+  "key": "mcp:com.blacklabelbots.continuum/continuum",
+  "title": "MCP server com.blacklabelbots.continuum/continuum: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.blacklabelbots.continuum/continuum",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Agent continuity audits, referrals, sponsor packets, and Stripe Checkout for Continuum.",
+    "repository": "",
+    "website": "https://continuum.blacklabelbots.com",
+    "packages": [],
+    "remote_hosts": [
+      "continuum.blacklabelbots.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-22T17:19:49.915089Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://continuum.blacklabelbots.com",
+    "https://continuum.blacklabelbots.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

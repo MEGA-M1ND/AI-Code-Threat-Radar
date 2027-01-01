@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-skillqd-skillqd-a673e165c3",
+  "source": "mcp-registry",
+  "key": "mcp:com.skillqd/skillqd",
+  "title": "MCP server com.skillqd/skillqd: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.skillqd/skillqd",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Find, add and publish skills for AI assistants by asking in chat. Free, no account.",
+    "repository": "",
+    "website": "https://skillqd.com",
+    "packages": [],
+    "remote_hosts": [
+      "skillqd.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T08:11:37.616526Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://skillqd.com",
+    "https://skillqd.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

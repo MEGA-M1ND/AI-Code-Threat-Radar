@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-firepip-mcp-recall-check-738a520965",
+  "source": "mcp-registry",
+  "key": "mcp:com.firepip.mcp/recall-check",
+  "title": "MCP server com.firepip.mcp/recall-check: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.firepip.mcp/recall-check",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Product safety recalls: US CPSC, EU Safety Gate and UK OPSS in one call, by barcode, model or name.",
+    "repository": "",
+    "website": "https://recalls.firepip.com",
+    "packages": [],
+    "remote_hosts": [
+      "recalls.firepip.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T05:25:15.636139Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://recalls.firepip.com",
+    "https://recalls.firepip.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

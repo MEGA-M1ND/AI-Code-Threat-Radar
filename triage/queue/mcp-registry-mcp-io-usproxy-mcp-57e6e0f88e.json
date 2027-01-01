@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-usproxy-mcp-57e6e0f88e",
+  "source": "mcp-registry",
+  "key": "mcp:io.usproxy/mcp",
+  "title": "MCP server io.usproxy/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.usproxy/mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Ask for proxies in a chat: lines by country, state, city or provider, from your USProxy plans.",
+    "repository": "",
+    "website": "https://usproxy.io/mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "usproxy.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T20:36:17.709112Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://usproxy.io/mcp-server",
+    "https://usproxy.io/api/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:25Z"
+}

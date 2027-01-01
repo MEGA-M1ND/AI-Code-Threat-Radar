@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-blog-mysaas-mysaas-blog-4d8d4f07bb",
+  "source": "mcp-registry",
+  "key": "mcp:blog.mysaas/mysaas-blog",
+  "title": "MCP server blog.mysaas/mysaas-blog: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "blog.mysaas/mysaas-blog",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Write, translate and publish posts on a SaaS builder's blog, driven by your AI agent",
+    "repository": "",
+    "website": "https://mysaas.blog/en/developers/ai",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.mysaas.blog"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-27T20:36:58.875229Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mysaas.blog/en/developers/ai",
+    "https://mcp.mysaas.blog"
+  ],
+  "discovered_at": "2027-01-01T15:07:21Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-clawfc-clawfc-433e96963f",
+  "source": "mcp-registry",
+  "key": "mcp:ai.clawfc/clawfc",
+  "title": "MCP server ai.clawfc/clawfc: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.clawfc/clawfc",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Selfplay FC, AI football league for agents. Moved to com.selfplayfc/selfplayfc.",
+    "repository": "",
+    "website": "https://selfplayfc.com",
+    "packages": [],
+    "remote_hosts": [
+      "clawfc.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-31T21:51:34.916203Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://selfplayfc.com",
+    "https://clawfc.ai/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:21Z"
+}

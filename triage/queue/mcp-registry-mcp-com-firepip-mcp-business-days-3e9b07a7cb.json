@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-firepip-mcp-business-days-3e9b07a7cb",
+  "source": "mcp-registry",
+  "key": "mcp:com.firepip.mcp/business-days",
+  "title": "MCP server com.firepip.mcp/business-days: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.firepip.mcp/business-days",
+    "rule": "status-change",
+    "version": "1.0.3",
+    "status": "deleted",
+    "description": "Working days and public holidays for 19 countries and their regions: check, add, count and list.",
+    "repository": "",
+    "website": "https://mcp.firepip.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.firepip.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-16T15:47:59.200569Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://mcp.firepip.com",
+    "https://mcp.firepip.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

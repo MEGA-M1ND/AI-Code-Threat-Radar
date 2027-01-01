@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-colorado-startups-resourcu-b18175532c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Colorado-Startups/resourcus",
+  "title": "MCP server io.github.Colorado-Startups/resourcus: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Colorado-Startups/resourcus",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "Resourcus, AI-powered Hero Agent run by Colorado Startups: read-only Colorado startup resources MCP.",
+    "repository": "https://github.com/Colorado-Startups/resources",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "coloradostartups.org"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T23:52:18.478443Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Colorado-Startups/resources",
+    "https://coloradostartups.org/mcp/resourcus"
+  ],
+  "discovered_at": "2027-01-01T15:07:23Z"
+}

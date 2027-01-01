@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-tariffbatchcheck-us-tariff-check-4b07e6e64b",
+  "source": "mcp-registry",
+  "key": "mcp:com.tariffbatchcheck/us-tariff-checker",
+  "title": "MCP server com.tariffbatchcheck/us-tariff-checker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.tariffbatchcheck/us-tariff-checker",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Estimate US import duty and landed cost for one item or a CSV batch of up to 500 rows.",
+    "repository": "",
+    "website": "https://tariffbatchcheck.com",
+    "packages": [],
+    "remote_hosts": [
+      "tariffbatchcheck.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T14:43:23.879637Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://tariffbatchcheck.com",
+    "https://tariffbatchcheck.com/api/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

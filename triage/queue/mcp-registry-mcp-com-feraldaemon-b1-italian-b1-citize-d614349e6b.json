@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-feraldaemon-b1-italian-b1-citize-d614349e6b",
+  "source": "mcp-registry",
+  "key": "mcp:com.feraldaemon.b1/italian-b1-citizenship-exam-celi-certit",
+  "title": "MCP server com.feraldaemon.b1/italian-b1-citizenship-exam-celi-certit: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.feraldaemon.b1/italian-b1-citizenship-exam-celi-certit",
+    "rule": "status-change",
+    "version": "1.2.0",
+    "status": "deprecated",
+    "description": "Italian B1 citizenship exam: CELI 2 i and Cert.it structure, pass marks, 2027 dates.",
+    "repository": "",
+    "website": "https://b1.feraldaemon.com/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "b1.feraldaemon.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-31T10:57:54.168528Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://b1.feraldaemon.com/mcp",
+    "https://b1.feraldaemon.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

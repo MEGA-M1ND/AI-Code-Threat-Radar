@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-cybercouple-weather-risk-609547dc7a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.cybercouple/weather-risk",
+  "title": "MCP server io.github.cybercouple/weather-risk: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.cybercouple/weather-risk",
+    "rule": "status-change",
+    "version": "0.3.0",
+    "status": "deleted",
+    "description": "Weather risk screening from live ECCC HRDPS forecasts for Canada.",
+    "repository": "",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "40-233-86-92.sslip.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T01:31:27.997155Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://40-233-86-92.sslip.io/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:23Z"
+}

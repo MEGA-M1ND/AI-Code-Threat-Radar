@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-colorado-startups-venturus-41747c8abe",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.Colorado-Startups/venturus",
+  "title": "MCP server io.github.Colorado-Startups/venturus: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.Colorado-Startups/venturus",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Venturus, AI-powered Hero Agent run by Colorado Startups: read-only investor directory MCP.",
+    "repository": "https://github.com/Colorado-Startups/investor-leaderboard",
+    "website": "",
+    "packages": [],
+    "remote_hosts": [
+      "coloradostartups.org"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T23:54:13.974644Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Colorado-Startups/investor-leaderboard",
+    "https://coloradostartups.org/mcp/venturus"
+  ],
+  "discovered_at": "2027-01-01T15:07:23Z"
+}

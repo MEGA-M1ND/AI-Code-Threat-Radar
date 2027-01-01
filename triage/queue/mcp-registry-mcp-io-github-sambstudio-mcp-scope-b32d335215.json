@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-sambstudio-mcp-scope-b32d335215",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.sambstudio/mcp-scope",
+  "title": "MCP server io.github.sambstudio/mcp-scope: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.sambstudio/mcp-scope",
+    "rule": "status-change",
+    "version": "0.10.0",
+    "status": "deprecated",
+    "description": "Proxy for any MCP server: fewer tools, fixed arguments, limits, human approval and a call log.",
+    "repository": "https://github.com/sambstudio/mcp-scope",
+    "website": "https://sambstudio.com/oss/mcp-scope/",
+    "packages": [
+      "npm:@sambstudio/mcp-scope"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-28T22:53:48.519456Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/sambstudio/mcp-scope",
+    "https://sambstudio.com/oss/mcp-scope/"
+  ],
+  "discovered_at": "2027-01-01T15:07:24Z"
+}

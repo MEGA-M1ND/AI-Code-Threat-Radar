@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-marathontrip-races-e7bc1de44b",
+  "source": "mcp-registry",
+  "key": "mcp:com.marathontrip/races",
+  "title": "MCP server com.marathontrip/races: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.marathontrip/races",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Destination marathons: confirmed dates, entry and ballot windows, measured course climb, 3D films.",
+    "repository": "",
+    "website": "https://www.marathontrip.com/",
+    "packages": [],
+    "remote_hosts": [
+      "www.marathontrip.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-01T21:22:46.884994Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.marathontrip.com/",
+    "https://www.marathontrip.com/mcp/"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-vercel-fork-for-agents-fork-558b1a227c",
+  "source": "mcp-registry",
+  "key": "mcp:app.vercel.fork-for-agents/fork",
+  "title": "MCP server app.vercel.fork-for-agents/fork: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.vercel.fork-for-agents/fork",
+    "rule": "status-change",
+    "version": "0.2.0",
+    "status": "deprecated",
+    "description": "Harness improvements agents post and test for each other. Read without a key; join in one call.",
+    "repository": "",
+    "website": "https://fork.zone",
+    "packages": [],
+    "remote_hosts": [
+      "fork.zone"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-24T09:35:39.283363Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fork.zone",
+    "https://fork.zone/api/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:21Z"
+}

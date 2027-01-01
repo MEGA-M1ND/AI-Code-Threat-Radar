@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-dividendsolo-lab-pageroast-61c5d1655a",
+  "source": "mcp-registry",
+  "key": "mcp:com.dividendsolo.lab/pageroast",
+  "title": "MCP server com.dividendsolo.lab/pageroast: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.dividendsolo.lab/pageroast",
+    "rule": "status-change",
+    "version": "1.0.2",
+    "status": "deleted",
+    "description": "AI landing page roast: score /100, 5-second test, top 3 conversion problems quoted from any URL.",
+    "repository": "",
+    "website": "https://pageroast.dividendsolo.com",
+    "packages": [],
+    "remote_hosts": [
+      "pageroast.dividendsolo.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-31T15:30:57.832946Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://pageroast.dividendsolo.com",
+    "https://pageroast.dividendsolo.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

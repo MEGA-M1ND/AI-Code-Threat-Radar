@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-ai-candlefeed-candlefeed-mcp-b12286f3e4",
+  "source": "mcp-registry",
+  "key": "mcp:ai.candlefeed/candlefeed-mcp",
+  "title": "MCP server ai.candlefeed/candlefeed-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.candlefeed/candlefeed-mcp",
+    "rule": "status-change",
+    "version": "0.1.6",
+    "status": "deprecated",
+    "description": "CandleFeed closed on 31 Dec 2026. This server can no longer fetch data: its API has shut down.",
+    "repository": "",
+    "website": "https://candlefeed.ai/docs/order-book",
+    "packages": [
+      "pypi:candlefeed-mcp"
+    ],
+    "remote_hosts": [],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2027-01-01T00:29:36.872366Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://candlefeed.ai/docs/order-book"
+  ],
+  "discovered_at": "2027-01-01T15:07:21Z"
+}

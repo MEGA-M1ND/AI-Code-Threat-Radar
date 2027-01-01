@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-blacklabelbots-continuum-site-mc-ce6b587edb",
+  "source": "mcp-registry",
+  "key": "mcp:com.blacklabelbots/continuum-site-mcp",
+  "title": "MCP server com.blacklabelbots/continuum-site-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.blacklabelbots/continuum-site-mcp",
+    "rule": "status-change",
+    "version": "2026.09.15",
+    "status": "deprecated",
+    "description": "Search and read public Black Label Continuum pages with source URLs.",
+    "repository": "",
+    "website": "https://continuum.blacklabelbots.com/connect",
+    "packages": [],
+    "remote_hosts": [
+      "continuum.blacklabelbots.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-09-17T07:06:52.541995Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://continuum.blacklabelbots.com/connect",
+    "https://continuum.blacklabelbots.com/agent/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

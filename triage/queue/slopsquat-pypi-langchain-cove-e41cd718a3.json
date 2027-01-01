@@ -12,13 +12,13 @@
     "target": "langchain-core",
     "rule": "edit",
     "distance": 1,
+    "author": "",
     "created": "2026-12-30T22:27:46.608691Z",
+    "home_page": "https://pypi.org/project/langchain-cove/",
     "last_release": "2026-12-30T22:27:47.765671Z",
     "release_count": 1,
     "summary": "Run LangChain Deep Agents in a Cove VM",
-    "author": "",
-    "home_page": "https://pypi.org/project/langchain-cove/",
-    "age_days": 0.7
+    "age_days": 1.7
   },
   "urls": [
     "https://pypi.org/project/langchain-cove/"

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-ranksays-website-intelligence-f9dcbe076e",
+  "source": "mcp-registry",
+  "key": "mcp:com.ranksays/website-intelligence",
+  "title": "MCP server com.ranksays/website-intelligence: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.ranksays/website-intelligence",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Traffic rank, visit estimates, domain age/owner, safety, similar sites & live status for websites.",
+    "repository": "",
+    "website": "https://www.ranksays.com/api",
+    "packages": [],
+    "remote_hosts": [
+      "www.ranksays.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T20:50:40.236057Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.ranksays.com/api",
+    "https://www.ranksays.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

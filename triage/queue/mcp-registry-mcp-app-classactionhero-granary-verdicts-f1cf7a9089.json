@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-app-classactionhero-granary-verdicts-f1cf7a9089",
+  "source": "mcp-registry",
+  "key": "mcp:app.classactionhero/granary-verdicts",
+  "title": "MCP server app.classactionhero/granary-verdicts: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "app.classactionhero/granary-verdicts",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "Public-record verdicts: exclusion, entity, owner, conflict, ledger. Dated receipts.",
+    "repository": "",
+    "website": "https://granarydata.pages.dev/",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.classactionhero.app"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-20T00:24:24.823469Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://granarydata.pages.dev/",
+    "https://mcp.classactionhero.app/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:21Z"
+}

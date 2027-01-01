@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-cronitor-cronitor-6160bd3b54",
+  "source": "mcp-registry",
+  "key": "mcp:io.cronitor/cronitor",
+  "title": "MCP server io.cronitor/cronitor: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.cronitor/cronitor",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "Manage Monitor.io monitors, issues, status pages, and metrics for jobs, uptime, and sites.",
+    "repository": "",
+    "website": "https://monitor.io/docs/mcp-server",
+    "packages": [],
+    "remote_hosts": [
+      "monitor.io"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-31T18:46:35.929619Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://monitor.io/docs/mcp-server",
+    "https://monitor.io/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:23Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-thearkoftech-carry-console-4ff0fbc055",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.TheArkofTech/carry-console",
+  "title": "MCP server io.github.TheArkofTech/carry-console: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.TheArkofTech/carry-console",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Read-only visual Hyperliquid carry scan ($0.03) via MCP Apps & x402 v2 Base+Solana USDC.",
+    "repository": "https://github.com/TheArkofTech/x402-carry-api",
+    "website": "https://api.defi402.xyz/pricing",
+    "packages": [],
+    "remote_hosts": [
+      "api.defi402.xyz"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2027-01-01T01:36:14.417269Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/TheArkofTech/x402-carry-api",
+    "https://api.defi402.xyz/pricing",
+    "https://api.defi402.xyz/mcp/carry-console"
+  ],
+  "discovered_at": "2027-01-01T15:07:23Z"
+}

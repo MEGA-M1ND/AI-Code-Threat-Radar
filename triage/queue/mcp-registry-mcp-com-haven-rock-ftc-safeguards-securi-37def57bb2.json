@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-haven-rock-ftc-safeguards-securi-37def57bb2",
+  "source": "mcp-registry",
+  "key": "mcp:com.haven-rock/ftc-safeguards-security-plan",
+  "title": "MCP server com.haven-rock/ftc-safeguards-security-plan: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.haven-rock/ftc-safeguards-security-plan",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deprecated",
+    "description": "FTC Safeguards Rule check for tax offices, mortgage brokers, appraisers and more. $249 WISP builder.",
+    "repository": "",
+    "website": "https://www.haven-rock.com/checkup/",
+    "packages": [],
+    "remote_hosts": [
+      "www.haven-rock.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2027-01-01T02:03:30.027036Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://www.haven-rock.com/checkup/",
+    "https://www.haven-rock.com/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}

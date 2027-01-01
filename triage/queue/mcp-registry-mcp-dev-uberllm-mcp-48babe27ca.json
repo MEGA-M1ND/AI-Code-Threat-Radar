@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-dev-uberllm-mcp-48babe27ca",
+  "source": "mcp-registry",
+  "key": "mcp:dev.uberllm/mcp",
+  "title": "MCP server dev.uberllm/mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "dev.uberllm/mcp",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deprecated",
+    "description": "UberLLM is now MartLLM (com.martllm/mcp). Same API keys; this endpoint keeps working.",
+    "repository": "https://github.com/al-global-tech/martllm",
+    "website": "https://martllm.com/docs/mcp",
+    "packages": [],
+    "remote_hosts": [
+      "api.uberllm.dev"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-22T09:37:40.810949Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/al-global-tech/martllm",
+    "https://martllm.com/docs/mcp",
+    "https://api.uberllm.dev/mcp"
+  ],
+  "discovered_at": "2027-01-01T15:07:22Z"
+}
