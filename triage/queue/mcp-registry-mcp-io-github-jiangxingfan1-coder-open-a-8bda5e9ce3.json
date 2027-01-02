@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-jiangxingfan1-coder-open-a-8bda5e9ce3",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.jiangxingfan1-coder/open-agent-api-mcp",
+  "title": "MCP server io.github.jiangxingfan1-coder/open-agent-api-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.jiangxingfan1-coder/open-agent-api-mcp",
+    "rule": "status-change",
+    "version": "0.0.64",
+    "status": "deleted",
+    "description": "Connect local MCP clients to a self-hosted Open Agent API gateway.",
+    "repository": "https://github.com/jiangxingfan1-coder/Open-Agent-API",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/jiangxingfan1-coder/Open-Agent-API/releases/download/mcp-open-agent-api-v0.0.64/open-agent-api-mcp-0.0.64.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-21T08:38:31.724243Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/jiangxingfan1-coder/Open-Agent-API"
+  ],
+  "discovered_at": "2027-01-02T13:53:14Z"
+}

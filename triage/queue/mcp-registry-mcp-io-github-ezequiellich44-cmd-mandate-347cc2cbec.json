@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-ezequiellich44-cmd-mandate-347cc2cbec",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.ezequiellich44-cmd/mandateguard",
+  "title": "MCP server io.github.ezequiellich44-cmd/mandateguard: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.ezequiellich44-cmd/mandateguard",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Deterministic payment policy guardrail for AI agents - budgets, allowlists, signed mandates.",
+    "repository": "https://github.com/ezequiellich44-cmd/MandateGuard",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/ezequiellich44-cmd/MandateGuard/releases/download/v1.1.0/mandateguard-1.0.0.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-08-19T08:01:18.977815Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/ezequiellich44-cmd/MandateGuard"
+  ],
+  "discovered_at": "2027-01-02T13:53:14Z"
+}

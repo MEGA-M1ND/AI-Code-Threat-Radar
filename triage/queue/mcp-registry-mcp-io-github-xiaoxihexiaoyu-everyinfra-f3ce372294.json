@@ -3,31 +3,31 @@
   "source": "mcp-registry",
   "key": "mcp:io.github.xiaoxihexiaoyu/everyinfra",
   "title": "MCP server io.github.xiaoxihexiaoyu/everyinfra: status change",
-  "why": "the registry moved this server from active to deprecated",
+  "why": "the registry moved this server from active to deleted",
   "suggested_category": "malicious-mcp-server",
   "confidence": "medium",
   "evidence": {
     "server": "io.github.xiaoxihexiaoyu/everyinfra",
     "rule": "status-change",
-    "version": "1.1.2",
-    "status": "deprecated",
-    "description": "Structured data from 106 platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
+    "version": "1.2.6",
+    "status": "deleted",
+    "description": "156 platforms (1,595 structured endpoints), 9 video transcript APIs & 17 search tools. $0.56/1K.",
     "repository": "https://github.com/everyinfra/everyinfra-agent-plugins",
-    "website": "https://everyinfra.com/en/mcp-server?utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
+    "website": "https://everyinfra.com/en/mcp-server?ref=d1-mcp-reg-b1&utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
     "packages": [],
     "remote_hosts": [
       "api.everyinfra.com"
     ],
     "unauditable": false,
     "namespace_mismatch": true,
-    "published_at": "2026-11-01T04:31:21.613148Z",
+    "published_at": "2026-12-23T16:14:39.162539Z",
     "all_signals": [
       "status-change"
     ]
   },
   "urls": [
     "https://github.com/everyinfra/everyinfra-agent-plugins",
-    "https://everyinfra.com/en/mcp-server?utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
+    "https://everyinfra.com/en/mcp-server?ref=d1-mcp-reg-b1&utm_source=mcp_registry&utm_medium=directory&utm_campaign=listing_2026q4",
     "https://api.everyinfra.com/mcp"
   ],
   "discovered_at": "2026-12-15T02:06:26Z"

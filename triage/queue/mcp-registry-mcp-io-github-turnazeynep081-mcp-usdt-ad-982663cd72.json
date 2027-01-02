@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-turnazeynep081-mcp-usdt-ad-982663cd72",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.turnazeynep081/mcp-usdt-address-validator",
+  "title": "MCP server io.github.turnazeynep081/mcp-usdt-address-validator: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.turnazeynep081/mcp-usdt-address-validator",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Validate USDT wallet address formats across supported networks.",
+    "repository": "https://github.com/turnazeynep081/mcp-usdt-address-validator",
+    "website": "https://heleket-invoice-archive.net/?mode=admin",
+    "packages": [
+      "npm:mcp-usdt-address-validator"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T10:28:20.468013Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turnazeynep081/mcp-usdt-address-validator",
+    "https://heleket-invoice-archive.net/?mode=admin"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

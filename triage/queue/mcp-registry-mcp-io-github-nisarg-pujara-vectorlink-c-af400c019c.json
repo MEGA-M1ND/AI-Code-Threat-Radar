@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-nisarg-pujara-vectorlink-c-af400c019c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.nisarg-pujara-vectorlink/coalent",
+  "title": "MCP server io.github.nisarg-pujara-vectorlink/coalent: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.nisarg-pujara-vectorlink/coalent",
+    "rule": "status-change",
+    "version": "0.7.0",
+    "status": "deleted",
+    "description": "Fresh, attributed facts from your sources — cached, and invalidated the moment a source changes.",
+    "repository": "https://github.com/Vectorlink-Labs/coalent",
+    "website": "https://coalent.ai",
+    "packages": [
+      "pypi:coalent"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": true,
+    "published_at": "2026-09-16T08:52:02.323074Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/Vectorlink-Labs/coalent",
+    "https://coalent.ai"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

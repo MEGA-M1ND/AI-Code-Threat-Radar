@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-opusgrowth-studytote-20076e0ec9",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.opusgrowth/studytote",
+  "title": "MCP server io.github.opusgrowth/studytote: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.opusgrowth/studytote",
+    "rule": "status-change",
+    "version": "1.1.0",
+    "status": "deleted",
+    "description": "Study help for university students: homework, deadlines, course files, flashcards and study plans.",
+    "repository": "https://github.com/opusgrowth/Studytote-MCP-Connector-for-Students",
+    "website": "https://studytote.com/",
+    "packages": [],
+    "remote_hosts": [
+      "studytote.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-27T19:05:14.707655Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/opusgrowth/Studytote-MCP-Connector-for-Students",
+    "https://studytote.com/",
+    "https://studytote.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

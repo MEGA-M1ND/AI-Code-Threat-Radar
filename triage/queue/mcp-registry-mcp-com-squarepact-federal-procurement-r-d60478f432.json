@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-squarepact-federal-procurement-r-d60478f432",
+  "source": "mcp-registry",
+  "key": "mcp:com.squarepact/federal-procurement-regulations",
+  "title": "MCP server com.squarepact/federal-procurement-regulations: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.squarepact/federal-procurement-regulations",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Search, quote and link U.S. federal procurement regulations from official sources.",
+    "repository": "",
+    "website": "https://squarepact.com/procurement-regulations-mcp.html",
+    "packages": [],
+    "remote_hosts": [
+      "procurement-regulations.mcp.squarepact.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-01T13:50:54.455274Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://squarepact.com/procurement-regulations-mcp.html",
+    "https://procurement-regulations.mcp.squarepact.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

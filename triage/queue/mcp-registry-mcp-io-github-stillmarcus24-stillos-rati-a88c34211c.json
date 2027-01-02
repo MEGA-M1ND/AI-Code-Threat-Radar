@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-stillmarcus24-stillos-rati-a88c34211c",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.stillmarcus24/stillos-ratings-mcp",
+  "title": "MCP server io.github.stillmarcus24/stillos-ratings-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.stillmarcus24/stillos-ratings-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Check an MCP server before you install it — outside-in trust ratings for 7,000+ operators.",
+    "repository": "https://github.com/stillmarcus24/stillos-ratings-mcp",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/stillmarcus24/stillos-ratings-mcp/releases/download/v1.0.0/stillos-ratings-mcp.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-05T00:21:19.061131Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/stillmarcus24/stillos-ratings-mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

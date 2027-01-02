@@ -18,7 +18,7 @@
     "last_release": "2026-12-30T22:27:47.765671Z",
     "release_count": 1,
     "summary": "Run LangChain Deep Agents in a Cove VM",
-    "age_days": 1.7
+    "age_days": 2.6
   },
   "urls": [
     "https://pypi.org/project/langchain-cove/"

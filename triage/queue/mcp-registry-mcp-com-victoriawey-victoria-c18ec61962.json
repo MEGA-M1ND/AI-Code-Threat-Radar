@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-com-victoriawey-victoria-c18ec61962",
+  "source": "mcp-registry",
+  "key": "mcp:com.victoriawey/victoria",
+  "title": "MCP server com.victoriawey/victoria: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.victoriawey/victoria",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deprecated",
+    "description": "Cross-border trade scouting agent. Finds and qualifies buyers or suppliers globally. $0 if 0 found.",
+    "repository": "https://github.com/victoriawey/victoriawey",
+    "website": "https://victoriawey.com",
+    "packages": [],
+    "remote_hosts": [
+      "mcp.victoriawey.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-31T01:41:25.54221Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/victoriawey/victoriawey",
+    "https://victoriawey.com",
+    "https://mcp.victoriawey.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-snowtimber-gtmrun-11078cd59e",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.snowtimber/gtmrun",
+  "title": "MCP server io.github.snowtimber/gtmrun: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.snowtimber/gtmrun",
+    "rule": "status-change",
+    "version": "1.3.0",
+    "status": "deleted",
+    "description": "The week's marketing work, drafted and ready to approve.",
+    "repository": "",
+    "website": "https://gtmrun.co",
+    "packages": [],
+    "remote_hosts": [
+      "gtmrun.co"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-21T23:06:23.280731Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://gtmrun.co",
+    "https://gtmrun.co/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

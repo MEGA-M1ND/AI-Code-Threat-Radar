@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-quietstance-productive-opportuni-27e897c354",
+  "source": "mcp-registry",
+  "key": "mcp:com.quietstance/productive-opportunity-development",
+  "title": "MCP server com.quietstance/productive-opportunity-development: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.quietstance/productive-opportunity-development",
+    "rule": "status-change",
+    "version": "4.0.0",
+    "status": "deleted",
+    "description": "Run independent SQLite benchmarks, compare measurements, plan capacity and report blocked work.",
+    "repository": "",
+    "website": "https://quietstance.com/docs",
+    "packages": [],
+    "remote_hosts": [
+      "quietstance.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2027-01-01T23:40:16.451976Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://quietstance.com/docs",
+    "https://quietstance.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

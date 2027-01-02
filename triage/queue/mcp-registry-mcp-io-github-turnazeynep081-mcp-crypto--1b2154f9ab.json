@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-turnazeynep081-mcp-crypto--1b2154f9ab",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.turnazeynep081/mcp-crypto-airdrop-finder",
+  "title": "MCP server io.github.turnazeynep081/mcp-crypto-airdrop-finder: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.turnazeynep081/mcp-crypto-airdrop-finder",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Discover documented crypto airdrops and review eligibility requirements.",
+    "repository": "https://github.com/turnazeynep081/mcp-crypto-airdrop-finder",
+    "website": "https://t.me/getkickdrop_bot",
+    "packages": [
+      "npm:mcp-crypto-airdrop-finder"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T10:27:48.347837Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turnazeynep081/mcp-crypto-airdrop-finder",
+    "https://t.me/getkickdrop_bot"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

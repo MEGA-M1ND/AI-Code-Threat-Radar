@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-de-kayawerk-cafe-blanco-demand-f18c5fe375",
+  "source": "mcp-registry",
+  "key": "mcp:de.kayawerk.cafe-blanco/demand",
+  "title": "MCP server de.kayawerk.cafe-blanco/demand: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "de.kayawerk.cafe-blanco/demand",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deprecated",
+    "description": "Report unmet agent-assistance needs. Seven-day research pilot; no matching, payment or promises.",
+    "repository": "",
+    "website": "https://cafe-blanco.kayawerk.de/",
+    "packages": [],
+    "remote_hosts": [
+      "cafe-blanco.kayawerk.de"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T20:07:45.315103Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://cafe-blanco.kayawerk.de/",
+    "https://cafe-blanco.kayawerk.de/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

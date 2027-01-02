@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-events-measure-analytics-f8a24248d4",
+  "source": "mcp-registry",
+  "key": "mcp:events.measure/analytics",
+  "title": "MCP server events.measure/analytics: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "events.measure/analytics",
+    "rule": "status-change",
+    "version": "0.1.1",
+    "status": "deprecated",
+    "description": "Web analytics that counts humans, AI agents and bots separately. No cookies. Agents can sign up.",
+    "repository": "",
+    "website": "https://measure.events/for-agents",
+    "packages": [],
+    "remote_hosts": [
+      "lets.measure.events"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T19:15:34.108368Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://measure.events/for-agents",
+    "https://lets.measure.events/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:13Z"
+}

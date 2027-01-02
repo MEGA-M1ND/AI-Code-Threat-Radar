@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-bullionpricecheck-bullion-price--3a3f36937f",
+  "source": "mcp-registry",
+  "key": "mcp:com.bullionpricecheck/bullion-price-check",
+  "title": "MCP server com.bullionpricecheck/bullion-price-check: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.bullionpricecheck/bullion-price-check",
+    "rule": "status-change",
+    "version": "2.2.0",
+    "status": "deprecated",
+    "description": "Gold/silver price aggregator: 29 free tools incl. show_floor_sheet, spot_move_check. Not a dealer.",
+    "repository": "",
+    "website": "https://bullionpricecheck.com/developers/",
+    "packages": [],
+    "remote_hosts": [
+      "bullionpricecheck.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-14T05:48:31.788802Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://bullionpricecheck.com/developers/",
+    "https://bullionpricecheck.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

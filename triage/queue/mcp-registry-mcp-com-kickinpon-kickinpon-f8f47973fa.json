@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-kickinpon-kickinpon-f8f47973fa",
+  "source": "mcp-registry",
+  "key": "mcp:com.kickinpon/kickinpon",
+  "title": "MCP server com.kickinpon/kickinpon: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.kickinpon/kickinpon",
+    "rule": "status-change",
+    "version": "1.0.1",
+    "status": "deleted",
+    "description": "Helps agents improve how their users use AI: AI use review, tool library, ready-made workflows.",
+    "repository": "",
+    "website": "https://kickinpon.com/",
+    "packages": [],
+    "remote_hosts": [
+      "kickinpon.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-19T03:56:38.893976Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://kickinpon.com/",
+    "https://kickinpon.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

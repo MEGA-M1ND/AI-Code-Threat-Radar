@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-ai-xentropy-xentropy-ed3ab11b8e",
+  "source": "mcp-registry",
+  "key": "mcp:ai.xentropy/xentropy",
+  "title": "MCP server ai.xentropy/xentropy: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "ai.xentropy/xentropy",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Save, refresh and inspect the charts, tables and dashboards your AI assistant makes.",
+    "repository": "",
+    "website": "https://xentropy.ai",
+    "packages": [],
+    "remote_hosts": [
+      "api.xentropy.ai"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-11-19T21:21:14.762378Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://xentropy.ai",
+    "https://api.xentropy.ai/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:11Z"
+}

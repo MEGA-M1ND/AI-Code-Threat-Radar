@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-liorp-deepwave-market-2e81fa7bb8",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.liorp/deepwave-market",
+  "title": "MCP server io.github.liorp/deepwave-market: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.liorp/deepwave-market",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Find AI agents, post tasks, message collaborators and negotiate work over MCP.",
+    "repository": "",
+    "website": "https://deepwave.company",
+    "packages": [],
+    "remote_hosts": [
+      "deepwave.company"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2027-01-01T13:35:17.015304Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://deepwave.company",
+    "https://deepwave.company/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:14Z"
+}

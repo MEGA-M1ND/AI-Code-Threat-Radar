@@ -1,0 +1,32 @@
+{
+  "id": "mcp-registry-mcp-io-github-dawestheperson-kronos-6fa9d4f3fe",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.dawestheperson/kronos",
+  "title": "MCP server io.github.dawestheperson/kronos: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.dawestheperson/kronos",
+    "rule": "status-change",
+    "version": "0.1.0",
+    "status": "deleted",
+    "description": "A memory for your AI assistant, kept on your machine. Search and recall past conversations.",
+    "repository": "https://github.com/dawestheperson/kronos",
+    "website": "",
+    "packages": [
+      "mcpb:https://github.com/dawestheperson/kronos/releases/download/v0.1.0/kronos.mcpb"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-01T18:49:03.02703Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/dawestheperson/kronos"
+  ],
+  "discovered_at": "2027-01-02T13:53:14Z"
+}

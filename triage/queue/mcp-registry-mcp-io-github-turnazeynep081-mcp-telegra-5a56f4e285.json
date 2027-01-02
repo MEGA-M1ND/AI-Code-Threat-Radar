@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-turnazeynep081-mcp-telegra-5a56f4e285",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.turnazeynep081/mcp-telegram-drops-checker",
+  "title": "MCP server io.github.turnazeynep081/mcp-telegram-drops-checker: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.turnazeynep081/mcp-telegram-drops-checker",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Inspect Telegram airdrop links and identify common scam indicators.",
+    "repository": "https://github.com/turnazeynep081/mcp-telegram-drops-checker",
+    "website": "https://t.me/getkickdrop_bot",
+    "packages": [
+      "npm:mcp-telegram-drops-checker"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T10:28:11.902595Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turnazeynep081/mcp-telegram-drops-checker",
+    "https://t.me/getkickdrop_bot"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}

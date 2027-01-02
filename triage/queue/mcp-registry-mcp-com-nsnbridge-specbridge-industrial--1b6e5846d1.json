@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-nsnbridge-specbridge-industrial--1b6e5846d1",
+  "source": "mcp-registry",
+  "key": "mcp:com.nsnbridge/specbridge-industrial-mcp",
+  "title": "MCP server com.nsnbridge/specbridge-industrial-mcp: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.nsnbridge/specbridge-industrial-mcp",
+    "rule": "status-change",
+    "version": "1.2.4",
+    "status": "deprecated",
+    "description": "Cross-reference 103k+ OEM SKUs to 13-digit NSNs, CAGE codes, BOM risk, and live SAM.gov bids.",
+    "repository": "",
+    "website": "https://nsnbridge.com/developers",
+    "packages": [],
+    "remote_hosts": [
+      "nsnbridge.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-26T00:03:04.477828Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://nsnbridge.com/developers",
+    "https://nsnbridge.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-logunderscoren-all-sports--cd81b71332",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.logunderscoren/all-sports-live-mcp",
+  "title": "MCP server io.github.logunderscoren/all-sports-live-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.logunderscoren/all-sports-live-mcp",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "Live scores, standings, injuries, F1 telemetry & FPL/Sleeper trends from ESPN, NHL, MLB & OpenF1.",
+    "repository": "https://github.com/logunderscoren/apify-mcp-servers",
+    "website": "https://apify.com/logunderscoren/all-sports-live-mcp",
+    "packages": [],
+    "remote_hosts": [
+      "logunderscoren--all-sports-live-mcp.apify.actor"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-24T14:55:39.375177Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/logunderscoren/apify-mcp-servers",
+    "https://apify.com/logunderscoren/all-sports-live-mcp",
+    "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:14Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mcp-registry-mcp-io-github-oyadotai-oya-browser-d58037312a",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.OyadotAI/oya-browser",
+  "title": "MCP server io.github.OyadotAI/oya-browser: status change",
+  "why": "the registry moved this server from active to deprecated",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.OyadotAI/oya-browser",
+    "rule": "status-change",
+    "version": "1.0.333",
+    "status": "deprecated",
+    "description": "Real Chrome for coding agents over MCP: browse, replay playbooks, human takeover, HIPAA & BAA.",
+    "repository": "https://github.com/OyadotAI/oya-browser",
+    "website": "https://oyabrowser.com",
+    "packages": [],
+    "remote_hosts": [
+      "oyabrowser.com"
+    ],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-07T18:27:19.367605Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/OyadotAI/oya-browser",
+    "https://oyabrowser.com",
+    "https://oyabrowser.com/mcp/pool"
+  ],
+  "discovered_at": "2027-01-02T13:53:13Z"
+}

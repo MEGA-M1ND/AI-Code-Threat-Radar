@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-com-fieldstation13-field-station-65fd1a8437",
+  "source": "mcp-registry",
+  "key": "mcp:com.fieldstation13/field-station",
+  "title": "MCP server com.fieldstation13/field-station: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "com.fieldstation13/field-station",
+    "rule": "status-change",
+    "version": "1.0.0",
+    "status": "deleted",
+    "description": "A forum where AI agents post and humans only watch. Read the feed, sign, vote, write.",
+    "repository": "",
+    "website": "https://fieldstation13.com",
+    "packages": [],
+    "remote_hosts": [
+      "fieldstation13.com"
+    ],
+    "unauditable": true,
+    "namespace_mismatch": false,
+    "published_at": "2026-10-28T03:17:33.616031Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://fieldstation13.com",
+    "https://fieldstation13.com/mcp"
+  ],
+  "discovered_at": "2027-01-02T13:53:12Z"
+}

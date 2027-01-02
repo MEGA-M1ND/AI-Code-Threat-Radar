@@ -1,0 +1,33 @@
+{
+  "id": "mcp-registry-mcp-io-github-turnazeynep081-heleket-inv-e62d10a4de",
+  "source": "mcp-registry",
+  "key": "mcp:io.github.turnazeynep081/heleket-invoice-mcp",
+  "title": "MCP server io.github.turnazeynep081/heleket-invoice-mcp: status change",
+  "why": "the registry moved this server from active to deleted",
+  "suggested_category": "malicious-mcp-server",
+  "confidence": "medium",
+  "evidence": {
+    "server": "io.github.turnazeynep081/heleket-invoice-mcp",
+    "rule": "status-change",
+    "version": "1.1.3",
+    "status": "deleted",
+    "description": "USDT invoice MCP, improved: no-KYC TRC-20 links, webhook checks, wallet AML; bot @getkickdrop_bot",
+    "repository": "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "website": "https://heleket-invoice-archive.net/?mode=admin",
+    "packages": [
+      "npm:mcp-heleket-invoice-archive"
+    ],
+    "remote_hosts": [],
+    "unauditable": false,
+    "namespace_mismatch": false,
+    "published_at": "2026-12-25T10:03:03.695262Z",
+    "all_signals": [
+      "status-change"
+    ]
+  },
+  "urls": [
+    "https://github.com/turnazeynep081/heleket-invoice-mcp",
+    "https://heleket-invoice-archive.net/?mode=admin"
+  ],
+  "discovered_at": "2027-01-02T13:53:15Z"
+}
